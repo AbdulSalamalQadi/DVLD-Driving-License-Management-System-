@@ -72,11 +72,11 @@
     <Compile Include="People\frm_FindPerson.Designer.cs">
       <DependentUpon>frm_FindPerson.cs</DependentUpon>
     </Compile>
-    <Compile Include="frm_Login1.cs">
+    <Compile Include="frm_Login.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_Login1.Designer.cs">
-      <DependentUpon>frm_Login1.cs</DependentUpon>
+    <Compile Include="frm_Login.Designer.cs">
+      <DependentUpon>frm_Login.cs</DependentUpon>
     </Compile>
     <Compile Include="People\frm_AddNewPerson.cs">
       <SubType>Form</SubType>
@@ -126,8 +126,8 @@
     <EmbeddedResource Include="People\frm_FindPerson.resx">
       <DependentUpon>frm_FindPerson.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frm_Login1.resx">
-      <DependentUpon>frm_Login1.cs</DependentUpon>
+    <EmbeddedResource Include="frm_Login.resx">
+      <DependentUpon>frm_Login.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="People\frm_AddNewPerson.resx">
       <DependentUpon>frm_AddNewPerson.cs</DependentUpon>
@@ -311,6 +311,12 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icons8-dodge-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IconLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WallPaper2.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

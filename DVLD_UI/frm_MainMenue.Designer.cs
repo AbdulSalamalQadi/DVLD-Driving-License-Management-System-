@@ -30,6 +30,13 @@
         {
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.pnlContainerMain = new Guna.UI2.WinForms.Guna2Panel();
+            this.pnlApplications = new Guna.UI2.WinForms.Guna2Panel();
+            this.pnlShowAppliction = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.localLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.testsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.relaseLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.guna2CustomGradientPanel1 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
             this.guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
             this.bt_AccountSetting = new Guna.UI2.WinForms.Guna2Button();
@@ -42,20 +49,13 @@
             this.guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.label2 = new System.Windows.Forms.Label();
             this.guna2ControlBox1 = new Guna.UI2.WinForms.Guna2ControlBox();
-            this.pnlApplications = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
-            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-            this.localLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.testsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.relaseLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.pnlShowAppliction = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2Panel1.SuspendLayout();
             this.pnlContainerMain.SuspendLayout();
-            this.guna2CustomGradientPanel1.SuspendLayout();
-            this.guna2Panel2.SuspendLayout();
             this.pnlApplications.SuspendLayout();
             this.guna2Panel3.SuspendLayout();
             this.menuStrip1.SuspendLayout();
+            this.guna2CustomGradientPanel1.SuspendLayout();
+            this.guna2Panel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // guna2Panel1
@@ -83,6 +83,74 @@
             this.pnlContainerMain.Name = "pnlContainerMain";
             this.pnlContainerMain.Size = new System.Drawing.Size(1374, 983);
             this.pnlContainerMain.TabIndex = 2;
+            // 
+            // pnlApplications
+            // 
+            this.pnlApplications.Controls.Add(this.pnlShowAppliction);
+            this.pnlApplications.Controls.Add(this.guna2Panel3);
+            this.pnlApplications.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlApplications.Location = new System.Drawing.Point(0, 0);
+            this.pnlApplications.Name = "pnlApplications";
+            this.pnlApplications.Size = new System.Drawing.Size(1374, 983);
+            this.pnlApplications.TabIndex = 0;
+            this.pnlApplications.Visible = false;
+            // 
+            // pnlShowAppliction
+            // 
+            this.pnlShowAppliction.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlShowAppliction.ImeMode = System.Windows.Forms.ImeMode.On;
+            this.pnlShowAppliction.Location = new System.Drawing.Point(0, 56);
+            this.pnlShowAppliction.Name = "pnlShowAppliction";
+            this.pnlShowAppliction.Size = new System.Drawing.Size(1374, 927);
+            this.pnlShowAppliction.TabIndex = 3;
+            // 
+            // guna2Panel3
+            // 
+            this.guna2Panel3.BackColor = System.Drawing.Color.Transparent;
+            this.guna2Panel3.BorderColor = System.Drawing.Color.Gray;
+            this.guna2Panel3.Controls.Add(this.menuStrip1);
+            this.guna2Panel3.Dock = System.Windows.Forms.DockStyle.Top;
+            this.guna2Panel3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.guna2Panel3.Location = new System.Drawing.Point(0, 0);
+            this.guna2Panel3.Margin = new System.Windows.Forms.Padding(5);
+            this.guna2Panel3.Name = "guna2Panel3";
+            this.guna2Panel3.Padding = new System.Windows.Forms.Padding(10);
+            this.guna2Panel3.Size = new System.Drawing.Size(1374, 56);
+            this.guna2Panel3.TabIndex = 2;
+            // 
+            // menuStrip1
+            // 
+            this.menuStrip1.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
+            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.localLicenesToolStripMenuItem,
+            this.relaseLicenesToolStripMenuItem});
+            this.menuStrip1.Location = new System.Drawing.Point(10, 10);
+            this.menuStrip1.Name = "menuStrip1";
+            this.menuStrip1.Size = new System.Drawing.Size(1354, 33);
+            this.menuStrip1.TabIndex = 0;
+            this.menuStrip1.Text = "menuStrip1";
+            // 
+            // localLicenesToolStripMenuItem
+            // 
+            this.localLicenesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.testsToolStripMenuItem});
+            this.localLicenesToolStripMenuItem.Name = "localLicenesToolStripMenuItem";
+            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(125, 29);
+            this.localLicenesToolStripMenuItem.Text = "Local licenes";
+            // 
+            // testsToolStripMenuItem
+            // 
+            this.testsToolStripMenuItem.Name = "testsToolStripMenuItem";
+            this.testsToolStripMenuItem.Size = new System.Drawing.Size(152, 34);
+            this.testsToolStripMenuItem.Text = "Tests";
+            this.testsToolStripMenuItem.Click += new System.EventHandler(this.testsToolStripMenuItem_Click);
+            // 
+            // relaseLicenesToolStripMenuItem
+            // 
+            this.relaseLicenesToolStripMenuItem.Name = "relaseLicenesToolStripMenuItem";
+            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(134, 29);
+            this.relaseLicenesToolStripMenuItem.Text = "Relase licenes";
             // 
             // guna2CustomGradientPanel1
             // 
@@ -135,6 +203,7 @@
             this.guna2Button1.Size = new System.Drawing.Size(226, 57);
             this.guna2Button1.TabIndex = 18;
             this.guna2Button1.Text = "Sing out";
+            this.guna2Button1.Click += new System.EventHandler(this.guna2Button1_Click);
             // 
             // bt_AccountSetting
             // 
@@ -322,74 +391,7 @@
             this.guna2ControlBox1.Name = "guna2ControlBox1";
             this.guna2ControlBox1.Size = new System.Drawing.Size(64, 54);
             this.guna2ControlBox1.TabIndex = 0;
-            // 
-            // pnlApplications
-            // 
-            this.pnlApplications.Controls.Add(this.pnlShowAppliction);
-            this.pnlApplications.Controls.Add(this.guna2Panel3);
-            this.pnlApplications.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlApplications.Location = new System.Drawing.Point(0, 0);
-            this.pnlApplications.Name = "pnlApplications";
-            this.pnlApplications.Size = new System.Drawing.Size(1374, 983);
-            this.pnlApplications.TabIndex = 0;
-            this.pnlApplications.Visible = false;
-            // 
-            // guna2Panel3
-            // 
-            this.guna2Panel3.BackColor = System.Drawing.Color.Transparent;
-            this.guna2Panel3.BorderColor = System.Drawing.Color.Gray;
-            this.guna2Panel3.Controls.Add(this.menuStrip1);
-            this.guna2Panel3.Dock = System.Windows.Forms.DockStyle.Top;
-            this.guna2Panel3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.guna2Panel3.Location = new System.Drawing.Point(0, 0);
-            this.guna2Panel3.Margin = new System.Windows.Forms.Padding(5);
-            this.guna2Panel3.Name = "guna2Panel3";
-            this.guna2Panel3.Padding = new System.Windows.Forms.Padding(10);
-            this.guna2Panel3.Size = new System.Drawing.Size(1374, 56);
-            this.guna2Panel3.TabIndex = 2;
-            // 
-            // menuStrip1
-            // 
-            this.menuStrip1.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
-            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
-            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.localLicenesToolStripMenuItem,
-            this.relaseLicenesToolStripMenuItem});
-            this.menuStrip1.Location = new System.Drawing.Point(10, 10);
-            this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(1354, 33);
-            this.menuStrip1.TabIndex = 0;
-            this.menuStrip1.Text = "menuStrip1";
-            // 
-            // localLicenesToolStripMenuItem
-            // 
-            this.localLicenesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.testsToolStripMenuItem});
-            this.localLicenesToolStripMenuItem.Name = "localLicenesToolStripMenuItem";
-            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(125, 29);
-            this.localLicenesToolStripMenuItem.Text = "Local licenes";
-            // 
-            // testsToolStripMenuItem
-            // 
-            this.testsToolStripMenuItem.Name = "testsToolStripMenuItem";
-            this.testsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.testsToolStripMenuItem.Text = "Tests";
-            this.testsToolStripMenuItem.Click += new System.EventHandler(this.testsToolStripMenuItem_Click);
-            // 
-            // relaseLicenesToolStripMenuItem
-            // 
-            this.relaseLicenesToolStripMenuItem.Name = "relaseLicenesToolStripMenuItem";
-            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(134, 29);
-            this.relaseLicenesToolStripMenuItem.Text = "Relase licenes";
-            // 
-            // pnlShowAppliction
-            // 
-            this.pnlShowAppliction.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlShowAppliction.ImeMode = System.Windows.Forms.ImeMode.On;
-            this.pnlShowAppliction.Location = new System.Drawing.Point(0, 56);
-            this.pnlShowAppliction.Name = "pnlShowAppliction";
-            this.pnlShowAppliction.Size = new System.Drawing.Size(1374, 927);
-            this.pnlShowAppliction.TabIndex = 3;
+            this.guna2ControlBox1.Click += new System.EventHandler(this.guna2ControlBox1_Click);
             // 
             // frm_MainMenue
             // 
@@ -403,18 +405,19 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frm_MainMenue";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.frm_MainMenue_FormClosed);
             this.Load += new System.EventHandler(this.frm_MainMenue_Load);
             this.guna2Panel1.ResumeLayout(false);
             this.pnlContainerMain.ResumeLayout(false);
-            this.guna2CustomGradientPanel1.ResumeLayout(false);
-            this.guna2CustomGradientPanel1.PerformLayout();
-            this.guna2Panel2.ResumeLayout(false);
-            this.guna2Panel2.PerformLayout();
             this.pnlApplications.ResumeLayout(false);
             this.guna2Panel3.ResumeLayout(false);
             this.guna2Panel3.PerformLayout();
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
+            this.guna2CustomGradientPanel1.ResumeLayout(false);
+            this.guna2CustomGradientPanel1.PerformLayout();
+            this.guna2Panel2.ResumeLayout(false);
+            this.guna2Panel2.PerformLayout();
             this.ResumeLayout(false);
 
         }
