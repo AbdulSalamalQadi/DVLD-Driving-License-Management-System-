@@ -125,6 +125,12 @@
     <Compile Include="People\uct_ManagePeople.Designer.cs">
       <DependentUpon>uct_ManagePeople.cs</DependentUpon>
     </Compile>
+    <Compile Include="uct_ManageUsers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uct_ManageUsers.Designer.cs">
+      <DependentUpon>uct_ManageUsers.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="People\frm_FindPerson.resx">
       <DependentUpon>frm_FindPerson.cs</DependentUpon>
     </EmbeddedResource>
@@ -319,6 +325,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\WallPaper2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Users\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

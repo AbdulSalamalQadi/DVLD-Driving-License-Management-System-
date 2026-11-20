@@ -305,7 +305,18 @@ INSERT INTO Users
         DataTable dataTable = new DataTable();
 
         SqlConnection connection = new SqlConnection(clsDataAccessSetting.ConnectionString);
-        string Query = @"select * from Users ";
+        string Query = @"SELECT     Users.UserID,
+           Users.PersonID, 
+
+            People.FirstName + ' ' +
+            People.SecondName + ' ' +
+            ISNULL(dbo.People.ThirdName, '') + ' ' +
+            People.LastName AS FullName,
+
+           Users.UserName,
+           Users.IsActive
+     FROM   Users INNER JOIN
+             People ON Users.PersonID = People.PersonID ";
         SqlCommand cmd = new SqlCommand(Query, connection);
 
 
