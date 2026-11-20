@@ -47,8 +47,9 @@
     <Reference Include="Guna.UI2, Version=2.0.4.8, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
       <HintPath>packages\Guna.UI2.WinForms.2.0.4.8\lib\net48\Guna.UI2.dll</HintPath>
     </Reference>
-    <Reference Include="MyFileStorage">
-      <HintPath>..\Practice-SystemIO\MyFileStorage\bin\Debug\MyFileStorage.dll</HintPath>
+    <Reference Include="MyFileStorage, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Practice-SystemIO\MyFileStorage\bin\Debug\MyFileStorage.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -66,6 +67,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="clsGlobal.cs" />
     <Compile Include="People\frm_FindPerson.cs">
       <SubType>Form</SubType>
     </Compile>

@@ -91,6 +91,7 @@ namespace DVLD_UI
        
         private void guna2Button1_Click(object sender, EventArgs e)
         {
+          
             Application.OpenForms[0].Show();
             this.Close();
         }

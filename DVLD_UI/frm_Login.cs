@@ -16,7 +16,7 @@ namespace DVLD_UI
     public partial class frm_Login : Form
     {
        
-        clsUsers _CurrentUser;
+        
         private string _UserName;
         private string _Password;
         public string UserName
@@ -32,9 +32,20 @@ namespace DVLD_UI
       
         void _ResetLoginScreen()
         {
-            txtbUserName.Text = "Msaqer77";
-            txtbPassword.Text = "1234";
-            cbRememberMy.Checked = false;
+           if(clsGlobal.LoadLoginInfoForRememberMy())
+            {
+                txtbUserName.Text=clsGlobal.UserName.Trim();
+                txtbPassword.Text=clsGlobal.Password.Trim();
+                cbRememberMy.Checked = true;
+           }
+           else
+            {
+                txtbUserName.Text = "";
+                txtbPassword.Text = "";
+                cbRememberMy.Checked = false;
+                  
+            }
+
         }
 
         private void guna2GradientButton1_Click(object sender, EventArgs e)
@@ -44,16 +55,21 @@ namespace DVLD_UI
             _Password = txtbPassword.Text.Trim();
             if (clsUsers.CheckUserExistForLogin(_UserName, _Password))
             {
-                _CurrentUser=clsUsers.FindByUserName(_UserName);
-                if(_CurrentUser!=null)
+                clsGlobal._CurrentUser=clsUsers.FindByUserName(_UserName);
+
+                if(clsGlobal._CurrentUser != null)
                 {
-                    if(!_CurrentUser.IsActive)
+                    if(!clsGlobal._CurrentUser.IsActive)
                     {
                         MessageBox.Show($"User with UserName {_UserName} is not Active ,contact to your admin", " Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         return;
                     }
-                frm.Show();
+                    GetStoredCredential();
+
+
                     this.Hide();
+                    _ResetLoginScreen();
+                    frm.Show();
                 }
             }
             else
@@ -63,6 +79,20 @@ namespace DVLD_UI
                 
                     MessageBox.Show($"UserName or password  is not corrct ,try agin", " Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 
+            }
+        }
+
+
+        void GetStoredCredential()
+
+        {
+            if (cbRememberMy.Checked)
+            {
+                clsGlobal.SaveLoginInfoForRememberMy();
+            }
+            else
+            {
+                clsGlobal.ClearLoginInfoFileForRememberMy();
             }
         }
 

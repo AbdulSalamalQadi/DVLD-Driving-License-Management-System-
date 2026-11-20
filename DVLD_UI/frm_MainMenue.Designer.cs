@@ -405,7 +405,7 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frm_MainMenue";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.frm_MainMenue_FormClosed);
+           
             this.Load += new System.EventHandler(this.frm_MainMenue_Load);
             this.guna2Panel1.ResumeLayout(false);
             this.pnlContainerMain.ResumeLayout(false);
