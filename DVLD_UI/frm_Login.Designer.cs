@@ -31,14 +31,14 @@
             this.components = new System.ComponentModel.Container();
             this.guna2BorderlessForm1 = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.txtbUserName = new Guna.UI2.WinForms.Guna2TextBox();
-            this.txtbPassword = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2CustomGradientPanel2 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
             this.label3 = new System.Windows.Forms.Label();
-            this.pcbloginImage = new Guna.UI2.WinForms.Guna2PictureBox();
             this.lbLogin = new System.Windows.Forms.Label();
             this.butLogin = new Guna.UI2.WinForms.Guna2GradientButton();
             this.ctrlbClose = new Guna.UI2.WinForms.Guna2ControlBox();
             this.cbRememberMy = new System.Windows.Forms.CheckBox();
+            this.pcbloginImage = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.txtbPassword = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2CustomGradientPanel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pcbloginImage)).BeginInit();
             this.SuspendLayout();
@@ -73,35 +73,9 @@
             this.txtbUserName.PlaceholderForeColor = System.Drawing.Color.DarkGray;
             this.txtbUserName.PlaceholderText = "Enter User Name";
             this.txtbUserName.SelectedText = "";
-            this.txtbUserName.Size = new System.Drawing.Size(356, 54);
+            this.txtbUserName.Size = new System.Drawing.Size(370, 54);
             this.txtbUserName.TabIndex = 3;
             this.txtbUserName.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtbPassword
-            // 
-            this.txtbPassword.AutoRoundedCorners = true;
-            this.txtbPassword.BorderColor = System.Drawing.SystemColors.MenuHighlight;
-            this.txtbPassword.BorderRadius = 26;
-            this.txtbPassword.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.txtbPassword.DefaultText = "";
-            this.txtbPassword.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.txtbPassword.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.txtbPassword.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txtbPassword.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txtbPassword.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
-            this.txtbPassword.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.txtbPassword.ForeColor = System.Drawing.Color.Black;
-            this.txtbPassword.HoverState.BorderColor = System.Drawing.Color.Yellow;
-            this.txtbPassword.Location = new System.Drawing.Point(724, 351);
-            this.txtbPassword.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.txtbPassword.Name = "txtbPassword";
-            this.txtbPassword.PlaceholderForeColor = System.Drawing.Color.DarkGray;
-            this.txtbPassword.PlaceholderText = "Enter Password";
-            this.txtbPassword.SelectedText = "";
-            this.txtbPassword.Size = new System.Drawing.Size(356, 54);
-            this.txtbPassword.TabIndex = 4;
-            this.txtbPassword.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtbPassword.UseSystemPasswordChar = true;
             // 
             // guna2CustomGradientPanel2
             // 
@@ -131,19 +105,6 @@
             this.label3.Size = new System.Drawing.Size(454, 208);
             this.label3.TabIndex = 34;
             this.label3.Text = "      WELCOM TO\r\n  DRIVING + VEHICLE\r\nLICENSE DEPARTMENT\r\n     (DVLD) SYSTEM";
-            // 
-            // pcbloginImage
-            // 
-            this.pcbloginImage.BackColor = System.Drawing.Color.Transparent;
-            this.pcbloginImage.Image = global::DVLD_UI.Properties.Resources.IconLogo;
-            this.pcbloginImage.ImageRotate = 0F;
-            this.pcbloginImage.InitialImage = null;
-            this.pcbloginImage.Location = new System.Drawing.Point(178, 157);
-            this.pcbloginImage.Name = "pcbloginImage";
-            this.pcbloginImage.Size = new System.Drawing.Size(205, 180);
-            this.pcbloginImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pcbloginImage.TabIndex = 33;
-            this.pcbloginImage.TabStop = false;
             // 
             // lbLogin
             // 
@@ -207,6 +168,49 @@
             this.cbRememberMy.Text = "Remember My";
             this.cbRememberMy.UseVisualStyleBackColor = true;
             this.cbRememberMy.CheckedChanged += new System.EventHandler(this.cbRememberMy_CheckedChanged);
+            // 
+            // pcbloginImage
+            // 
+            this.pcbloginImage.BackColor = System.Drawing.Color.Transparent;
+            this.pcbloginImage.Image = global::DVLD_UI.Properties.Resources.IconLogo;
+            this.pcbloginImage.ImageRotate = 0F;
+            this.pcbloginImage.InitialImage = null;
+            this.pcbloginImage.Location = new System.Drawing.Point(178, 157);
+            this.pcbloginImage.Name = "pcbloginImage";
+            this.pcbloginImage.Size = new System.Drawing.Size(205, 180);
+            this.pcbloginImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pcbloginImage.TabIndex = 33;
+            this.pcbloginImage.TabStop = false;
+            // 
+            // txtbPassword
+            // 
+            this.txtbPassword.AutoRoundedCorners = true;
+            this.txtbPassword.BorderColor = System.Drawing.SystemColors.MenuHighlight;
+            this.txtbPassword.BorderRadius = 26;
+            this.txtbPassword.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtbPassword.DefaultText = "";
+            this.txtbPassword.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txtbPassword.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txtbPassword.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtbPassword.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtbPassword.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+            this.txtbPassword.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtbPassword.ForeColor = System.Drawing.Color.Black;
+            this.txtbPassword.HoverState.BorderColor = System.Drawing.Color.Yellow;
+            this.txtbPassword.IconRight = global::DVLD_UI.Properties.Resources.icons8_eye_48;
+            this.txtbPassword.IconRightOffset = new System.Drawing.Point(5, 0);
+            this.txtbPassword.Location = new System.Drawing.Point(724, 351);
+            this.txtbPassword.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.txtbPassword.Name = "txtbPassword";
+            this.txtbPassword.PlaceholderForeColor = System.Drawing.Color.DarkGray;
+            this.txtbPassword.PlaceholderText = "Enter Password";
+            this.txtbPassword.SelectedText = "";
+            this.txtbPassword.Size = new System.Drawing.Size(370, 54);
+            this.txtbPassword.TabIndex = 4;
+            this.txtbPassword.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            this.txtbPassword.UseSystemPasswordChar = true;
+            this.txtbPassword.IconRightClick += new System.EventHandler(this.txtbPassword_IconRightClick);
+            this.txtbPassword.TextChanged += new System.EventHandler(this.txtbPassword_TextChanged);
             // 
             // frm_Login
             // 

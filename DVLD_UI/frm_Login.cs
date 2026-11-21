@@ -30,6 +30,15 @@ namespace DVLD_UI
         }
 
       
+        void _ShowIconPassword()
+        {
+            if (!clsValidation.Empty(txtbPassword.Text))
+                txtbPassword.IconRight = Properties.Resources.icons8_eye_48;
+            else
+            {
+                txtbPassword.IconRight = null;
+            }
+        }
         void _ResetLoginScreen()
         {
            if(clsGlobal.LoadLoginInfoForRememberMy())
@@ -40,11 +49,14 @@ namespace DVLD_UI
            }
            else
             {
+
                 txtbUserName.Text = "";
                 txtbPassword.Text = "";
                 cbRememberMy.Checked = false;
+              
                   
             }
+            _ShowIconPassword();
 
         }
 
@@ -109,6 +121,27 @@ namespace DVLD_UI
         {
             
             _ResetLoginScreen();
+          
+        }
+
+        private void txtbPassword_IconRightClick(object sender, EventArgs e)
+        {
+            if(txtbPassword.UseSystemPasswordChar)
+            {
+                txtbPassword.UseSystemPasswordChar = false;
+                txtbPassword.IconRight = Properties.Resources.Hide_PassWorsd;
+            }
+            else
+            {
+              
+                txtbPassword.UseSystemPasswordChar = true;
+                txtbPassword.IconRight = Properties.Resources.icons8_eye_48;
+            }
+        }
+
+        private void txtbPassword_TextChanged(object sender, EventArgs e)
+        {
+            _ShowIconPassword();
         }
     }
 }

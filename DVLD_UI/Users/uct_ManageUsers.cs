@@ -186,5 +186,19 @@ namespace DVLD_UI
                 e.Handled=!char.IsDigit(e.KeyChar)&&!char.IsControl(e.KeyChar);
             }
         }
+
+        private void showDetailsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int UserID = (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
+            frm_UserInfo frm_UserInfo = new frm_UserInfo(UserID);
+            frm_UserInfo.ShowDialog();
+        }
+
+        private void dgvUsersInfo_DoubleClick(object sender, EventArgs e)
+        {
+            int UserID = (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
+            frm_UserInfo frm_UserInfo = new frm_UserInfo(UserID);
+            frm_UserInfo.ShowDialog();
+        }
     }
 }

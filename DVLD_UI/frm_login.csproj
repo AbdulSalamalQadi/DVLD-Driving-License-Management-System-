@@ -64,6 +64,12 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="clsGlobal.cs" />
+    <Compile Include="frm_UserInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_UserInfo.Designer.cs">
+      <DependentUpon>frm_UserInfo.cs</DependentUpon>
+    </Compile>
     <Compile Include="People\frm_FindPerson.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -121,12 +127,21 @@
     <Compile Include="People\uct_ManagePeople.Designer.cs">
       <DependentUpon>uct_ManagePeople.cs</DependentUpon>
     </Compile>
+    <Compile Include="uct_UserCard.Info.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uct_UserCard.Info.Designer.cs">
+      <DependentUpon>uct_UserCard.Info.cs</DependentUpon>
+    </Compile>
     <Compile Include="Users\uct_ManageUsers.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Users\uct_ManageUsers.Designer.cs">
       <DependentUpon>uct_ManageUsers.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="frm_UserInfo.resx">
+      <DependentUpon>frm_UserInfo.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="People\frm_FindPerson.resx">
       <DependentUpon>frm_FindPerson.cs</DependentUpon>
     </EmbeddedResource>
@@ -163,6 +178,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="People\uct_ManagePeople.resx">
       <DependentUpon>uct_ManagePeople.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uct_UserCard.Info.resx">
+      <DependentUpon>uct_UserCard.Info.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Users\uct_ManageUsers.resx">
       <DependentUpon>uct_ManageUsers.cs</DependentUpon>
@@ -327,6 +345,27 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icons8-key-500.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-badge-481.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-login-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-natural-user-interface-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-users-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-male-user-group-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-eye-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Hide PassWorsd.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

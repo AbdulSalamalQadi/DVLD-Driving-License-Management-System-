@@ -7,14 +7,38 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using DVLD_BusinessLayer;
+using clsMyValidation;
+
 
 namespace DVLD_UI
 {
     public partial class frm_UserInfo : Form
     {
-        public frm_UserInfo()
+
+        private int _UserId = -1; 
+                
+        public frm_UserInfo(int UserId)
         {
+
             InitializeComponent();
+            _UserId = UserId;
+            
+        }
+
+        private void frm_UserInfo_Load(object sender, EventArgs e)
+        {
+            if (_UserId <= 0)
+            {
+                MessageBox.Show($"User with ID {_UserId} is not Correct ", " Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            uctrlUserCardInformation.LoadUersData(_UserId);
+        }
+
+        private void butClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

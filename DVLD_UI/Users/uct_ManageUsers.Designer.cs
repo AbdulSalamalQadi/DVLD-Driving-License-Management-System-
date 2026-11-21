@@ -34,25 +34,26 @@
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.CmbFilterMode = new System.Windows.Forms.ComboBox();
             this.LbRowsCounts = new System.Windows.Forms.Label();
-            this.ImgBtnAddNewUser = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.txbFilter = new Guna.UI2.WinForms.Guna2TextBox();
             this.lbFilter = new System.Windows.Forms.Label();
-            this.lbManageUsers = new System.Windows.Forms.Label();
             this.lbRecordsCounts = new System.Windows.Forms.Label();
             this.guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
             this.dgvUsersInfo = new Guna.UI2.WinForms.Guna2DataGridView();
             this.ctxmstMangeUser = new Guna.UI2.WinForms.Guna2ContextMenuStrip();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
+            this.lbManageUsers = new System.Windows.Forms.Label();
+            this.ImgBtnAddNewUser = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.txbFilter = new Guna.UI2.WinForms.Guna2TextBox();
+            this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addNewUserToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.EditUserToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.deleteUserToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
             this.changePasswordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
             this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.phoneCallToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.guna2Panel1.SuspendLayout();
             this.guna2Panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsersInfo)).BeginInit();
@@ -64,6 +65,7 @@
             this.guna2Panel1.BackColor = System.Drawing.Color.Transparent;
             this.guna2Panel1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.guna2Panel1.BorderRadius = 10;
+            this.guna2Panel1.Controls.Add(this.guna2ImageButton1);
             this.guna2Panel1.Controls.Add(this.CmbFilterMode);
             this.guna2Panel1.Controls.Add(this.LbRowsCounts);
             this.guna2Panel1.Controls.Add(this.ImgBtnAddNewUser);
@@ -107,47 +109,6 @@
             this.LbRowsCounts.TabIndex = 31;
             this.LbRowsCounts.Text = "0";
             // 
-            // ImgBtnAddNewUser
-            // 
-            this.ImgBtnAddNewUser.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.ImgBtnAddNewUser.HoverState.ImageSize = new System.Drawing.Size(64, 64);
-            this.ImgBtnAddNewUser.Image = global::DVLD_UI.Properties.Resources.icons8_add_user_male_50;
-            this.ImgBtnAddNewUser.ImageOffset = new System.Drawing.Point(0, 0);
-            this.ImgBtnAddNewUser.ImageRotate = 0F;
-            this.ImgBtnAddNewUser.ImageSize = new System.Drawing.Size(50, 50);
-            this.ImgBtnAddNewUser.Location = new System.Drawing.Point(1471, 212);
-            this.ImgBtnAddNewUser.Name = "ImgBtnAddNewUser";
-            this.ImgBtnAddNewUser.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.ImgBtnAddNewUser.Size = new System.Drawing.Size(96, 94);
-            this.ImgBtnAddNewUser.TabIndex = 30;
-            // 
-            // txbFilter
-            // 
-            this.txbFilter.AutoRoundedCorners = true;
-            this.txbFilter.BorderColor = System.Drawing.Color.SteelBlue;
-            this.txbFilter.BorderRadius = 14;
-            this.txbFilter.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.txbFilter.DefaultText = "";
-            this.txbFilter.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.txbFilter.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.txbFilter.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txbFilter.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txbFilter.FocusedState.BorderColor = System.Drawing.Color.Red;
-            this.txbFilter.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.txbFilter.ForeColor = System.Drawing.Color.Black;
-            this.txbFilter.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txbFilter.IconRight = global::DVLD_UI.Properties.Resources.icons8_search_50;
-            this.txbFilter.Location = new System.Drawing.Point(432, 276);
-            this.txbFilter.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.txbFilter.Name = "txbFilter";
-            this.txbFilter.PlaceholderText = "";
-            this.txbFilter.SelectedText = "";
-            this.txbFilter.Size = new System.Drawing.Size(255, 30);
-            this.txbFilter.TabIndex = 29;
-            this.txbFilter.Visible = false;
-            this.txbFilter.TextChanged += new System.EventHandler(this.txbFilter_TextChanged);
-            this.txbFilter.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txbFilter_KeyPress);
-            // 
             // lbFilter
             // 
             this.lbFilter.AutoSize = true;
@@ -159,20 +120,6 @@
             this.lbFilter.Size = new System.Drawing.Size(105, 26);
             this.lbFilter.TabIndex = 27;
             this.lbFilter.Text = "Filter By";
-            // 
-            // lbManageUsers
-            // 
-            this.lbManageUsers.AutoSize = true;
-            this.lbManageUsers.BackColor = System.Drawing.Color.Transparent;
-            this.lbManageUsers.Font = new System.Drawing.Font("MV Boli", 30F, System.Drawing.FontStyle.Bold);
-            this.lbManageUsers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.lbManageUsers.Image = global::DVLD_UI.Properties.Resources.icons8_administrator_male_501;
-            this.lbManageUsers.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.lbManageUsers.Location = new System.Drawing.Point(540, 53);
-            this.lbManageUsers.Name = "lbManageUsers";
-            this.lbManageUsers.Size = new System.Drawing.Size(422, 158);
-            this.lbManageUsers.TabIndex = 7;
-            this.lbManageUsers.Text = "\r\nManage Users";
             // 
             // lbRecordsCounts
             // 
@@ -247,6 +194,7 @@
             this.dgvUsersInfo.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Tahoma", 8F);
             this.dgvUsersInfo.ThemeStyle.RowsStyle.Height = 29;
             this.dgvUsersInfo.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.SkyBlue;
+            this.dgvUsersInfo.DoubleClick += new System.EventHandler(this.dgvUsersInfo_DoubleClick);
             // 
             // ctxmstMangeUser
             // 
@@ -274,12 +222,81 @@
             this.ctxmstMangeUser.RenderStyle.SelectionForeColor = System.Drawing.Color.White;
             this.ctxmstMangeUser.RenderStyle.SeparatorColor = System.Drawing.Color.Gainsboro;
             this.ctxmstMangeUser.RenderStyle.TextRenderingHint = System.Drawing.Text.TextRenderingHint.SystemDefault;
-            this.ctxmstMangeUser.Size = new System.Drawing.Size(249, 285);
+            this.ctxmstMangeUser.Size = new System.Drawing.Size(235, 252);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(245, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(231, 6);
+            // 
+            // toolStripSeparator2
+            // 
+            this.toolStripSeparator2.Name = "toolStripSeparator2";
+            this.toolStripSeparator2.Size = new System.Drawing.Size(231, 6);
+            // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(231, 6);
+            // 
+            // toolStripMenuItem2
+            // 
+            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(231, 6);
+            // 
+            // lbManageUsers
+            // 
+            this.lbManageUsers.AutoSize = true;
+            this.lbManageUsers.BackColor = System.Drawing.Color.Transparent;
+            this.lbManageUsers.Font = new System.Drawing.Font("MV Boli", 30F, System.Drawing.FontStyle.Bold);
+            this.lbManageUsers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.lbManageUsers.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.lbManageUsers.Location = new System.Drawing.Point(540, 114);
+            this.lbManageUsers.Name = "lbManageUsers";
+            this.lbManageUsers.Size = new System.Drawing.Size(422, 79);
+            this.lbManageUsers.TabIndex = 7;
+            this.lbManageUsers.Text = "Manage Users";
+            // 
+            // ImgBtnAddNewUser
+            // 
+            this.ImgBtnAddNewUser.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.ImgBtnAddNewUser.HoverState.ImageSize = new System.Drawing.Size(64, 64);
+            this.ImgBtnAddNewUser.Image = global::DVLD_UI.Properties.Resources.icons8_add_male_user_group_48;
+            this.ImgBtnAddNewUser.ImageOffset = new System.Drawing.Point(0, 0);
+            this.ImgBtnAddNewUser.ImageRotate = 0F;
+            this.ImgBtnAddNewUser.ImageSize = new System.Drawing.Size(50, 50);
+            this.ImgBtnAddNewUser.Location = new System.Drawing.Point(1471, 212);
+            this.ImgBtnAddNewUser.Name = "ImgBtnAddNewUser";
+            this.ImgBtnAddNewUser.PressedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.ImgBtnAddNewUser.Size = new System.Drawing.Size(96, 94);
+            this.ImgBtnAddNewUser.TabIndex = 30;
+            // 
+            // txbFilter
+            // 
+            this.txbFilter.AutoRoundedCorners = true;
+            this.txbFilter.BorderColor = System.Drawing.Color.SteelBlue;
+            this.txbFilter.BorderRadius = 14;
+            this.txbFilter.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txbFilter.DefaultText = "";
+            this.txbFilter.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txbFilter.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txbFilter.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txbFilter.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txbFilter.FocusedState.BorderColor = System.Drawing.Color.Red;
+            this.txbFilter.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txbFilter.ForeColor = System.Drawing.Color.Black;
+            this.txbFilter.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.txbFilter.IconRight = global::DVLD_UI.Properties.Resources.icons8_search_50;
+            this.txbFilter.Location = new System.Drawing.Point(432, 276);
+            this.txbFilter.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.txbFilter.Name = "txbFilter";
+            this.txbFilter.PlaceholderText = "";
+            this.txbFilter.SelectedText = "";
+            this.txbFilter.Size = new System.Drawing.Size(255, 30);
+            this.txbFilter.TabIndex = 29;
+            this.txbFilter.Visible = false;
+            this.txbFilter.TextChanged += new System.EventHandler(this.txbFilter_TextChanged);
+            this.txbFilter.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txbFilter_KeyPress);
             // 
             // showDetailsToolStripMenuItem
             // 
@@ -287,67 +304,67 @@
             this.showDetailsToolStripMenuItem.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
             this.showDetailsToolStripMenuItem.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(234, 32);
             this.showDetailsToolStripMenuItem.Text = "  Show Details";
             this.showDetailsToolStripMenuItem.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.showDetailsToolStripMenuItem.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripSeparator2
-            // 
-            this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(245, 6);
+            this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
             // 
             // addNewUserToolStripMenuItem
             // 
             this.addNewUserToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_add_user_male_50;
             this.addNewUserToolStripMenuItem.Name = "addNewUserToolStripMenuItem";
-            this.addNewUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.addNewUserToolStripMenuItem.Size = new System.Drawing.Size(234, 32);
             this.addNewUserToolStripMenuItem.Text = "  Add New Person";
             // 
             // EditUserToolStripMenuItem
             // 
             this.EditUserToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_synchronize_50;
             this.EditUserToolStripMenuItem.Name = "EditUserToolStripMenuItem";
-            this.EditUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.EditUserToolStripMenuItem.Size = new System.Drawing.Size(234, 32);
             this.EditUserToolStripMenuItem.Text = "  Edit";
             // 
             // deleteUserToolStripMenuItem
             // 
             this.deleteUserToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_trash_500;
             this.deleteUserToolStripMenuItem.Name = "deleteUserToolStripMenuItem";
-            this.deleteUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.deleteUserToolStripMenuItem.Size = new System.Drawing.Size(234, 32);
             this.deleteUserToolStripMenuItem.Text = "  Delete ";
-            // 
-            // toolStripMenuItem1
-            // 
-            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(245, 6);
             // 
             // changePasswordToolStripMenuItem
             // 
             this.changePasswordToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_key_500;
             this.changePasswordToolStripMenuItem.Name = "changePasswordToolStripMenuItem";
-            this.changePasswordToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.changePasswordToolStripMenuItem.Size = new System.Drawing.Size(234, 32);
             this.changePasswordToolStripMenuItem.Text = "Change Password";
-            // 
-            // toolStripMenuItem2
-            // 
-            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(245, 6);
             // 
             // sendEmailToolStripMenuItem
             // 
             this.sendEmailToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_gmail_48;
             this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
-            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(234, 32);
             this.sendEmailToolStripMenuItem.Text = "  Send Email";
             // 
             // phoneCallToolStripMenuItem
             // 
             this.phoneCallToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_call_48;
             this.phoneCallToolStripMenuItem.Name = "phoneCallToolStripMenuItem";
-            this.phoneCallToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.phoneCallToolStripMenuItem.Size = new System.Drawing.Size(234, 32);
             this.phoneCallToolStripMenuItem.Text = "  Phone Call";
+            // 
+            // guna2ImageButton1
+            // 
+            this.guna2ImageButton1.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton1.HoverState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton1.Image = global::DVLD_UI.Properties.Resources.icons8_users_48;
+            this.guna2ImageButton1.ImageOffset = new System.Drawing.Point(0, 0);
+            this.guna2ImageButton1.ImageRotate = 0F;
+            this.guna2ImageButton1.ImageSize = new System.Drawing.Size(90, 90);
+            this.guna2ImageButton1.Location = new System.Drawing.Point(697, 27);
+            this.guna2ImageButton1.Name = "guna2ImageButton1";
+            this.guna2ImageButton1.PressedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton1.Size = new System.Drawing.Size(96, 94);
+            this.guna2ImageButton1.TabIndex = 33;
             // 
             // uct_ManageUsers
             // 
@@ -390,5 +407,6 @@
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem changePasswordToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
+        private Guna.UI2.WinForms.Guna2ImageButton guna2ImageButton1;
     }
 }
