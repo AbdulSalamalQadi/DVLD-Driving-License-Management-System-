@@ -34,16 +34,29 @@
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.CmbFilterMode = new System.Windows.Forms.ComboBox();
             this.LbRowsCounts = new System.Windows.Forms.Label();
+            this.ImgBtnAddNewUser = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.txbFilter = new Guna.UI2.WinForms.Guna2TextBox();
             this.lbFilter = new System.Windows.Forms.Label();
+            this.lbManageUsers = new System.Windows.Forms.Label();
             this.lbRecordsCounts = new System.Windows.Forms.Label();
             this.guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
             this.dgvUsersInfo = new Guna.UI2.WinForms.Guna2DataGridView();
-            this.ImgBtnAddNewUser = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.txbFilter = new Guna.UI2.WinForms.Guna2TextBox();
-            this.lbManageUsers = new System.Windows.Forms.Label();
+            this.ctxmstMangeUser = new Guna.UI2.WinForms.Guna2ContextMenuStrip();
+            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
+            this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
+            this.addNewUserToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.EditUserToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.deleteUserToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
+            this.changePasswordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
+            this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.phoneCallToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.guna2Panel1.SuspendLayout();
             this.guna2Panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsersInfo)).BeginInit();
+            this.ctxmstMangeUser.SuspendLayout();
             this.SuspendLayout();
             // 
             // guna2Panel1
@@ -72,11 +85,15 @@
             this.CmbFilterMode.Items.AddRange(new object[] {
             "Noun",
             "User ID",
-            "User Name"});
+            "Person ID",
+            "User Name",
+            "Full Name",
+            "Is Active"});
             this.CmbFilterMode.Location = new System.Drawing.Point(163, 272);
             this.CmbFilterMode.Name = "CmbFilterMode";
             this.CmbFilterMode.Size = new System.Drawing.Size(217, 27);
             this.CmbFilterMode.TabIndex = 32;
+            this.CmbFilterMode.SelectedIndexChanged += new System.EventHandler(this.CmbFilterMode_SelectedIndexChanged);
             // 
             // LbRowsCounts
             // 
@@ -89,91 +106,6 @@
             this.LbRowsCounts.Size = new System.Drawing.Size(27, 26);
             this.LbRowsCounts.TabIndex = 31;
             this.LbRowsCounts.Text = "0";
-            // 
-            // lbFilter
-            // 
-            this.lbFilter.AutoSize = true;
-            this.lbFilter.BackColor = System.Drawing.Color.Transparent;
-            this.lbFilter.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
-            this.lbFilter.ForeColor = System.Drawing.Color.Black;
-            this.lbFilter.Location = new System.Drawing.Point(35, 270);
-            this.lbFilter.Name = "lbFilter";
-            this.lbFilter.Size = new System.Drawing.Size(105, 26);
-            this.lbFilter.TabIndex = 27;
-            this.lbFilter.Text = "Filter By";
-            // 
-            // lbRecordsCounts
-            // 
-            this.lbRecordsCounts.AutoSize = true;
-            this.lbRecordsCounts.BackColor = System.Drawing.Color.Transparent;
-            this.lbRecordsCounts.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
-            this.lbRecordsCounts.ForeColor = System.Drawing.Color.Red;
-            this.lbRecordsCounts.Location = new System.Drawing.Point(23, 943);
-            this.lbRecordsCounts.Name = "lbRecordsCounts";
-            this.lbRecordsCounts.Size = new System.Drawing.Size(158, 26);
-            this.lbRecordsCounts.TabIndex = 26;
-            this.lbRecordsCounts.Text = "# Records  : ";
-            // 
-            // guna2Panel2
-            // 
-            this.guna2Panel2.BorderColor = System.Drawing.Color.Silver;
-            this.guna2Panel2.BorderRadius = 30;
-            this.guna2Panel2.BorderThickness = 1;
-            this.guna2Panel2.Controls.Add(this.dgvUsersInfo);
-            this.guna2Panel2.FillColor = System.Drawing.Color.White;
-            this.guna2Panel2.Location = new System.Drawing.Point(20, 327);
-            this.guna2Panel2.Name = "guna2Panel2";
-            this.guna2Panel2.Padding = new System.Windows.Forms.Padding(20);
-            this.guna2Panel2.Size = new System.Drawing.Size(1567, 588);
-            this.guna2Panel2.TabIndex = 0;
-            // 
-            // dgvUsersInfo
-            // 
-            this.dgvUsersInfo.AllowUserToAddRows = false;
-            this.dgvUsersInfo.AllowUserToResizeColumns = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            this.dgvUsersInfo.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            this.dgvUsersInfo.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
-            this.dgvUsersInfo.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.Single;
-            this.dgvUsersInfo.ClipboardCopyMode = System.Windows.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
-            this.dgvUsersInfo.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Tahoma", 8F);
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvUsersInfo.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvUsersInfo.ColumnHeadersHeight = 30;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Tahoma", 8F);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.LightBlue;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvUsersInfo.DefaultCellStyle = dataGridViewCellStyle3;
-            this.dgvUsersInfo.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dgvUsersInfo.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.dgvUsersInfo.Location = new System.Drawing.Point(20, 20);
-            this.dgvUsersInfo.Name = "dgvUsersInfo";
-            this.dgvUsersInfo.ReadOnly = true;
-            this.dgvUsersInfo.RowHeadersVisible = false;
-            this.dgvUsersInfo.RowHeadersWidth = 62;
-            this.dgvUsersInfo.RowTemplate.Height = 29;
-            this.dgvUsersInfo.Size = new System.Drawing.Size(1527, 548);
-            this.dgvUsersInfo.TabIndex = 0;
-            this.dgvUsersInfo.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
-            this.dgvUsersInfo.ThemeStyle.HeaderStyle.BorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            this.dgvUsersInfo.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Tahoma", 8F);
-            this.dgvUsersInfo.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            this.dgvUsersInfo.ThemeStyle.HeaderStyle.Height = 30;
-            this.dgvUsersInfo.ThemeStyle.ReadOnly = true;
-            this.dgvUsersInfo.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.Single;
-            this.dgvUsersInfo.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Tahoma", 8F);
-            this.dgvUsersInfo.ThemeStyle.RowsStyle.Height = 29;
-            this.dgvUsersInfo.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.LightBlue;
             // 
             // ImgBtnAddNewUser
             // 
@@ -213,6 +145,20 @@
             this.txbFilter.Size = new System.Drawing.Size(255, 30);
             this.txbFilter.TabIndex = 29;
             this.txbFilter.Visible = false;
+            this.txbFilter.TextChanged += new System.EventHandler(this.txbFilter_TextChanged);
+            this.txbFilter.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txbFilter_KeyPress);
+            // 
+            // lbFilter
+            // 
+            this.lbFilter.AutoSize = true;
+            this.lbFilter.BackColor = System.Drawing.Color.Transparent;
+            this.lbFilter.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
+            this.lbFilter.ForeColor = System.Drawing.Color.Black;
+            this.lbFilter.Location = new System.Drawing.Point(35, 270);
+            this.lbFilter.Name = "lbFilter";
+            this.lbFilter.Size = new System.Drawing.Size(105, 26);
+            this.lbFilter.TabIndex = 27;
+            this.lbFilter.Text = "Filter By";
             // 
             // lbManageUsers
             // 
@@ -228,6 +174,181 @@
             this.lbManageUsers.TabIndex = 7;
             this.lbManageUsers.Text = "\r\nManage Users";
             // 
+            // lbRecordsCounts
+            // 
+            this.lbRecordsCounts.AutoSize = true;
+            this.lbRecordsCounts.BackColor = System.Drawing.Color.Transparent;
+            this.lbRecordsCounts.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
+            this.lbRecordsCounts.ForeColor = System.Drawing.Color.Red;
+            this.lbRecordsCounts.Location = new System.Drawing.Point(23, 943);
+            this.lbRecordsCounts.Name = "lbRecordsCounts";
+            this.lbRecordsCounts.Size = new System.Drawing.Size(158, 26);
+            this.lbRecordsCounts.TabIndex = 26;
+            this.lbRecordsCounts.Text = "# Records  : ";
+            // 
+            // guna2Panel2
+            // 
+            this.guna2Panel2.BorderColor = System.Drawing.Color.Silver;
+            this.guna2Panel2.BorderRadius = 30;
+            this.guna2Panel2.BorderThickness = 1;
+            this.guna2Panel2.Controls.Add(this.dgvUsersInfo);
+            this.guna2Panel2.FillColor = System.Drawing.Color.White;
+            this.guna2Panel2.Location = new System.Drawing.Point(20, 327);
+            this.guna2Panel2.Name = "guna2Panel2";
+            this.guna2Panel2.Padding = new System.Windows.Forms.Padding(20);
+            this.guna2Panel2.Size = new System.Drawing.Size(1567, 588);
+            this.guna2Panel2.TabIndex = 0;
+            // 
+            // dgvUsersInfo
+            // 
+            this.dgvUsersInfo.AllowUserToAddRows = false;
+            this.dgvUsersInfo.AllowUserToResizeColumns = false;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            this.dgvUsersInfo.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvUsersInfo.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
+            this.dgvUsersInfo.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.Single;
+            this.dgvUsersInfo.ClipboardCopyMode = System.Windows.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Tahoma", 8F);
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvUsersInfo.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvUsersInfo.ColumnHeadersHeight = 30;
+            this.dgvUsersInfo.ContextMenuStrip = this.ctxmstMangeUser;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Tahoma", 8F);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.SkyBlue;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvUsersInfo.DefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvUsersInfo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvUsersInfo.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.dgvUsersInfo.Location = new System.Drawing.Point(20, 20);
+            this.dgvUsersInfo.Name = "dgvUsersInfo";
+            this.dgvUsersInfo.ReadOnly = true;
+            this.dgvUsersInfo.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
+            this.dgvUsersInfo.RowHeadersVisible = false;
+            this.dgvUsersInfo.RowHeadersWidth = 62;
+            this.dgvUsersInfo.RowTemplate.Height = 29;
+            this.dgvUsersInfo.Size = new System.Drawing.Size(1527, 548);
+            this.dgvUsersInfo.TabIndex = 0;
+            this.dgvUsersInfo.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
+            this.dgvUsersInfo.ThemeStyle.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.dgvUsersInfo.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Tahoma", 8F);
+            this.dgvUsersInfo.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            this.dgvUsersInfo.ThemeStyle.HeaderStyle.Height = 30;
+            this.dgvUsersInfo.ThemeStyle.ReadOnly = true;
+            this.dgvUsersInfo.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.Single;
+            this.dgvUsersInfo.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Tahoma", 8F);
+            this.dgvUsersInfo.ThemeStyle.RowsStyle.Height = 29;
+            this.dgvUsersInfo.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.SkyBlue;
+            // 
+            // ctxmstMangeUser
+            // 
+            this.ctxmstMangeUser.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.ctxmstMangeUser.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.toolStripSeparator1,
+            this.showDetailsToolStripMenuItem,
+            this.toolStripSeparator2,
+            this.addNewUserToolStripMenuItem,
+            this.EditUserToolStripMenuItem,
+            this.deleteUserToolStripMenuItem,
+            this.toolStripMenuItem1,
+            this.changePasswordToolStripMenuItem,
+            this.toolStripMenuItem2,
+            this.sendEmailToolStripMenuItem,
+            this.phoneCallToolStripMenuItem});
+            this.ctxmstMangeUser.LayoutStyle = System.Windows.Forms.ToolStripLayoutStyle.HorizontalStackWithOverflow;
+            this.ctxmstMangeUser.Name = "ctxmstMangePeople";
+            this.ctxmstMangeUser.RenderStyle.ArrowColor = System.Drawing.Color.FromArgb(((int)(((byte)(151)))), ((int)(((byte)(143)))), ((int)(((byte)(255)))));
+            this.ctxmstMangeUser.RenderStyle.BorderColor = System.Drawing.Color.Gainsboro;
+            this.ctxmstMangeUser.RenderStyle.ColorTable = null;
+            this.ctxmstMangeUser.RenderStyle.RoundedEdges = true;
+            this.ctxmstMangeUser.RenderStyle.SelectionArrowColor = System.Drawing.Color.White;
+            this.ctxmstMangeUser.RenderStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            this.ctxmstMangeUser.RenderStyle.SelectionForeColor = System.Drawing.Color.White;
+            this.ctxmstMangeUser.RenderStyle.SeparatorColor = System.Drawing.Color.Gainsboro;
+            this.ctxmstMangeUser.RenderStyle.TextRenderingHint = System.Drawing.Text.TextRenderingHint.SystemDefault;
+            this.ctxmstMangeUser.Size = new System.Drawing.Size(249, 285);
+            // 
+            // toolStripSeparator1
+            // 
+            this.toolStripSeparator1.Name = "toolStripSeparator1";
+            this.toolStripSeparator1.Size = new System.Drawing.Size(245, 6);
+            // 
+            // showDetailsToolStripMenuItem
+            // 
+            this.showDetailsToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_resume_website_501;
+            this.showDetailsToolStripMenuItem.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
+            this.showDetailsToolStripMenuItem.RightToLeft = System.Windows.Forms.RightToLeft.No;
+            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.showDetailsToolStripMenuItem.Text = "  Show Details";
+            this.showDetailsToolStripMenuItem.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.showDetailsToolStripMenuItem.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // toolStripSeparator2
+            // 
+            this.toolStripSeparator2.Name = "toolStripSeparator2";
+            this.toolStripSeparator2.Size = new System.Drawing.Size(245, 6);
+            // 
+            // addNewUserToolStripMenuItem
+            // 
+            this.addNewUserToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_add_user_male_50;
+            this.addNewUserToolStripMenuItem.Name = "addNewUserToolStripMenuItem";
+            this.addNewUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.addNewUserToolStripMenuItem.Text = "  Add New Person";
+            // 
+            // EditUserToolStripMenuItem
+            // 
+            this.EditUserToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_synchronize_50;
+            this.EditUserToolStripMenuItem.Name = "EditUserToolStripMenuItem";
+            this.EditUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.EditUserToolStripMenuItem.Text = "  Edit";
+            // 
+            // deleteUserToolStripMenuItem
+            // 
+            this.deleteUserToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_trash_500;
+            this.deleteUserToolStripMenuItem.Name = "deleteUserToolStripMenuItem";
+            this.deleteUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.deleteUserToolStripMenuItem.Text = "  Delete ";
+            // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(245, 6);
+            // 
+            // changePasswordToolStripMenuItem
+            // 
+            this.changePasswordToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_key_500;
+            this.changePasswordToolStripMenuItem.Name = "changePasswordToolStripMenuItem";
+            this.changePasswordToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.changePasswordToolStripMenuItem.Text = "Change Password";
+            // 
+            // toolStripMenuItem2
+            // 
+            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(245, 6);
+            // 
+            // sendEmailToolStripMenuItem
+            // 
+            this.sendEmailToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_gmail_48;
+            this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.sendEmailToolStripMenuItem.Text = "  Send Email";
+            // 
+            // phoneCallToolStripMenuItem
+            // 
+            this.phoneCallToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_call_48;
+            this.phoneCallToolStripMenuItem.Name = "phoneCallToolStripMenuItem";
+            this.phoneCallToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
+            this.phoneCallToolStripMenuItem.Text = "  Phone Call";
+            // 
             // uct_ManageUsers
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 19F);
@@ -240,6 +361,7 @@
             this.guna2Panel1.PerformLayout();
             this.guna2Panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsersInfo)).EndInit();
+            this.ctxmstMangeUser.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -256,5 +378,17 @@
         private System.Windows.Forms.Label lbRecordsCounts;
         private Guna.UI2.WinForms.Guna2Panel guna2Panel2;
         private Guna.UI2.WinForms.Guna2DataGridView dgvUsersInfo;
+        private Guna.UI2.WinForms.Guna2ContextMenuStrip ctxmstMangeUser;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
+        private System.Windows.Forms.ToolStripMenuItem showDetailsToolStripMenuItem;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
+        private System.Windows.Forms.ToolStripMenuItem addNewUserToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem EditUserToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem deleteUserToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem sendEmailToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem phoneCallToolStripMenuItem;
+        private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem changePasswordToolStripMenuItem;
+        private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
     }
 }

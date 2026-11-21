@@ -75,10 +75,116 @@ namespace DVLD_UI
 
 
         }
+
+        private void _FilterAllStringColumns(string FilterBySepcialColumn, string FilterContain)
+        {
+            if (clsValidation.Empty(FilterBySepcialColumn) || clsValidation.Empty(FilterContain))
+            {
+                return;
+            }
+            else
+            {
+                _dtUsersWithSelectedColumns.DefaultView.RowFilter = $"[{FilterBySepcialColumn}]like '{FilterContain}*'";
+                _RefreshRowsCount();
+            }
+
+        }
+        private void _FilterAllIntColumns(string FilterBySepcialColumn, string FilterContain)
+        {
+            if (clsValidation.Empty(FilterBySepcialColumn) || clsValidation.Empty(FilterContain))
+            {
+                return;
+            }
+
+            if (clsValidation.ValidateInteger(FilterContain.Trim()))
+            {
+                _dtUsersWithSelectedColumns.DefaultView.RowFilter = $"[{FilterBySepcialColumn}] ={FilterContain}";
+                _RefreshRowsCount();
+            }
+        }
+        private void _FilterData()
+        {
+
+            string txbContant = txbFilter.Text.Trim();
+            string ComoBoxSelectedItem = CmbFilterMode.SelectedItem.ToString();
+
+            if (ComoBoxSelectedItem == "Person ID")
+            {
+                _FilterAllIntColumns("PersonID", txbContant);
+                return;
+            }
+
+
+            if (ComoBoxSelectedItem == "User ID")
+            {
+                _FilterAllIntColumns("UserID", txbContant);
+
+                return;
+            }
+
+            if (ComoBoxSelectedItem == "User Name")
+            {
+                _FilterAllStringColumns("UserName", txbContant);
+
+                return;
+            }
+
+            if (ComoBoxSelectedItem == "Full Name")
+            {
+                _FilterAllStringColumns("FullName", txbContant);
+
+                return;
+            }
+
+
+            if (ComoBoxSelectedItem == "Is Active")
+            {
+                //_FilterAllStringColumns("IsActive", txbContant);
+                _dtUsersWithSelectedColumns.DefaultView.RowFilter = $"[IsActive] = 1";
+                _RefreshRowsCount();
+
+                return;
+            }
+
+
+        }
         private void uct_ManageUsers_Load(object sender, EventArgs e)
         {
             _RefreshUserListData();
             _DesginDataGridVievColumns();
+        }
+
+        private void CmbFilterMode_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if(CmbFilterMode.SelectedIndex == 0)
+            {
+                txbFilter.Visible=false;
+            }
+            else
+            {
+                txbFilter.Visible=true;
+            }
+        }
+
+        private void txbFilter_TextChanged(object sender, EventArgs e)
+        {
+            if(clsValidation.Empty(txbFilter.Text.Trim()))
+            {
+                _dtUsersWithSelectedColumns.DefaultView.RowFilter = "";
+                _RefreshRowsCount();
+                return;
+              
+            }
+            _FilterData();
+        }
+
+        private void txbFilter_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if(CmbFilterMode.Text =="User ID"
+              || CmbFilterMode.Text =="Person ID")
+            {
+                e.Handled=!char.IsDigit(e.KeyChar)&&!char.IsControl(e.KeyChar);
+            }
         }
     }
 }
