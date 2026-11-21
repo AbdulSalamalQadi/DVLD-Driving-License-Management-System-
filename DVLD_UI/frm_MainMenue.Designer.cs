@@ -250,6 +250,7 @@
             this.bt_Users.Size = new System.Drawing.Size(292, 45);
             this.bt_Users.TabIndex = 16;
             this.bt_Users.Text = "Users";
+            this.bt_Users.Click += new System.EventHandler(this.bt_Users_Click);
             // 
             // bt_Drivers
             // 
@@ -405,7 +406,6 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frm_MainMenue";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-           
             this.Load += new System.EventHandler(this.frm_MainMenue_Load);
             this.guna2Panel1.ResumeLayout(false);
             this.pnlContainerMain.ResumeLayout(false);

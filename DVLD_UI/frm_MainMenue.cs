@@ -100,5 +100,17 @@ namespace DVLD_UI
         {
             Application.Exit();
         }
+        uct_ManageUsers uct_ManageUsers;
+        private void bt_Users_Click(object sender, EventArgs e)
+        {
+           
+            if (!pnlContainerMain.Controls.Contains(uct_ManageUsers) || pnlContainerMain.Controls.Count == 0)
+            {
+                uct_ManageUsers = new uct_ManageUsers();
+                uct_ManageUsers.Dock = DockStyle.Fill;
+                pnlContainerMain.Controls.Clear();
+                pnlContainerMain.Controls.Add(uct_ManageUsers);
+            }
+        }
     }
 }
