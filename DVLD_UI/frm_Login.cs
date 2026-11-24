@@ -57,7 +57,7 @@ namespace DVLD_UI
                   
             }
             _ShowIconPassword();
-
+            butLogin.Focus();
         }
 
         private void guna2GradientButton1_Click(object sender, EventArgs e)

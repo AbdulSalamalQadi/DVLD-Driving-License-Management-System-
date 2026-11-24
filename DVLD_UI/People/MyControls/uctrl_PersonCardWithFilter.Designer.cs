@@ -124,6 +124,7 @@
             this.txbFilter.Size = new System.Drawing.Size(255, 31);
             this.txbFilter.TabIndex = 53;
             this.txbFilter.TextChanged += new System.EventHandler(this.txbFilter_TextChanged);
+            this.txbFilter.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txbFilter_KeyPress);
             // 
             // lbFilter
             // 
@@ -159,8 +160,7 @@
             // 
             // uctrl_PersonCardWithFilter
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(144F, 144F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.Controls.Add(this.pnlFilter);
             this.Controls.Add(this.uctPersonCardInfo);

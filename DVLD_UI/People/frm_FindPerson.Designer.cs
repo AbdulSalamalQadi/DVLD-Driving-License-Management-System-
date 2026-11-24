@@ -29,21 +29,13 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.guna2BorderlessForm1 = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.guna2ControlBox1 = new Guna.UI2.WinForms.Guna2ControlBox();
             this.lbTitle = new System.Windows.Forms.Label();
             this.lbAddnewPerson = new System.Windows.Forms.Label();
             this.guna2ImageButton7 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.uctrl_PersonCardWithFilter1 = new DVLD_UI.uctrl_PersonCardWithFilter();
+            this.guna2BorderlessForm1 = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.SuspendLayout();
-            // 
-            // guna2BorderlessForm1
-            // 
-            this.guna2BorderlessForm1.BorderRadius = 35;
-            this.guna2BorderlessForm1.ContainerControl = this;
-            this.guna2BorderlessForm1.DockForm = false;
-            this.guna2BorderlessForm1.DockIndicatorTransparencyValue = 0.6D;
-            this.guna2BorderlessForm1.TransparentWhileDrag = true;
             // 
             // guna2ControlBox1
             // 
@@ -108,6 +100,14 @@
             this.uctrl_PersonCardWithFilter1.Size = new System.Drawing.Size(1166, 545);
             this.uctrl_PersonCardWithFilter1.TabIndex = 56;
             // 
+            // guna2BorderlessForm1
+            // 
+            this.guna2BorderlessForm1.BorderRadius = 35;
+            this.guna2BorderlessForm1.ContainerControl = this;
+            this.guna2BorderlessForm1.DockForm = false;
+            this.guna2BorderlessForm1.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2BorderlessForm1.TransparentWhileDrag = true;
+            // 
             // frm_FindPerson
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(144F, 144F);
@@ -130,12 +130,11 @@
         }
 
         #endregion
-
-        private Guna.UI2.WinForms.Guna2BorderlessForm guna2BorderlessForm1;
         private Guna.UI2.WinForms.Guna2ControlBox guna2ControlBox1;
         private Guna.UI2.WinForms.Guna2ImageButton guna2ImageButton7;
         private System.Windows.Forms.Label lbTitle;
         private System.Windows.Forms.Label lbAddnewPerson;
         private uctrl_PersonCardWithFilter uctrl_PersonCardWithFilter1;
+        private Guna.UI2.WinForms.Guna2BorderlessForm guna2BorderlessForm1;
     }
 }

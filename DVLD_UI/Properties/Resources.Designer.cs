@@ -133,6 +133,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_add_key_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-add-key-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_add_male_user_group_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-add-male-user-group-48", resourceCulture);
@@ -263,6 +273,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_chevron_right_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-chevron-right-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_communicate_50 {
             get {
                 object obj = ResourceManager.GetObject("icons8-communicate-50", resourceCulture);
@@ -386,6 +406,26 @@ namespace DVLD_UI.Properties {
         internal static System.Drawing.Bitmap icons8_news_100_21 {
             get {
                 object obj = ResourceManager.GetObject("icons8-news-100-21", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_next_48_7 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-next-48-7", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_password_window_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-password-window-48", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

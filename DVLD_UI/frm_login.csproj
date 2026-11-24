@@ -376,5 +376,17 @@
   <ItemGroup>
     <None Include="Resources\Hide PassWorsd.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-key-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-password-window-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-next-48-7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-chevron-right-48.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

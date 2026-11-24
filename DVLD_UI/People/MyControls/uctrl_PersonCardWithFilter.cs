@@ -14,19 +14,52 @@ namespace DVLD_UI
     public partial class uctrl_PersonCardWithFilter : UserControl
     {
 
+        public event Action<int> OnPersonSelected;
         private int _PersonID=-1;
         private string _NationalNo = "";
+        public int PersonID
+        {
+            get { return _PersonID; }
+        }
+
+       public int SetforShowPersonID
+        {
+            set { _PersonID = value; }
+        }
 
         public uctrl_PersonCardWithFilter()
         {
             InitializeComponent();
         }
 
+
+        protected virtual void PersonSelected(int PersonID)
+        {
+            Action<int> handler=OnPersonSelected;
+
+            if (handler != null)
+                handler(PersonID);
+        }
+
         private void uctrl_PersonCardWithFilter_Load(object sender, EventArgs e)
         {
             CmbFindPerson.SelectedIndex = 0;
         }
-        private void _SearchPerson()
+
+        public void GetPersonInfoByID(int ID)
+        {
+            if(ID<=0)
+            {
+                MessageBox.Show($"User with ID {ID} is not found ", " Can`t Find", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            txbFilter.Text= ID.ToString();
+            CmbFindPerson.SelectedIndex=0;
+            pnlFilter.Enabled=false;
+            _SearchPerson();
+        }
+        public void _SearchPerson()
         {
             if (CmbFindPerson.Text.Trim() == "Person ID")
             {
@@ -43,8 +76,12 @@ namespace DVLD_UI
                 {
                     this._NationalNo = txbFilter.Text.Trim();
                     uctPersonCardInfo.LoadPersonInfo(_NationalNo);
+                    //this is  code line for get person Id if User search Person by National No
+                    this._PersonID = uctPersonCardInfo.PersonID;
                 }
+
             }
+            PersonSelected(this._PersonID);
         }
         private void pcb_personSearch_Click(object sender, EventArgs e)
         {
@@ -62,6 +99,15 @@ namespace DVLD_UI
         private void txbFilter_TextChanged(object sender, EventArgs e)
         {
            
+        }
+
+        private void txbFilter_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if(CmbFindPerson.Text.Trim()=="Person ID")
+            {
+                e.Handled = !char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar);
+            }
+
         }
     }
 }

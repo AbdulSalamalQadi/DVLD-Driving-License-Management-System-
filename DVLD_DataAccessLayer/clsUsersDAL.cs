@@ -227,6 +227,43 @@ INSERT INTO Users
         return IsFound;
     }
 
+    public static bool IsUserByPersonIDExist(int PersonID)
+    {
+
+        bool IsFound = false;
+        SqlConnection connection = new SqlConnection(clsDataAccessSetting.ConnectionString);
+
+        string Query = @"select found=1 from Users
+                                        WHERE PersonID=@PersonID
+                                       "
+                                           ;
+        SqlCommand command = new SqlCommand(Query, connection);
+
+        command.Parameters.AddWithValue(@"PersonID", PersonID);
+
+        try
+        {
+            connection.Open();
+
+            SqlDataReader reader = command.ExecuteReader();
+
+            IsFound = reader.HasRows;
+
+            reader.Close();
+        }
+        catch (Exception)
+        {
+
+
+        }
+        finally
+        {
+            connection.Close();
+        }
+
+        return IsFound;
+    }
+
     public static bool IsUserByUserNameAndPasswordExistForLogin(string UserName,string Password)
     {
 

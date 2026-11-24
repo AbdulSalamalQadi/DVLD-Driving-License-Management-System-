@@ -200,5 +200,18 @@ namespace DVLD_UI
             frm_UserInfo frm_UserInfo = new frm_UserInfo(UserID);
             frm_UserInfo.ShowDialog();
         }
+
+        private void ImgBtnAddNewUser_Click(object sender, EventArgs e)
+        {
+            frm_AddNewUpdateUser frm_AddNewUpdateUser = new frm_AddNewUpdateUser();
+            frm_AddNewUpdateUser.ShowDialog();
+        }
+
+        private void EditUserToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int UserID = (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
+            frm_AddNewUpdateUser frm_AddNewUpdateUser= new frm_AddNewUpdateUser(UserID);
+            frm_AddNewUpdateUser.ShowDialog();
+        }
     }
 }

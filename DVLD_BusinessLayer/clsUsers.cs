@@ -100,8 +100,12 @@ public class clsUsers
     
         return clsUsersDAL.IsUserByUserNameAndPasswordExistForLogin(UserName,PassWord);
     }
+    public static bool IsUserPersonInfoExist(int PersonID)
+    {
+        return clsUsersDAL.IsUserByPersonIDExist(PersonID);
+    }
 
-     public static bool DeleteUser(int UserId)
+    public static bool DeleteUser(int UserId)
     {
         return clsUsersDAL.DeleteUserByID(UserId);
     }
