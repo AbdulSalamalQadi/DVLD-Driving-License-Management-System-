@@ -70,7 +70,7 @@ public class clsUsersDAL
             if (sqlDataReader.Read())
             {
                 IsFoud = true;
-                UserID = (int)sqlDataReader["PersonID"];
+                UserID = (int)sqlDataReader["UserID"];
                 PersonID = (int)sqlDataReader["PersonID"];
                 Password = (string)sqlDataReader["Password"];
                 IsActive = (bool)sqlDataReader["IsActive"];

@@ -18,6 +18,16 @@ namespace DVLD_UI
 
         private int _UserID;
 
+        public clsUsers UserInfo
+        {
+            get { 
+                 if( _User == null )
+                      return null;
+
+                   return _User; 
+             
+                  }
+        }
 
 
         private void _ResetUserInfo()

@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Data;
-
+using DVLD_BusinessLayer;
 
 public class clsUsers
   {
@@ -16,6 +16,7 @@ public class clsUsers
           public string Password { get; set; }
          public bool IsActive { get; set; }
              public Mode _Mode = Mode.AddNew;
+         public clsPeople UserPersonalInfo { get; set; }
               
        public clsUsers()
        {
@@ -47,6 +48,7 @@ public class clsUsers
         this.UserName=UserName;
         this.Password=Password;
         this.IsActive=IsActive;
+        this.UserPersonalInfo = clsPeople.Find(PersonID);
         _Mode = Mode.Update;
     }
 

@@ -397,5 +397,14 @@
   <ItemGroup>
     <None Include="Resources\icons8-chevron-right-48.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-save-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-security-shield-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-security-user-male-48.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

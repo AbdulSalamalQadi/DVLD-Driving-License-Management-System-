@@ -29,17 +29,17 @@
         private void InitializeComponent()
         {
             this.pnlLoginInformation = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2ImageButton2 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.lbUser_IsActive = new System.Windows.Forms.Label();
             this.lbIsActive = new System.Windows.Forms.Label();
+            this.guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.lbUser_Name = new System.Windows.Forms.Label();
             this.lbUserName = new System.Windows.Forms.Label();
+            this.guna2ImageButton7 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.lbUser_ID = new System.Windows.Forms.Label();
             this.lbUserID = new System.Windows.Forms.Label();
             this.lbLoginInfo = new System.Windows.Forms.Label();
             this.uctrlPersonInformation = new DVLD_UI.Uct_PersonInfo();
-            this.guna2ImageButton2 = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.guna2ImageButton7 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.pnlLoginInformation.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -67,6 +67,20 @@
             this.pnlLoginInformation.TabIndex = 1;
             this.pnlLoginInformation.UseTransparentBackground = true;
             // 
+            // guna2ImageButton2
+            // 
+            this.guna2ImageButton2.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton2.HoverState.ImageSize = new System.Drawing.Size(27, 27);
+            this.guna2ImageButton2.Image = global::DVLD_UI.Properties.Resources.icons8_natural_user_interface_48;
+            this.guna2ImageButton2.ImageOffset = new System.Drawing.Point(0, 0);
+            this.guna2ImageButton2.ImageRotate = 0F;
+            this.guna2ImageButton2.ImageSize = new System.Drawing.Size(25, 25);
+            this.guna2ImageButton2.Location = new System.Drawing.Point(970, 49);
+            this.guna2ImageButton2.Name = "guna2ImageButton2";
+            this.guna2ImageButton2.PressedState.ImageSize = new System.Drawing.Size(27, 27);
+            this.guna2ImageButton2.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton2.TabIndex = 61;
+            // 
             // lbUser_IsActive
             // 
             this.lbUser_IsActive.AutoSize = true;
@@ -91,6 +105,20 @@
             this.lbIsActive.TabIndex = 59;
             this.lbIsActive.Text = "Is Active :";
             // 
+            // guna2ImageButton1
+            // 
+            this.guna2ImageButton1.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton1.HoverState.ImageSize = new System.Drawing.Size(40, 40);
+            this.guna2ImageButton1.Image = global::DVLD_UI.Properties.Resources.icons8_login_48;
+            this.guna2ImageButton1.ImageOffset = new System.Drawing.Point(0, 0);
+            this.guna2ImageButton1.ImageRotate = 0F;
+            this.guna2ImageButton1.ImageSize = new System.Drawing.Size(30, 30);
+            this.guna2ImageButton1.Location = new System.Drawing.Point(594, 50);
+            this.guna2ImageButton1.Name = "guna2ImageButton1";
+            this.guna2ImageButton1.PressedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton1.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton1.TabIndex = 58;
+            // 
             // lbUser_Name
             // 
             this.lbUser_Name.AutoSize = true;
@@ -114,6 +142,20 @@
             this.lbUserName.Size = new System.Drawing.Size(144, 26);
             this.lbUserName.TabIndex = 56;
             this.lbUserName.Text = "User Name :";
+            // 
+            // guna2ImageButton7
+            // 
+            this.guna2ImageButton7.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton7.HoverState.ImageSize = new System.Drawing.Size(40, 40);
+            this.guna2ImageButton7.Image = global::DVLD_UI.Properties.Resources.icons8_badge_481;
+            this.guna2ImageButton7.ImageOffset = new System.Drawing.Point(0, 0);
+            this.guna2ImageButton7.ImageRotate = 0F;
+            this.guna2ImageButton7.ImageSize = new System.Drawing.Size(30, 30);
+            this.guna2ImageButton7.Location = new System.Drawing.Point(245, 46);
+            this.guna2ImageButton7.Name = "guna2ImageButton7";
+            this.guna2ImageButton7.PressedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton7.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton7.TabIndex = 55;
             // 
             // lbUser_ID
             // 
@@ -158,48 +200,6 @@
             this.uctrlPersonInformation.Name = "uctrlPersonInformation";
             this.uctrlPersonInformation.Size = new System.Drawing.Size(1156, 397);
             this.uctrlPersonInformation.TabIndex = 0;
-            // 
-            // guna2ImageButton2
-            // 
-            this.guna2ImageButton2.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton2.HoverState.ImageSize = new System.Drawing.Size(40, 40);
-            this.guna2ImageButton2.Image = global::DVLD_UI.Properties.Resources.icons8_natural_user_interface_48;
-            this.guna2ImageButton2.ImageOffset = new System.Drawing.Point(0, 0);
-            this.guna2ImageButton2.ImageRotate = 0F;
-            this.guna2ImageButton2.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton2.Location = new System.Drawing.Point(970, 49);
-            this.guna2ImageButton2.Name = "guna2ImageButton2";
-            this.guna2ImageButton2.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton2.Size = new System.Drawing.Size(49, 38);
-            this.guna2ImageButton2.TabIndex = 61;
-            // 
-            // guna2ImageButton1
-            // 
-            this.guna2ImageButton1.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton1.HoverState.ImageSize = new System.Drawing.Size(40, 40);
-            this.guna2ImageButton1.Image = global::DVLD_UI.Properties.Resources.icons8_login_48;
-            this.guna2ImageButton1.ImageOffset = new System.Drawing.Point(0, 0);
-            this.guna2ImageButton1.ImageRotate = 0F;
-            this.guna2ImageButton1.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton1.Location = new System.Drawing.Point(594, 50);
-            this.guna2ImageButton1.Name = "guna2ImageButton1";
-            this.guna2ImageButton1.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton1.Size = new System.Drawing.Size(49, 38);
-            this.guna2ImageButton1.TabIndex = 58;
-            // 
-            // guna2ImageButton7
-            // 
-            this.guna2ImageButton7.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton7.HoverState.ImageSize = new System.Drawing.Size(40, 40);
-            this.guna2ImageButton7.Image = global::DVLD_UI.Properties.Resources.icons8_badge_481;
-            this.guna2ImageButton7.ImageOffset = new System.Drawing.Point(0, 0);
-            this.guna2ImageButton7.ImageRotate = 0F;
-            this.guna2ImageButton7.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton7.Location = new System.Drawing.Point(245, 46);
-            this.guna2ImageButton7.Name = "guna2ImageButton7";
-            this.guna2ImageButton7.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton7.Size = new System.Drawing.Size(49, 38);
-            this.guna2ImageButton7.TabIndex = 55;
             // 
             // uct_UserCard
             // 

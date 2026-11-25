@@ -22,6 +22,12 @@ namespace DVLD_UI
             InitializeComponent();
         }
 
+
+
+       private int GetUserIDFromCurrentRowAtDataGirdView()
+        {
+            return (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
+        }
         private void _RefreshRowsCount()
         {
             if (_dtUsersWithSelectedColumns == null)
@@ -212,6 +218,13 @@ namespace DVLD_UI
             int UserID = (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
             frm_AddNewUpdateUser frm_AddNewUpdateUser= new frm_AddNewUpdateUser(UserID);
             frm_AddNewUpdateUser.ShowDialog();
+        }
+
+        private void changePasswordToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm_ChangePassword frm_ChangePassword =
+                new frm_ChangePassword(GetUserIDFromCurrentRowAtDataGirdView());
+            frm_ChangePassword.ShowDialog();
         }
     }
 }

@@ -4,33 +4,32 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using DVLD_DataAccessLayer;
-
 using System.Data;
 
 namespace DVLD_BusinessLayer
 {
     public class clsPeople
     {
-        enum Mode { AddNew=1,Update}
+        enum Mode { AddNew = 1, Update }
         public int PersonID { get; set; }
         public string FirstName { get; set; }
         public string SecondName { get; set; }
         public string ThirdName { get; set; }
         public string LastName { get; set; }
-         public string NationalNo { get; set; }
+        public string NationalNo { get; set; }
         public DateTime DateOfBirth { get; set; }
         public short Gendor { get; set; }
-        public  string   Address { get; set; }
-        public string  Phone { get; set; }
+        public string Address { get; set; }
+        public string Phone { get; set; }
         public string Email { get; set; }
-        public  int NationalityCountryID { get; set; }
-        public  string ImagePath { get; set; }
+        public int NationalityCountryID { get; set; }
+        public string ImagePath { get; set; }
         Mode _Mode;
 
         public clsCountries ConutryInfo;
         public string FullName()
         {
-            return FirstName+ " "+SecondName+" "+ThirdName+" "+LastName;
+            return FirstName + " " + SecondName + " " + ThirdName + " " + LastName;
         }
         public clsPeople()
         {
@@ -46,7 +45,7 @@ namespace DVLD_BusinessLayer
             Email = "";
             NationalityCountryID = -1;
             ImagePath = "";
-                    
+
             _Mode = Mode.AddNew;
         }
 
@@ -55,23 +54,23 @@ namespace DVLD_BusinessLayer
 
         private bool _AddNewPerson()
         {
-         
+
             this.PersonID = clsPeopleDataAccessLayer.AddNewPerson(this.FirstName, this.SecondName, this.ThirdName, this.LastName, this.NationalNo, this.DateOfBirth, this.Gendor, this.Address, this.Phone, this.Email, this.NationalityCountryID, this.ImagePath);
-         
-           return (this.PersonID!=-1);
+
+            return (this.PersonID != -1);
 
         }
         private bool _UpdatePerson()
         {
 
-            return clsPeopleDataAccessLayer.UpdatePerson(this.PersonID,this.FirstName, this.SecondName, this.ThirdName, this.LastName, this.NationalNo, this.DateOfBirth, this.Gendor, this.Address, this.Phone, this.Email, this.NationalityCountryID, this.ImagePath);
+            return clsPeopleDataAccessLayer.UpdatePerson(this.PersonID, this.FirstName, this.SecondName, this.ThirdName, this.LastName, this.NationalNo, this.DateOfBirth, this.Gendor, this.Address, this.Phone, this.Email, this.NationalityCountryID, this.ImagePath);
 
-             
+
 
         }
-        private clsPeople(int PersonID ,string FirstName,string SecondName ,string ThirdName ,string LastName,
-            string NationalNo,DateTime DateOfBirth,short Gendor,string Address ,string Phone ,string Email, int NationalityCountryID
-            ,string ImagePath)
+        private clsPeople(int PersonID, string FirstName, string SecondName, string ThirdName, string LastName,
+            string NationalNo, DateTime DateOfBirth, short Gendor, string Address, string Phone, string Email, int NationalityCountryID
+            , string ImagePath)
         {
             this.PersonID = PersonID;
             this.FirstName = FirstName;
@@ -86,7 +85,7 @@ namespace DVLD_BusinessLayer
             this.NationalityCountryID = NationalityCountryID;
             this.ConutryInfo = clsCountries.FindByID(NationalityCountryID);
             this.ImagePath = ImagePath;
-            this.Gendor= Gendor;
+            this.Gendor = Gendor;
 
             _Mode = Mode.Update;
 
@@ -94,23 +93,23 @@ namespace DVLD_BusinessLayer
         }
         public static clsPeople Find(int PersonID)
         {
-         int ID = -1;
-         string FirstName = "";
-         string SecondName = "";
-         string ThirdName = "";
-         string LastName = "";
-         string NationalNo = "";
-           DateTime DateOfBirth = DateTime.Now;
-         string Address = "";
-         string Phone = "";
-         string Email = "";
-         int NationalityCountryID = -1;
-         string ImagePath = "";
+            int ID = -1;
+            string FirstName = "";
+            string SecondName = "";
+            string ThirdName = "";
+            string LastName = "";
+            string NationalNo = "";
+            DateTime DateOfBirth = DateTime.Now;
+            string Address = "";
+            string Phone = "";
+            string Email = "";
+            int NationalityCountryID = -1;
+            string ImagePath = "";
             short Gendor = 0;
 
-            if(clsPeopleDataAccessLayer.GetPersonByID(PersonID, ref  FirstName, ref  SecondName, ref  ThirdName, ref  LastName,
-           ref  NationalNo, ref  DateOfBirth, ref  Gendor, ref  Address, ref  Phone, ref  Email, ref  NationalityCountryID
-            , ref  ImagePath))
+            if (clsPeopleDataAccessLayer.GetPersonByID(PersonID, ref FirstName, ref SecondName, ref ThirdName, ref LastName,
+           ref NationalNo, ref DateOfBirth, ref Gendor, ref Address, ref Phone, ref Email, ref NationalityCountryID
+            , ref ImagePath))
             {
                 return new clsPeople(PersonID, FirstName, SecondName, ThirdName, LastName,
              NationalNo, DateOfBirth, Gendor, Address, Phone, Email, NationalityCountryID
@@ -131,7 +130,7 @@ namespace DVLD_BusinessLayer
             string SecondName = "";
             string ThirdName = "";
             string LastName = "";
-          
+
             DateTime DateOfBirth = DateTime.Now;
             string Address = "";
             string Phone = "";
@@ -154,7 +153,7 @@ namespace DVLD_BusinessLayer
             }
         }
 
-        public static  bool IstPersonByIDExis(int PersonID)
+        public static bool IstPersonByIDExis(int PersonID)
         {
             return clsPeopleDataAccessLayer.IsPersonByIDExist(PersonID);
         }
@@ -164,22 +163,22 @@ namespace DVLD_BusinessLayer
             return clsPeopleDataAccessLayer.IsPersonByNationalNoExist(NationalNo);
         }
 
-         public static  DataTable AllPerson()
+        public static DataTable AllPerson()
         {
             return clsPeopleDataAccessLayer.GetAllPeople();
         }
 
 
-       public static bool DeletePerson(int PersonID)
+        public static bool DeletePerson(int PersonID)
         {
             return clsPeopleDataAccessLayer.DeletePersonByID(PersonID);
         }
 
-         public static bool DeletePerson(string NationalNo)
+        public static bool DeletePerson(string NationalNo)
         {
             return clsPeopleDataAccessLayer.DeletePersonByNationalNo(NationalNo);
         }
-       
+
 
 
         public bool Save()
@@ -187,9 +186,9 @@ namespace DVLD_BusinessLayer
             switch (_Mode)
             {
                 case Mode.AddNew:
-                    if(_AddNewPerson())
+                    if (_AddNewPerson())
                     {
-                        _Mode=Mode.Update;
+                        _Mode = Mode.Update;
                         return true;
 
                     }
@@ -209,6 +208,7 @@ namespace DVLD_BusinessLayer
 
             return false;
         }
-       
+
     }
 }
+
