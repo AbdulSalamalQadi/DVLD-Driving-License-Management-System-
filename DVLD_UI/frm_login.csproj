@@ -70,6 +70,12 @@
     <Compile Include="frm_AddNewUpdateUser.Designer.cs">
       <DependentUpon>frm_AddNewUpdateUser.cs</DependentUpon>
     </Compile>
+    <Compile Include="frm_ChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ChangePassword.Designer.cs">
+      <DependentUpon>frm_ChangePassword.cs</DependentUpon>
+    </Compile>
     <Compile Include="frm_UserInfo.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -147,6 +153,9 @@
     </Compile>
     <EmbeddedResource Include="frm_AddNewUpdateUser.resx">
       <DependentUpon>frm_AddNewUpdateUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_ChangePassword.resx">
+      <DependentUpon>frm_ChangePassword.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frm_UserInfo.resx">
       <DependentUpon>frm_UserInfo.cs</DependentUpon>
