@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using DVLD_BusinessLayer;
 using Guna.UI2.WinForms;
-
+using clsMyValidation;
 namespace DVLD_UI
 {
     public partial class frm_MainMenue : Form
@@ -39,8 +39,10 @@ namespace DVLD_UI
             //guna2TextBox2.Text = paserwod.ToString();
         }
 
+      
         private void bt_Applications_Click(object sender, EventArgs e)
         {
+
             if (!pnlContainerMain.Controls.Contains(pnlApplications) ||pnlContainerMain.Controls.Count==0)
             {
                 pnlContainerMain.Controls.Clear();
@@ -67,8 +69,10 @@ namespace DVLD_UI
 
         private void frm_MainMenue_Load(object sender, EventArgs e)
         {
+            
             pnlContainerMain.Controls.Clear();
             pnlApplications.Hide();
+         
         }
             Form ShowPersonPanl = new frm_ShowPersonInfo(1);
 
@@ -110,6 +114,64 @@ namespace DVLD_UI
                 uct_ManageUsers.Dock = DockStyle.Fill;
                 pnlContainerMain.Controls.Clear();
                 pnlContainerMain.Controls.Add(uct_ManageUsers);
+            }
+        }
+
+
+        void _ShowButtonsOfAccontSetting()
+        {
+            if(!pnlAccountSetitng.Visible)
+            {
+                pnlAccountSetitng.Visible = true;
+                bt_AccountSetting.CustomImages.Image = Properties.Resources.icon_up;
+                return;
+            }
+
+            if(pnlAccountSetitng.Visible)
+            {
+                pnlAccountSetitng.Visible = false;
+                bt_AccountSetting.CustomImages.Image = Properties.Resources.icon_down;
+            }
+        }
+
+        private void AccountSetting(object sender, EventArgs e)
+        {
+            _ShowButtonsOfAccontSetting();
+        }
+
+        private void butCurrentUserInfo_CheckedChanged(object sender, EventArgs e)
+        {
+            if(butCurrentUserInfo.Checked)
+            {
+                frm_UserInfo frm_UserInfo = new frm_UserInfo(clsGlobal._CurrentUser.UserID);
+                frm_UserInfo.ShowDialog();
+                butCurrentUserInfo.Checked=false;
+                pnlAccountSetitng.Visible = false;
+                bt_AccountSetting.CustomImages.Image = Properties.Resources.icon_down;
+
+            }
+        }
+
+        private void butChangPassword_CheckedChanged(object sender, EventArgs e)
+        {
+            if (butChangPassword.Checked)
+            {
+                frm_ChangePassword frm_UserInfo = new frm_ChangePassword(clsGlobal._CurrentUser.UserID);
+                frm_UserInfo.ShowDialog();
+                butChangPassword.Checked = false;
+                pnlAccountSetitng.Visible = false;
+                bt_AccountSetting.CustomImages.Image = Properties.Resources.icon_down;
+
+            }
+
+        }
+
+        private void bt_AccountSetting_CheckedChanged(object sender, EventArgs e)
+        {
+            if(bt_AccountSetting.Checked)
+            {
+                pnlContainerMain.Controls.Clear();
+                pnlContainerMain.BackgroundImage = Properties.Resources.Bacground_Image_For_DVLD; 
             }
         }
     }

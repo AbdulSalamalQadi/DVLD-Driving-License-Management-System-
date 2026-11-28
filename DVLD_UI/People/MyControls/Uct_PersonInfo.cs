@@ -22,6 +22,15 @@ namespace DVLD_UI
             InitializeComponent();
         }
 
+        public event Action<bool> Uct_PersonInfoLoadedForUpDate;
+
+        protected virtual void PersonalInfoLoadedForUpDate(bool IsUpdate)
+        {
+            Action <bool> Handler = Uct_PersonInfoLoadedForUpDate;
+           if(Handler != null)
+                Handler(IsUpdate);
+        }
+
        private bool _IsUpDatePersonFromPersonCard=false;
 
         public bool IsUpDatePersonFromPersonCard { 
@@ -139,6 +148,7 @@ namespace DVLD_UI
         {
             _IsUpDatePersonFromPersonCard = true;
             LoadPersonInfo(PersonID);
+            PersonalInfoLoadedForUpDate(_IsUpDatePersonFromPersonCard);
         }
         private void lnlbEditPersoneInfo_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {

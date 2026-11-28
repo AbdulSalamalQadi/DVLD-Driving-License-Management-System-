@@ -157,6 +157,7 @@
             this.uctPersonCardInfo.Name = "uctPersonCardInfo";
             this.uctPersonCardInfo.Size = new System.Drawing.Size(1158, 415);
             this.uctPersonCardInfo.TabIndex = 0;
+            this.uctPersonCardInfo.Uct_PersonInfoLoadedForUpDate += new System.Action<bool>(this.uctPersonCardInfo_Uct_PersonInfoLoadedForUpDate);
             // 
             // uctrl_PersonCardWithFilter
             // 

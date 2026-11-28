@@ -32,6 +32,7 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
+            this.CmbFilterbyStatus = new System.Windows.Forms.ComboBox();
             this.guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.CmbFilterMode = new System.Windows.Forms.ComboBox();
             this.LbRowsCounts = new System.Windows.Forms.Label();
@@ -65,6 +66,7 @@
             this.guna2Panel1.BackColor = System.Drawing.Color.Transparent;
             this.guna2Panel1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.guna2Panel1.BorderRadius = 10;
+            this.guna2Panel1.Controls.Add(this.CmbFilterbyStatus);
             this.guna2Panel1.Controls.Add(this.guna2ImageButton1);
             this.guna2Panel1.Controls.Add(this.CmbFilterMode);
             this.guna2Panel1.Controls.Add(this.LbRowsCounts);
@@ -80,6 +82,21 @@
             this.guna2Panel1.Padding = new System.Windows.Forms.Padding(20);
             this.guna2Panel1.Size = new System.Drawing.Size(1600, 983);
             this.guna2Panel1.TabIndex = 1;
+            // 
+            // CmbFilterbyStatus
+            // 
+            this.CmbFilterbyStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.CmbFilterbyStatus.FormattingEnabled = true;
+            this.CmbFilterbyStatus.Items.AddRange(new object[] {
+            "All",
+            "Yes",
+            "No"});
+            this.CmbFilterbyStatus.Location = new System.Drawing.Point(422, 270);
+            this.CmbFilterbyStatus.Name = "CmbFilterbyStatus";
+            this.CmbFilterbyStatus.Size = new System.Drawing.Size(174, 27);
+            this.CmbFilterbyStatus.TabIndex = 34;
+            this.CmbFilterbyStatus.Visible = false;
+            this.CmbFilterbyStatus.SelectedIndexChanged += new System.EventHandler(this.CmbFilterbyStatus_SelectedIndexChanged);
             // 
             // guna2ImageButton1
             // 
@@ -97,6 +114,7 @@
             // 
             // CmbFilterMode
             // 
+            this.CmbFilterMode.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.CmbFilterMode.FormattingEnabled = true;
             this.CmbFilterMode.Items.AddRange(new object[] {
             "Noun",
@@ -320,7 +338,8 @@
             this.addNewUserToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_add_user_male_50;
             this.addNewUserToolStripMenuItem.Name = "addNewUserToolStripMenuItem";
             this.addNewUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
-            this.addNewUserToolStripMenuItem.Text = "  Add New Person";
+            this.addNewUserToolStripMenuItem.Text = "  Add New User";
+            this.addNewUserToolStripMenuItem.Click += new System.EventHandler(this.addNewUserToolStripMenuItem_Click);
             // 
             // EditUserToolStripMenuItem
             // 
@@ -336,6 +355,7 @@
             this.deleteUserToolStripMenuItem.Name = "deleteUserToolStripMenuItem";
             this.deleteUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
             this.deleteUserToolStripMenuItem.Text = "  Delete ";
+            this.deleteUserToolStripMenuItem.Click += new System.EventHandler(this.deleteUserToolStripMenuItem_Click);
             // 
             // toolStripMenuItem1
             // 
@@ -411,5 +431,6 @@
         private System.Windows.Forms.ToolStripMenuItem changePasswordToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
         private Guna.UI2.WinForms.Guna2ImageButton guna2ImageButton1;
+        private System.Windows.Forms.ComboBox CmbFilterbyStatus;
     }
 }

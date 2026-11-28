@@ -150,6 +150,7 @@
             this.Name = "frm_UserInfo";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frm_UserInfo";
+            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.frm_UserInfo_FormClosed);
             this.Load += new System.EventHandler(this.frm_UserInfo_Load);
             this.ResumeLayout(false);
             this.PerformLayout();

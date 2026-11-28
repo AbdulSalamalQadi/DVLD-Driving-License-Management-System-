@@ -17,6 +17,12 @@ namespace DVLD_UI
         public event Action<int> OnPersonSelected;
         private int _PersonID=-1;
         private string _NationalNo = "";
+
+        private bool _IsUpdatePersonInfo;  
+        public bool IsUpdatePersonInfo
+        {
+            get { return _IsUpdatePersonInfo; }
+        }
         public int PersonID
         {
             get { return _PersonID; }
@@ -94,6 +100,9 @@ namespace DVLD_UI
             frmAddNewPerson.DataBack += uctPersonCardInfo.LoadPersonInfo;
             frmAddNewPerson.ShowDialog();
             txbFilter.Text = (uctPersonCardInfo.PersonID > 0) ? uctPersonCardInfo.PersonID.ToString() : "";
+            this._PersonID = uctPersonCardInfo.PersonID;
+            PersonSelected(this._PersonID);
+
         }
 
         private void txbFilter_TextChanged(object sender, EventArgs e)
@@ -108,6 +117,11 @@ namespace DVLD_UI
                 e.Handled = !char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar);
             }
 
+        }
+
+        private void uctPersonCardInfo_Uct_PersonInfoLoadedForUpDate(bool obj)
+        {
+            _IsUpdatePersonInfo = obj;
         }
     }
 }

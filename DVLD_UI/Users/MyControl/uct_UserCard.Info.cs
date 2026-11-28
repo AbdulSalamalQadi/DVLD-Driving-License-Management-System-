@@ -17,7 +17,7 @@ namespace DVLD_UI
         private clsUsers _User;
 
         private int _UserID;
-
+       
         public clsUsers UserInfo
         {
             get { 
@@ -28,7 +28,9 @@ namespace DVLD_UI
              
                   }
         }
-
+        private bool _IsUpDatePersonalUserInfoFromUserCard;
+        public bool IsUpDatePersonalUserInfoFromUserCard
+        { get { return _IsUpDatePersonalUserInfoFromUserCard; } }
 
         private void _ResetUserInfo()
         {
@@ -50,6 +52,7 @@ namespace DVLD_UI
             lbUser_ID.Text = _User.UserID.ToString().Trim();
             _GetUsersStatus();
             uctrlPersonInformation.LoadPersonInfo(_User.PersonID);
+
         }
 
         public void LoadUersData(int UserID)
@@ -68,7 +71,16 @@ namespace DVLD_UI
 
         public uct_UserCard()
         {
+
             InitializeComponent();
+        }
+
+        //I added event in Uc_person info ,this is event get and   check if the
+        //personal user info changed from user card  ,it is return true if it changed other return false 
+        private void uctrlPersonInformation_Uct_PersonInfoLoadedForUpDate(bool obj)
+        {
+            //this is for reload Users info if the user card update personal info 
+            _IsUpDatePersonalUserInfoFromUserCard = obj;
         }
     }
 }

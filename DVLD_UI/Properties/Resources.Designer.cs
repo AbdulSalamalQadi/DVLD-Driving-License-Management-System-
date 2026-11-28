@@ -63,6 +63,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Bacground_Image_For_DVLD {
+            get {
+                object obj = ResourceManager.GetObject("Bacground Image_For_DVLD", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Close {
             get {
                 object obj = ResourceManager.GetObject("Close", resourceCulture);
@@ -93,6 +103,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap file_0000000099a08211a1ba62c28d236b04 {
+            get {
+                object obj = ResourceManager.GetObject("file_0000000099a08211a1ba62c28d236b04", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Filter_Icon {
             get {
                 object obj = ResourceManager.GetObject("Filter_Icon", resourceCulture);
@@ -116,6 +136,26 @@ namespace DVLD_UI.Properties {
         internal static System.Drawing.Bitmap Hide_PassWorsd {
             get {
                 object obj = ResourceManager.GetObject("Hide PassWorsd", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icon_down {
+            get {
+                object obj = ResourceManager.GetObject("icon-down", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icon_up {
+            get {
+                object obj = ResourceManager.GetObject("icon-up", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -283,6 +323,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_chevron_right_481 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-chevron-right-481", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_communicate_50 {
             get {
                 object obj = ResourceManager.GetObject("icons8-communicate-50", resourceCulture);
@@ -356,6 +406,46 @@ namespace DVLD_UI.Properties {
         internal static System.Drawing.Bitmap icons8_login_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-login-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_login_48_2 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-login-48-2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_login_48_3 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-login-48-3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_login_48_4 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-login-48-4", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_login_481 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-login-481", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

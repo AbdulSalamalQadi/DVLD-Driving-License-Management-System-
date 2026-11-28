@@ -64,22 +64,22 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="clsGlobal.cs" />
-    <Compile Include="frm_AddNewUpdateUser.cs">
+    <Compile Include="Users\frm_AddNewUpdateUser.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_AddNewUpdateUser.Designer.cs">
+    <Compile Include="Users\frm_AddNewUpdateUser.Designer.cs">
       <DependentUpon>frm_AddNewUpdateUser.cs</DependentUpon>
     </Compile>
-    <Compile Include="frm_ChangePassword.cs">
+    <Compile Include="Users\frm_ChangePassword.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_ChangePassword.Designer.cs">
+    <Compile Include="Users\frm_ChangePassword.Designer.cs">
       <DependentUpon>frm_ChangePassword.cs</DependentUpon>
     </Compile>
-    <Compile Include="frm_UserInfo.cs">
+    <Compile Include="Users\frm_UserInfo.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_UserInfo.Designer.cs">
+    <Compile Include="Users\frm_UserInfo.Designer.cs">
       <DependentUpon>frm_UserInfo.cs</DependentUpon>
     </Compile>
     <Compile Include="People\frm_FindPerson.cs">
@@ -139,10 +139,10 @@
     <Compile Include="People\uct_ManagePeople.Designer.cs">
       <DependentUpon>uct_ManagePeople.cs</DependentUpon>
     </Compile>
-    <Compile Include="uct_UserCard.Info.cs">
+    <Compile Include="Users\MyControl\uct_UserCard.Info.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="uct_UserCard.Info.Designer.cs">
+    <Compile Include="Users\MyControl\uct_UserCard.Info.Designer.cs">
       <DependentUpon>uct_UserCard.Info.cs</DependentUpon>
     </Compile>
     <Compile Include="Users\uct_ManageUsers.cs">
@@ -151,13 +151,13 @@
     <Compile Include="Users\uct_ManageUsers.Designer.cs">
       <DependentUpon>uct_ManageUsers.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="frm_AddNewUpdateUser.resx">
+    <EmbeddedResource Include="Users\frm_AddNewUpdateUser.resx">
       <DependentUpon>frm_AddNewUpdateUser.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frm_ChangePassword.resx">
+    <EmbeddedResource Include="Users\frm_ChangePassword.resx">
       <DependentUpon>frm_ChangePassword.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frm_UserInfo.resx">
+    <EmbeddedResource Include="Users\frm_UserInfo.resx">
       <DependentUpon>frm_UserInfo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="People\frm_FindPerson.resx">
@@ -197,7 +197,7 @@
     <EmbeddedResource Include="People\uct_ManagePeople.resx">
       <DependentUpon>uct_ManagePeople.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="uct_UserCard.Info.resx">
+    <EmbeddedResource Include="Users\MyControl\uct_UserCard.Info.resx">
       <DependentUpon>uct_UserCard.Info.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Users\uct_ManageUsers.resx">
@@ -405,6 +405,33 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icons8-security-user-male-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-chevron-right-481.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-login-48-4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-login-48-3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-login-48-2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-login-481.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file_0000000099a08211a1ba62c28d236b04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bacground Image_For_DVLD.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

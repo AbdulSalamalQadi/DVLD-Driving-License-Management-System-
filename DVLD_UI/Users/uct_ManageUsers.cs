@@ -28,6 +28,9 @@ namespace DVLD_UI
         {
             return (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
         }
+
+
+
         private void _RefreshRowsCount()
         {
             if (_dtUsersWithSelectedColumns == null)
@@ -44,6 +47,8 @@ namespace DVLD_UI
             dgvUsersInfo.DataSource = _dtUsersWithSelectedColumns;
             _RefreshRowsCount();
         }
+
+
 
         void _DesginDataGridVievColumns()
         {
@@ -81,6 +86,9 @@ namespace DVLD_UI
 
 
         }
+
+
+
 
         private void _FilterAllStringColumns(string FilterBySepcialColumn, string FilterContain)
         {
@@ -141,19 +149,31 @@ namespace DVLD_UI
 
                 return;
             }
+        }
+        private void _FilterUsersByActiveStatus()
 
-
-            if (ComoBoxSelectedItem == "Is Active")
+        {  
+            if(CmbFilterbyStatus.SelectedItem.ToString() =="Yes")
             {
-                //_FilterAllStringColumns("IsActive", txbContant);
-                _dtUsersWithSelectedColumns.DefaultView.RowFilter = $"[IsActive] = 1";
+                _dtUsersWithSelectedColumns.DefaultView.RowFilter = $"IsActive = true";
                 _RefreshRowsCount();
-
+                return;
+            }
+            
+            if(CmbFilterbyStatus.SelectedItem.ToString() =="No")
+            {
+                _dtUsersWithSelectedColumns.DefaultView.RowFilter = $"IsActive = false";
+                _RefreshRowsCount();
                 return;
             }
 
 
+            _dtUsersWithSelectedColumns.DefaultView.RowFilter = "";
+            _RefreshRowsCount();
+            return;
         }
+
+
         private void uct_ManageUsers_Load(object sender, EventArgs e)
         {
             _RefreshUserListData();
@@ -162,13 +182,25 @@ namespace DVLD_UI
 
         private void CmbFilterMode_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if(CmbFilterMode.SelectedIndex == 0)
+            if (CmbFilterMode.SelectedItem.ToString() != "Is Active")
             {
-                txbFilter.Visible=false;
+                if (CmbFilterMode.SelectedIndex == 0)
+                {
+                    txbFilter.Visible = false;
+                    CmbFilterbyStatus.Visible = false;
+                }
+                else
+                {
+                    txbFilter.Visible = true;
+                    CmbFilterbyStatus.Visible = false;
+                }
             }
             else
             {
-                txbFilter.Visible=true;
+                if (txbFilter.Visible)
+                    txbFilter.Visible = false;
+                CmbFilterbyStatus.Visible = true;
+                CmbFilterbyStatus.SelectedIndex = 0;
             }
         }
 
@@ -195,28 +227,32 @@ namespace DVLD_UI
 
         private void showDetailsToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            int UserID = (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
+            int UserID = GetUserIDFromCurrentRowAtDataGirdView();
             frm_UserInfo frm_UserInfo = new frm_UserInfo(UserID);
+            frm_UserInfo.RefershData += _RefreshUserListData;
             frm_UserInfo.ShowDialog();
         }
 
         private void dgvUsersInfo_DoubleClick(object sender, EventArgs e)
         {
-            int UserID = (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
+            int UserID = GetUserIDFromCurrentRowAtDataGirdView();
             frm_UserInfo frm_UserInfo = new frm_UserInfo(UserID);
+            frm_UserInfo.RefershData += _RefreshUserListData;
             frm_UserInfo.ShowDialog();
         }
 
         private void ImgBtnAddNewUser_Click(object sender, EventArgs e)
         {
             frm_AddNewUpdateUser frm_AddNewUpdateUser = new frm_AddNewUpdateUser();
+            frm_AddNewUpdateUser.RefershData += _RefreshUserListData;
             frm_AddNewUpdateUser.ShowDialog();
         }
 
         private void EditUserToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            int UserID = (int)dgvUsersInfo.CurrentRow.Cells["UserID"].Value;
+            int UserID = GetUserIDFromCurrentRowAtDataGirdView();
             frm_AddNewUpdateUser frm_AddNewUpdateUser= new frm_AddNewUpdateUser(UserID);
+            frm_AddNewUpdateUser.RefershData += _RefreshUserListData;
             frm_AddNewUpdateUser.ShowDialog();
         }
 
@@ -225,6 +261,49 @@ namespace DVLD_UI
             frm_ChangePassword frm_ChangePassword =
                 new frm_ChangePassword(GetUserIDFromCurrentRowAtDataGirdView());
             frm_ChangePassword.ShowDialog();
+        }
+
+        private void deleteUserToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+            int ID = GetUserIDFromCurrentRowAtDataGirdView();
+            try
+            {
+                if (clsUsers.IsUserExist(ID))
+                {
+                   
+                    if (MessageBox.Show($"Are you Soure ,Do you want delete this is User`s ID {ID} ", "Delete ?", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                    {
+                        if (clsUsers.DeleteUser(ID))
+                        {
+                          
+                            MessageBox.Show("User deleted Sucessfuly . ", "Deleted ", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+
+                            _RefreshUserListData();
+                        }
+                        else
+                        {
+                            MessageBox.Show("User was not  deleted because he has data linked to him ", "Deleted ", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+
+            }
+        }
+
+        private void CmbFilterbyStatus_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            _FilterUsersByActiveStatus();
+        }
+
+        private void addNewUserToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm_AddNewUpdateUser frm_AddNewUpdateUser = new frm_AddNewUpdateUser();
+            frm_AddNewUpdateUser.RefershData += _RefreshUserListData;
+            frm_AddNewUpdateUser.ShowDialog();
         }
     }
 }

@@ -43,11 +43,11 @@
             this.lbLoginInfo = new System.Windows.Forms.Label();
             this.tbUserInfo = new System.Windows.Forms.TabPage();
             this.butNext = new Guna.UI2.WinForms.Guna2GradientButton();
-            this.uctrl_PersonInfoForLinkUser = new DVLD_UI.uctrl_PersonCardWithFilter();
             this.tbctrlUser = new System.Windows.Forms.TabControl();
             this.butSave = new Guna.UI2.WinForms.Guna2GradientButton();
             this.butClose = new Guna.UI2.WinForms.Guna2GradientButton();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.uctrl_PersonInfoForLinkUser = new DVLD_UI.uctrl_PersonCardWithFilter();
             this.tbLoginInfo.SuspendLayout();
             this.pnlLoginInformation.SuspendLayout();
             this.tbUserInfo.SuspendLayout();
@@ -233,6 +233,7 @@
             this.txbUserName.SelectedText = "";
             this.txbUserName.Size = new System.Drawing.Size(221, 33);
             this.txbUserName.TabIndex = 68;
+            this.txbUserName.Validating += new System.ComponentModel.CancelEventHandler(this.txbUserName_Validating);
             // 
             // guna2ImageButton4
             // 
@@ -427,15 +428,6 @@
             this.butNext.Text = "Next";
             this.butNext.Click += new System.EventHandler(this.butNext_Click);
             // 
-            // uctrl_PersonInfoForLinkUser
-            // 
-            this.uctrl_PersonInfoForLinkUser.BackColor = System.Drawing.Color.Transparent;
-            this.uctrl_PersonInfoForLinkUser.Location = new System.Drawing.Point(19, 22);
-            this.uctrl_PersonInfoForLinkUser.Name = "uctrl_PersonInfoForLinkUser";
-            this.uctrl_PersonInfoForLinkUser.Size = new System.Drawing.Size(1168, 517);
-            this.uctrl_PersonInfoForLinkUser.TabIndex = 0;
-            this.uctrl_PersonInfoForLinkUser.OnPersonSelected += new System.Action<int>(this.uctrl_PersonInfoForLinkUser_OnPersonSelected);
-            // 
             // tbctrlUser
             // 
             this.tbctrlUser.Controls.Add(this.tbUserInfo);
@@ -502,6 +494,15 @@
             // 
             this.errorProvider1.ContainerControl = this;
             // 
+            // uctrl_PersonInfoForLinkUser
+            // 
+            this.uctrl_PersonInfoForLinkUser.BackColor = System.Drawing.Color.Transparent;
+            this.uctrl_PersonInfoForLinkUser.Location = new System.Drawing.Point(19, 22);
+            this.uctrl_PersonInfoForLinkUser.Name = "uctrl_PersonInfoForLinkUser";
+            this.uctrl_PersonInfoForLinkUser.Size = new System.Drawing.Size(1168, 517);
+            this.uctrl_PersonInfoForLinkUser.TabIndex = 0;
+            this.uctrl_PersonInfoForLinkUser.OnPersonSelected += new System.Action<int>(this.uctrl_PersonInfoForLinkUser_OnPersonSelected);
+            // 
             // frm_AddNewUpdateUser
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 19F);
@@ -520,6 +521,7 @@
             this.Name = "frm_AddNewUpdateUser";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frm_AddNewUpdateUser";
+            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.frm_AddNewUpdateUser_FormClosed);
             this.Load += new System.EventHandler(this.frm_AddNewUpdateUser_Load);
             this.tbLoginInfo.ResumeLayout(false);
             this.pnlLoginInformation.ResumeLayout(false);

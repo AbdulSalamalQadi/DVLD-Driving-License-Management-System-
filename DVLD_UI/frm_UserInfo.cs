@@ -16,8 +16,9 @@ namespace DVLD_UI
     public partial class frm_UserInfo : Form
     {
 
-        private int _UserId = -1; 
-                
+        private int _UserId = -1;
+
+        public Action RefershData;
         public frm_UserInfo(int UserId)
         {
 
@@ -39,6 +40,15 @@ namespace DVLD_UI
         private void butClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void frm_UserInfo_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            if(uctrlUserCardInformation.IsUpDatePersonalUserInfoFromUserCard)
+            {
+                RefershData?.Invoke();
+            }
+
         }
     }
 }

@@ -54,6 +54,7 @@ namespace DVLD_UI
         {
             uct_UserCardForChangePassword.LoadUersData(_UserID);
             _User = uct_UserCardForChangePassword.UserInfo;
+            _ResetIconPassword();
         }
 
         private void frm_ChangePassword_Load(object sender, EventArgs e)
@@ -123,6 +124,95 @@ namespace DVLD_UI
         private void butClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+        void _ResetIconPassword()
+        {
+
+            txtbCurrentPassword.IconRight = null;
+            txtbNewPassword.IconRight = null;
+            txtConfirmNewPassWord.IconRight=null;
+        }
+
+        private void txtbCurrentPassword_TextChanged(object sender, EventArgs e)
+        {
+
+            if (!clsValidation.Empty(txtbCurrentPassword.Text))
+                txtbCurrentPassword.IconRight = Properties.Resources.icons8_eye_48;
+            else
+            {
+                txtbCurrentPassword.IconRight = null;
+
+            }
+        }
+
+        private void txtbNewPassword_TextChanged(object sender, EventArgs e)
+        {
+
+            if (!clsValidation.Empty(txtbNewPassword.Text))
+                txtbNewPassword.IconRight = Properties.Resources.icons8_eye_48;
+            else
+            {
+                txtbNewPassword.IconRight = null;
+
+            }
+        }
+
+        private void txtConfirmNewPassWord_TextChanged(object sender, EventArgs e)
+        {
+            if (!clsValidation.Empty(txtConfirmNewPassWord.Text))
+                txtConfirmNewPassWord.IconRight = Properties.Resources.icons8_eye_48;
+            else
+            {
+                txtConfirmNewPassWord.IconRight = null;
+
+            }
+        }
+
+        private void txtbCurrentPassword_IconRightClick(object sender, EventArgs e)
+        {
+
+            if(txtbCurrentPassword.UseSystemPasswordChar)
+            {
+                txtbCurrentPassword.UseSystemPasswordChar=false;
+                txtbCurrentPassword.IconRight= Properties.Resources.Hide_PassWorsd;
+
+            }
+            else
+            {
+                txtbCurrentPassword.UseSystemPasswordChar = true;
+                txtbCurrentPassword.IconRight = Properties.Resources.icons8_eye_48;
+            }
+        }
+
+        private void txtbNewPassword_IconRightClick(object sender, EventArgs e)
+        {
+            if (txtbNewPassword.UseSystemPasswordChar)
+            {
+                txtbNewPassword.UseSystemPasswordChar = false;
+                txtbNewPassword.IconRight = Properties.Resources.Hide_PassWorsd;
+
+            }
+            else
+            {
+                txtbNewPassword.UseSystemPasswordChar = true;
+                txtbNewPassword.IconRight = Properties.Resources.icons8_eye_48;
+            }
+        }
+
+        private void txtConfirmNewPassWord_IconRightClick(object sender, EventArgs e)
+        {
+
+            if (txtConfirmNewPassWord.UseSystemPasswordChar)
+            {
+                txtConfirmNewPassWord.UseSystemPasswordChar = false;
+                txtConfirmNewPassWord.IconRight = Properties.Resources.Hide_PassWorsd;
+
+            }
+            else
+            {
+                txtConfirmNewPassWord.UseSystemPasswordChar = true;
+                txtConfirmNewPassWord.IconRight = Properties.Resources.icons8_eye_48;
+            }
         }
     }
 }

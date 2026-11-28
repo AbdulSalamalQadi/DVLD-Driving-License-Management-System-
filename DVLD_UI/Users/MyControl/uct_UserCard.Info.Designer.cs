@@ -200,6 +200,7 @@
             this.uctrlPersonInformation.Name = "uctrlPersonInformation";
             this.uctrlPersonInformation.Size = new System.Drawing.Size(1156, 397);
             this.uctrlPersonInformation.TabIndex = 0;
+            this.uctrlPersonInformation.Uct_PersonInfoLoadedForUpDate += new System.Action<bool>(this.uctrlPersonInformation_Uct_PersonInfoLoadedForUpDate);
             // 
             // uct_UserCard
             // 

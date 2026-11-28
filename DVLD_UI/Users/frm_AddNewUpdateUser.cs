@@ -16,7 +16,8 @@ namespace DVLD_UI
 {
     public partial class frm_AddNewUpdateUser : Form
     {
-     
+        public  Action<int> DataBack;
+        public  Action RefershData;
         private enum Mode { AddNew = 0, Update = 1 };
 
         private Mode _Mode;
@@ -89,6 +90,8 @@ namespace DVLD_UI
             if(_AddNewOrUpdateUser.Save())
             {
                 MessageBox.Show($"User saved Successfuily  ", " Successfuily", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                DataBack?.Invoke(this._PersonID);
+                RefershData?.Invoke();
             }
             else
             {
@@ -166,7 +169,7 @@ namespace DVLD_UI
 
         private void butNext_Click(object sender, EventArgs e)
         {
-           // _PersonID = uctrl_PersonInfoForLinkUser.PersonID;
+            _PersonID = uctrl_PersonInfoForLinkUser.PersonID;
 
             if (_ValidatingLinkPersonWithUser())
             {
@@ -288,6 +291,19 @@ namespace DVLD_UI
             else
             {
                 txtbConfirmPassword.IconRight = null;
+            }
+        }
+
+        private void txbUserName_Validating(object sender, CancelEventArgs e)
+        {
+            ValidateTextBox(((Guna2TextBox)sender), e, clsValidation.Empty(txbUserName.Text.Trim()), "Must to set password");
+        }
+
+        private void frm_AddNewUpdateUser_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            if(uctrl_PersonInfoForLinkUser.IsUpdatePersonInfo)
+            {
+                RefershData?.Invoke();
             }
         }
     }

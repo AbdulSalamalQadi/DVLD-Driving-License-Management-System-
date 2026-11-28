@@ -37,25 +37,30 @@
             this.localLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.testsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.relaseLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.guna2CustomGradientPanel1 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
-            this.label1 = new System.Windows.Forms.Label();
             this.guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
             this.label2 = new System.Windows.Forms.Label();
             this.guna2ControlBox1 = new Guna.UI2.WinForms.Guna2ControlBox();
+            this.guna2CustomGradientPanel1 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
+            this.guna2GradientCircleButton1 = new Guna.UI2.WinForms.Guna2GradientCircleButton();
+            this.pnlAccountSetitng = new Guna.UI2.WinForms.Guna2Panel();
+            this.butChangPassword = new Guna.UI2.WinForms.Guna2Button();
+            this.butCurrentUserInfo = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
             this.bt_AccountSetting = new Guna.UI2.WinForms.Guna2Button();
             this.bt_Users = new Guna.UI2.WinForms.Guna2Button();
             this.bt_Drivers = new Guna.UI2.WinForms.Guna2Button();
             this.bt_People = new Guna.UI2.WinForms.Guna2Button();
             this.bt_Applications = new Guna.UI2.WinForms.Guna2Button();
+            this.label1 = new System.Windows.Forms.Label();
             this.guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.guna2Panel1.SuspendLayout();
             this.pnlContainerMain.SuspendLayout();
             this.pnlApplications.SuspendLayout();
             this.guna2Panel3.SuspendLayout();
             this.menuStrip1.SuspendLayout();
-            this.guna2CustomGradientPanel1.SuspendLayout();
             this.guna2Panel2.SuspendLayout();
+            this.guna2CustomGradientPanel1.SuspendLayout();
+            this.pnlAccountSetitng.SuspendLayout();
             this.SuspendLayout();
             // 
             // guna2Panel1
@@ -73,6 +78,7 @@
             // pnlContainerMain
             // 
             this.pnlContainerMain.BackColor = System.Drawing.Color.Transparent;
+            this.pnlContainerMain.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.pnlContainerMain.BorderColor = System.Drawing.Color.Silver;
             this.pnlContainerMain.BorderRadius = 20;
             this.pnlContainerMain.BorderThickness = 3;
@@ -83,6 +89,7 @@
             this.pnlContainerMain.Name = "pnlContainerMain";
             this.pnlContainerMain.Size = new System.Drawing.Size(1374, 983);
             this.pnlContainerMain.TabIndex = 2;
+            this.pnlContainerMain.UseTransparentBackground = true;
             // 
             // pnlApplications
             // 
@@ -127,7 +134,7 @@
             this.relaseLicenesToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(10, 10);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(1354, 33);
+            this.menuStrip1.Size = new System.Drawing.Size(1354, 36);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -136,7 +143,7 @@
             this.localLicenesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.testsToolStripMenuItem});
             this.localLicenesToolStripMenuItem.Name = "localLicenesToolStripMenuItem";
-            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(125, 29);
+            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(125, 32);
             this.localLicenesToolStripMenuItem.Text = "Local licenes";
             // 
             // testsToolStripMenuItem
@@ -149,49 +156,8 @@
             // relaseLicenesToolStripMenuItem
             // 
             this.relaseLicenesToolStripMenuItem.Name = "relaseLicenesToolStripMenuItem";
-            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(134, 29);
+            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(134, 32);
             this.relaseLicenesToolStripMenuItem.Text = "Relase licenes";
-            // 
-            // guna2CustomGradientPanel1
-            // 
-            this.guna2CustomGradientPanel1.BackColor = System.Drawing.Color.Transparent;
-            this.guna2CustomGradientPanel1.BorderColor = System.Drawing.Color.White;
-            this.guna2CustomGradientPanel1.BorderRadius = 40;
-            this.guna2CustomGradientPanel1.Controls.Add(this.guna2Button1);
-            this.guna2CustomGradientPanel1.Controls.Add(this.bt_AccountSetting);
-            this.guna2CustomGradientPanel1.Controls.Add(this.bt_Users);
-            this.guna2CustomGradientPanel1.Controls.Add(this.bt_Drivers);
-            this.guna2CustomGradientPanel1.Controls.Add(this.bt_People);
-            this.guna2CustomGradientPanel1.Controls.Add(this.bt_Applications);
-            this.guna2CustomGradientPanel1.Controls.Add(this.label1);
-            this.guna2CustomGradientPanel1.CustomBorderColor = System.Drawing.Color.DodgerBlue;
-            this.guna2CustomGradientPanel1.CustomizableEdges.BottomLeft = false;
-            this.guna2CustomGradientPanel1.CustomizableEdges.TopLeft = false;
-            this.guna2CustomGradientPanel1.Dock = System.Windows.Forms.DockStyle.Left;
-            this.guna2CustomGradientPanel1.FillColor = System.Drawing.Color.MidnightBlue;
-            this.guna2CustomGradientPanel1.FillColor2 = System.Drawing.Color.MidnightBlue;
-            this.guna2CustomGradientPanel1.FillColor3 = System.Drawing.Color.MidnightBlue;
-            this.guna2CustomGradientPanel1.FillColor4 = System.Drawing.Color.MidnightBlue;
-            this.guna2CustomGradientPanel1.Location = new System.Drawing.Point(0, 62);
-            this.guna2CustomGradientPanel1.Margin = new System.Windows.Forms.Padding(5, 5, 15, 5);
-            this.guna2CustomGradientPanel1.Name = "guna2CustomGradientPanel1";
-            this.guna2CustomGradientPanel1.ShadowDecoration.BorderRadius = 40;
-            this.guna2CustomGradientPanel1.ShadowDecoration.Depth = 15;
-            this.guna2CustomGradientPanel1.ShadowDecoration.Enabled = true;
-            this.guna2CustomGradientPanel1.Size = new System.Drawing.Size(324, 983);
-            this.guna2CustomGradientPanel1.TabIndex = 1;
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("MV Boli", 20F, System.Drawing.FontStyle.Bold);
-            this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(56, 27);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(190, 104);
-            this.label1.TabIndex = 12;
-            this.label1.Text = "DVLD\r\nSYSTEM";
             // 
             // guna2Panel2
             // 
@@ -238,6 +204,126 @@
             this.guna2ControlBox1.TabIndex = 0;
             this.guna2ControlBox1.Click += new System.EventHandler(this.guna2ControlBox1_Click);
             // 
+            // guna2CustomGradientPanel1
+            // 
+            this.guna2CustomGradientPanel1.BackColor = System.Drawing.Color.Transparent;
+            this.guna2CustomGradientPanel1.BorderColor = System.Drawing.Color.White;
+            this.guna2CustomGradientPanel1.BorderRadius = 40;
+            this.guna2CustomGradientPanel1.Controls.Add(this.guna2GradientCircleButton1);
+            this.guna2CustomGradientPanel1.Controls.Add(this.pnlAccountSetitng);
+            this.guna2CustomGradientPanel1.Controls.Add(this.guna2Button1);
+            this.guna2CustomGradientPanel1.Controls.Add(this.bt_AccountSetting);
+            this.guna2CustomGradientPanel1.Controls.Add(this.bt_Users);
+            this.guna2CustomGradientPanel1.Controls.Add(this.bt_Drivers);
+            this.guna2CustomGradientPanel1.Controls.Add(this.bt_People);
+            this.guna2CustomGradientPanel1.Controls.Add(this.bt_Applications);
+            this.guna2CustomGradientPanel1.Controls.Add(this.label1);
+            this.guna2CustomGradientPanel1.CustomBorderColor = System.Drawing.Color.DodgerBlue;
+            this.guna2CustomGradientPanel1.CustomizableEdges.BottomLeft = false;
+            this.guna2CustomGradientPanel1.CustomizableEdges.TopLeft = false;
+            this.guna2CustomGradientPanel1.Dock = System.Windows.Forms.DockStyle.Left;
+            this.guna2CustomGradientPanel1.FillColor = System.Drawing.Color.MidnightBlue;
+            this.guna2CustomGradientPanel1.FillColor2 = System.Drawing.Color.MidnightBlue;
+            this.guna2CustomGradientPanel1.FillColor3 = System.Drawing.Color.MidnightBlue;
+            this.guna2CustomGradientPanel1.FillColor4 = System.Drawing.Color.MidnightBlue;
+            this.guna2CustomGradientPanel1.Location = new System.Drawing.Point(0, 62);
+            this.guna2CustomGradientPanel1.Margin = new System.Windows.Forms.Padding(5, 5, 15, 5);
+            this.guna2CustomGradientPanel1.Name = "guna2CustomGradientPanel1";
+            this.guna2CustomGradientPanel1.ShadowDecoration.BorderRadius = 40;
+            this.guna2CustomGradientPanel1.ShadowDecoration.Depth = 15;
+            this.guna2CustomGradientPanel1.ShadowDecoration.Enabled = true;
+            this.guna2CustomGradientPanel1.Size = new System.Drawing.Size(324, 983);
+            this.guna2CustomGradientPanel1.TabIndex = 1;
+            // 
+            // guna2GradientCircleButton1
+            // 
+            this.guna2GradientCircleButton1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.guna2GradientCircleButton1.BorderColor = System.Drawing.Color.Red;
+            this.guna2GradientCircleButton1.BorderThickness = 1;
+            this.guna2GradientCircleButton1.CustomBorderColor = System.Drawing.Color.Gray;
+            this.guna2GradientCircleButton1.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.guna2GradientCircleButton1.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.guna2GradientCircleButton1.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.guna2GradientCircleButton1.DisabledState.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.guna2GradientCircleButton1.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.guna2GradientCircleButton1.FillColor = System.Drawing.Color.Transparent;
+            this.guna2GradientCircleButton1.FillColor2 = System.Drawing.Color.Transparent;
+            this.guna2GradientCircleButton1.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2GradientCircleButton1.ForeColor = System.Drawing.Color.White;
+            this.guna2GradientCircleButton1.Image = global::DVLD_UI.Properties.Resources.icons8_administrator_male_50;
+            this.guna2GradientCircleButton1.ImageSize = new System.Drawing.Size(80, 80);
+            this.guna2GradientCircleButton1.Location = new System.Drawing.Point(75, 744);
+            this.guna2GradientCircleButton1.Name = "guna2GradientCircleButton1";
+            this.guna2GradientCircleButton1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
+            this.guna2GradientCircleButton1.Size = new System.Drawing.Size(148, 148);
+            this.guna2GradientCircleButton1.TabIndex = 0;
+            this.guna2GradientCircleButton1.UseTransparentBackground = true;
+            // 
+            // pnlAccountSetitng
+            // 
+            this.pnlAccountSetitng.BorderRadius = 10;
+            this.pnlAccountSetitng.Controls.Add(this.butChangPassword);
+            this.pnlAccountSetitng.Controls.Add(this.butCurrentUserInfo);
+            this.pnlAccountSetitng.FillColor = System.Drawing.Color.Lavender;
+            this.pnlAccountSetitng.ForeColor = System.Drawing.Color.Black;
+            this.pnlAccountSetitng.Location = new System.Drawing.Point(47, 630);
+            this.pnlAccountSetitng.Name = "pnlAccountSetitng";
+            this.pnlAccountSetitng.Size = new System.Drawing.Size(243, 108);
+            this.pnlAccountSetitng.TabIndex = 0;
+            this.pnlAccountSetitng.Visible = false;
+            // 
+            // butChangPassword
+            // 
+            this.butChangPassword.BorderRadius = 10;
+            this.butChangPassword.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
+            this.butChangPassword.CheckedState.FillColor = System.Drawing.Color.DodgerBlue;
+            this.butChangPassword.CheckedState.ForeColor = System.Drawing.Color.White;
+            this.butChangPassword.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butChangPassword.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butChangPassword.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butChangPassword.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butChangPassword.FillColor = System.Drawing.Color.Transparent;
+            this.butChangPassword.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.butChangPassword.ForeColor = System.Drawing.Color.Black;
+            this.butChangPassword.HoverState.BorderColor = System.Drawing.Color.Blue;
+            this.butChangPassword.HoverState.FillColor = System.Drawing.Color.DodgerBlue;
+            this.butChangPassword.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.butChangPassword.Image = global::DVLD_UI.Properties.Resources.icons8_login_48_2;
+            this.butChangPassword.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.butChangPassword.ImageSize = new System.Drawing.Size(25, 25);
+            this.butChangPassword.Location = new System.Drawing.Point(6, 55);
+            this.butChangPassword.Name = "butChangPassword";
+            this.butChangPassword.Size = new System.Drawing.Size(235, 44);
+            this.butChangPassword.TabIndex = 18;
+            this.butChangPassword.Text = "    Change Password";
+            this.butChangPassword.CheckedChanged += new System.EventHandler(this.butChangPassword_CheckedChanged);
+            // 
+            // butCurrentUserInfo
+            // 
+            this.butCurrentUserInfo.BorderRadius = 10;
+            this.butCurrentUserInfo.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
+            this.butCurrentUserInfo.CheckedState.FillColor = System.Drawing.Color.DodgerBlue;
+            this.butCurrentUserInfo.CheckedState.ForeColor = System.Drawing.Color.White;
+            this.butCurrentUserInfo.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butCurrentUserInfo.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butCurrentUserInfo.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butCurrentUserInfo.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butCurrentUserInfo.FillColor = System.Drawing.Color.Transparent;
+            this.butCurrentUserInfo.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.butCurrentUserInfo.ForeColor = System.Drawing.Color.Black;
+            this.butCurrentUserInfo.HoverState.BorderColor = System.Drawing.Color.PowderBlue;
+            this.butCurrentUserInfo.HoverState.FillColor = System.Drawing.Color.DodgerBlue;
+            this.butCurrentUserInfo.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.butCurrentUserInfo.Image = global::DVLD_UI.Properties.Resources.icons8_login_48_3;
+            this.butCurrentUserInfo.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.butCurrentUserInfo.ImageSize = new System.Drawing.Size(25, 25);
+            this.butCurrentUserInfo.Location = new System.Drawing.Point(5, 5);
+            this.butCurrentUserInfo.Name = "butCurrentUserInfo";
+            this.butCurrentUserInfo.Size = new System.Drawing.Size(235, 44);
+            this.butCurrentUserInfo.TabIndex = 17;
+            this.butCurrentUserInfo.Text = "  Current User Info";
+            this.butCurrentUserInfo.CheckedChanged += new System.EventHandler(this.butCurrentUserInfo_CheckedChanged);
+            // 
             // guna2Button1
             // 
             this.guna2Button1.BorderRadius = 10;
@@ -267,6 +353,7 @@
             this.bt_AccountSetting.BorderRadius = 10;
             this.bt_AccountSetting.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
             this.bt_AccountSetting.CheckedState.FillColor = System.Drawing.Color.Blue;
+            this.bt_AccountSetting.CustomImages.Image = global::DVLD_UI.Properties.Resources.icon_down;
             this.bt_AccountSetting.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.bt_AccountSetting.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.bt_AccountSetting.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
@@ -278,12 +365,14 @@
             this.bt_AccountSetting.HoverState.FillColor = System.Drawing.Color.Blue;
             this.bt_AccountSetting.Image = global::DVLD_UI.Properties.Resources.icons8_services_50;
             this.bt_AccountSetting.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.bt_AccountSetting.ImageSize = new System.Drawing.Size(40, 40);
-            this.bt_AccountSetting.Location = new System.Drawing.Point(12, 557);
+            this.bt_AccountSetting.ImageSize = new System.Drawing.Size(30, 30);
+            this.bt_AccountSetting.Location = new System.Drawing.Point(9, 557);
             this.bt_AccountSetting.Name = "bt_AccountSetting";
-            this.bt_AccountSetting.Size = new System.Drawing.Size(292, 67);
+            this.bt_AccountSetting.Size = new System.Drawing.Size(302, 67);
             this.bt_AccountSetting.TabIndex = 17;
-            this.bt_AccountSetting.Text = "Account Settings";
+            this.bt_AccountSetting.Text = "   Account Settings";
+            this.bt_AccountSetting.CheckedChanged += new System.EventHandler(this.bt_AccountSetting_CheckedChanged);
+            this.bt_AccountSetting.Click += new System.EventHandler(this.AccountSetting);
             // 
             // bt_Users
             // 
@@ -380,6 +469,18 @@
             this.bt_Applications.Text = "Applications";
             this.bt_Applications.Click += new System.EventHandler(this.bt_Applications_Click);
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("MV Boli", 20F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(56, 27);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(190, 104);
+            this.label1.TabIndex = 12;
+            this.label1.Text = "DVLD\r\nSYSTEM";
+            // 
             // guna2ImageButton1
             // 
             this.guna2ImageButton1.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
@@ -414,10 +515,11 @@
             this.guna2Panel3.PerformLayout();
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
-            this.guna2CustomGradientPanel1.ResumeLayout(false);
-            this.guna2CustomGradientPanel1.PerformLayout();
             this.guna2Panel2.ResumeLayout(false);
             this.guna2Panel2.PerformLayout();
+            this.guna2CustomGradientPanel1.ResumeLayout(false);
+            this.guna2CustomGradientPanel1.PerformLayout();
+            this.pnlAccountSetitng.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -445,5 +547,9 @@
         private System.Windows.Forms.ToolStripMenuItem localLicenesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem testsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem relaseLicenesToolStripMenuItem;
+        private Guna.UI2.WinForms.Guna2Panel pnlAccountSetitng;
+        private Guna.UI2.WinForms.Guna2Button butChangPassword;
+        private Guna.UI2.WinForms.Guna2Button butCurrentUserInfo;
+        private Guna.UI2.WinForms.Guna2GradientCircleButton guna2GradientCircleButton1;
     }
 }

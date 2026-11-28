@@ -139,6 +139,8 @@
             this.txtConfirmNewPassWord.Size = new System.Drawing.Size(237, 33);
             this.txtConfirmNewPassWord.TabIndex = 79;
             this.txtConfirmNewPassWord.UseSystemPasswordChar = true;
+            this.txtConfirmNewPassWord.IconRightClick += new System.EventHandler(this.txtConfirmNewPassWord_IconRightClick);
+            this.txtConfirmNewPassWord.TextChanged += new System.EventHandler(this.txtConfirmNewPassWord_TextChanged);
             this.txtConfirmNewPassWord.Validating += new System.ComponentModel.CancelEventHandler(this.txtConfirmNewPassWord_Validating);
             // 
             // guna2ImageButton1
@@ -191,6 +193,8 @@
             this.txtbNewPassword.Size = new System.Drawing.Size(237, 33);
             this.txtbNewPassword.TabIndex = 76;
             this.txtbNewPassword.UseSystemPasswordChar = true;
+            this.txtbNewPassword.IconRightClick += new System.EventHandler(this.txtbNewPassword_IconRightClick);
+            this.txtbNewPassword.TextChanged += new System.EventHandler(this.txtbNewPassword_TextChanged);
             this.txtbNewPassword.Validating += new System.ComponentModel.CancelEventHandler(this.txtbNewPassword_Validating);
             // 
             // txtbCurrentPassword
@@ -217,6 +221,8 @@
             this.txtbCurrentPassword.Size = new System.Drawing.Size(237, 33);
             this.txtbCurrentPassword.TabIndex = 75;
             this.txtbCurrentPassword.UseSystemPasswordChar = true;
+            this.txtbCurrentPassword.IconRightClick += new System.EventHandler(this.txtbCurrentPassword_IconRightClick);
+            this.txtbCurrentPassword.TextChanged += new System.EventHandler(this.txtbCurrentPassword_TextChanged);
             this.txtbCurrentPassword.Validating += new System.ComponentModel.CancelEventHandler(this.txtbCurrentPassword_Validating);
             // 
             // guna2ImageButton4
