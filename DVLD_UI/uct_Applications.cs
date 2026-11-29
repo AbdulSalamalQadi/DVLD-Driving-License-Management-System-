@@ -16,5 +16,19 @@ namespace DVLD_UI
         {
             InitializeComponent();
         }
+
+        private void relaseLicenesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void manageApplicationTypeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            uct_ManageUsers uct_ManageUsers = new uct_ManageUsers();
+            pnlContainer.Controls.Clear();
+            uct_ManageUsers.Dock = DockStyle.Fill;
+            pnlContainer.Controls.Add(uct_ManageUsers);
+
+        }
     }
 }

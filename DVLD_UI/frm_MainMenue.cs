@@ -22,7 +22,7 @@ namespace DVLD_UI
         {
             InitializeComponent();
         }
-
+        
         private void guna2GradientButton4_Click(object sender, EventArgs e)
         {
             frm_ShowPersonInfo frm = new frm_ShowPersonInfo();
@@ -42,22 +42,26 @@ namespace DVLD_UI
       
         private void bt_Applications_Click(object sender, EventArgs e)
         {
-
-            if (!pnlContainerMain.Controls.Contains(pnlApplications) ||pnlContainerMain.Controls.Count==0)
+            ShowBackGroundImage();
+            if (bt_Applications.Checked)
             {
-                pnlContainerMain.Controls.Clear();
+                if (!pnlContainerMain.Controls.Contains(uct_Applications) || pnlContainerMain.Controls.Count == 0)
+                {
+                    pnlContainerMain.Controls.Clear();
 
-                _panlApplication = pnlApplications;
-                _panlApplication.Dock = DockStyle.Fill;
-                _panlApplication.Visible=true;
-                _panlApplication.Show();
-                pnlContainerMain.Controls.Add(_panlApplication);
+                    uct_Applications = new uct_Applications();
+                    uct_Applications.Dock = DockStyle.Fill;
+                    uct_Applications.Visible = true;
+                    pnlContainerMain.Controls.Clear();
+                    pnlContainerMain.Controls.Add(uct_Applications);
+                }
             }
 
         }
 
         private void bt_People_Click(object sender, EventArgs e)
         {
+            ShowBackGroundImage();
             if (!pnlContainerMain.Controls.Contains(uct_ManagePeole) || pnlContainerMain.Controls.Count == 0)
             {
                 uct_ManagePeole = new uct_ManagePeople();
@@ -71,8 +75,9 @@ namespace DVLD_UI
         {
             
             pnlContainerMain.Controls.Clear();
-            pnlApplications.Hide();
-         
+            pnlContainerMain.BackgroundImage = Properties.Resources.Bacground_Image_For_DVLD;
+
+
         }
             Form ShowPersonPanl = new frm_ShowPersonInfo(1);
 
@@ -107,7 +112,7 @@ namespace DVLD_UI
         uct_ManageUsers uct_ManageUsers;
         private void bt_Users_Click(object sender, EventArgs e)
         {
-           
+            ShowBackGroundImage();
             if (!pnlContainerMain.Controls.Contains(uct_ManageUsers) || pnlContainerMain.Controls.Count == 0)
             {
                 uct_ManageUsers = new uct_ManageUsers();
@@ -156,6 +161,7 @@ namespace DVLD_UI
         {
             if (butChangPassword.Checked)
             {
+                ShowBackGroundImage();
                 frm_ChangePassword frm_UserInfo = new frm_ChangePassword(clsGlobal._CurrentUser.UserID);
                 frm_UserInfo.ShowDialog();
                 butChangPassword.Checked = false;
@@ -166,12 +172,25 @@ namespace DVLD_UI
 
         }
 
+        void ShowBackGroundImage()
+        {
+            if (
+                   bt_AccountSetting.Checked
+                || bt_Drivers.Checked
+               
+                )
+                pnlContainerMain.BackgroundImage = Properties.Resources.Bacground_Image_For_DVLD;
+            else
+                pnlContainerMain.BackgroundImage = null;
+        }
+        
         private void bt_AccountSetting_CheckedChanged(object sender, EventArgs e)
         {
             if(bt_AccountSetting.Checked)
             {
+                ShowBackGroundImage();
                 pnlContainerMain.Controls.Clear();
-                pnlContainerMain.BackgroundImage = Properties.Resources.Bacground_Image_For_DVLD; 
+                //pnlContainerMain.BackgroundImage = Properties.Resources.Bacground_Image_For_DVLD; 
             }
         }
     }

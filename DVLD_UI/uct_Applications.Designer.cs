@@ -33,6 +33,10 @@
             this.localLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.testsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.relaseLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.detainLicensesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.manageApplicationTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.manageTestTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.pnlContainer = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2Panel3.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
@@ -41,14 +45,17 @@
             // 
             this.guna2Panel3.BackColor = System.Drawing.Color.Transparent;
             this.guna2Panel3.BorderColor = System.Drawing.Color.Gray;
+            this.guna2Panel3.BorderRadius = 15;
             this.guna2Panel3.Controls.Add(this.menuStrip1);
+            this.guna2Panel3.CustomizableEdges.BottomLeft = false;
+            this.guna2Panel3.CustomizableEdges.BottomRight = false;
             this.guna2Panel3.Dock = System.Windows.Forms.DockStyle.Top;
-            this.guna2Panel3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.guna2Panel3.FillColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.guna2Panel3.Location = new System.Drawing.Point(0, 0);
             this.guna2Panel3.Margin = new System.Windows.Forms.Padding(5);
             this.guna2Panel3.Name = "guna2Panel3";
             this.guna2Panel3.Padding = new System.Windows.Forms.Padding(10);
-            this.guna2Panel3.Size = new System.Drawing.Size(1356, 74);
+            this.guna2Panel3.Size = new System.Drawing.Size(1356, 53);
             this.guna2Panel3.TabIndex = 1;
             // 
             // menuStrip1
@@ -57,7 +64,10 @@
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.localLicenesToolStripMenuItem,
-            this.relaseLicenesToolStripMenuItem});
+            this.relaseLicenesToolStripMenuItem,
+            this.detainLicensesToolStripMenuItem,
+            this.manageApplicationTypeToolStripMenuItem,
+            this.manageTestTypeToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(10, 10);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(1336, 33);
@@ -69,25 +79,54 @@
             this.localLicenesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.testsToolStripMenuItem});
             this.localLicenesToolStripMenuItem.Name = "localLicenesToolStripMenuItem";
-            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(125, 29);
-            this.localLicenesToolStripMenuItem.Text = "Local licenes";
+            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(222, 29);
+            this.localLicenesToolStripMenuItem.Text = "Driving Licenses Services";
             // 
             // testsToolStripMenuItem
             // 
             this.testsToolStripMenuItem.Name = "testsToolStripMenuItem";
-            this.testsToolStripMenuItem.Size = new System.Drawing.Size(152, 34);
+            this.testsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.testsToolStripMenuItem.Text = "Tests";
             // 
             // relaseLicenesToolStripMenuItem
             // 
             this.relaseLicenesToolStripMenuItem.Name = "relaseLicenesToolStripMenuItem";
-            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(134, 29);
-            this.relaseLicenesToolStripMenuItem.Text = "Relase licenes";
+            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(195, 29);
+            this.relaseLicenesToolStripMenuItem.Text = "Manage Applications";
+            this.relaseLicenesToolStripMenuItem.Click += new System.EventHandler(this.relaseLicenesToolStripMenuItem_Click);
+            // 
+            // detainLicensesToolStripMenuItem
+            // 
+            this.detainLicensesToolStripMenuItem.Name = "detainLicensesToolStripMenuItem";
+            this.detainLicensesToolStripMenuItem.Size = new System.Drawing.Size(148, 29);
+            this.detainLicensesToolStripMenuItem.Text = "Detain Licenses";
+            // 
+            // manageApplicationTypeToolStripMenuItem
+            // 
+            this.manageApplicationTypeToolStripMenuItem.Name = "manageApplicationTypeToolStripMenuItem";
+            this.manageApplicationTypeToolStripMenuItem.Size = new System.Drawing.Size(229, 29);
+            this.manageApplicationTypeToolStripMenuItem.Text = "Manage Application Type";
+            this.manageApplicationTypeToolStripMenuItem.Click += new System.EventHandler(this.manageApplicationTypeToolStripMenuItem_Click);
+            // 
+            // manageTestTypeToolStripMenuItem
+            // 
+            this.manageTestTypeToolStripMenuItem.Name = "manageTestTypeToolStripMenuItem";
+            this.manageTestTypeToolStripMenuItem.Size = new System.Drawing.Size(169, 29);
+            this.manageTestTypeToolStripMenuItem.Text = "Manage Test Type";
+            // 
+            // pnlContainer
+            // 
+            this.pnlContainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContainer.Location = new System.Drawing.Point(0, 53);
+            this.pnlContainer.Name = "pnlContainer";
+            this.pnlContainer.Size = new System.Drawing.Size(1356, 684);
+            this.pnlContainer.TabIndex = 2;
             // 
             // uct_Applications
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.pnlContainer);
             this.Controls.Add(this.guna2Panel3);
             this.Name = "uct_Applications";
             this.Size = new System.Drawing.Size(1356, 737);
@@ -106,5 +145,9 @@
         private System.Windows.Forms.ToolStripMenuItem localLicenesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem relaseLicenesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem testsToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem detainLicensesToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem manageApplicationTypeToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem manageTestTypeToolStripMenuItem;
+        private Guna.UI2.WinForms.Guna2Panel pnlContainer;
     }
 }
