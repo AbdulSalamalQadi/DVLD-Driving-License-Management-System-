@@ -12,6 +12,7 @@ namespace DVLD_UI
 {
     public partial class uct_Applications : UserControl
     {
+        uct_ManageAppliactionType uct_ManageAppliactionType;
         public uct_Applications()
         {
             InitializeComponent();
@@ -21,14 +22,31 @@ namespace DVLD_UI
         {
 
         }
-
         private void manageApplicationTypeToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            uct_ManageUsers uct_ManageUsers = new uct_ManageUsers();
-            pnlContainer.Controls.Clear();
-            uct_ManageUsers.Dock = DockStyle.Fill;
-            pnlContainer.Controls.Add(uct_ManageUsers);
 
+
+            if (!pnlContainer.Controls.Contains(uct_ManageAppliactionType) || pnlContainer.Controls.Count == 0)
+            {
+                uct_ManageAppliactionType = new uct_ManageAppliactionType();
+                uct_ManageAppliactionType.Dock = DockStyle.Fill;
+                pnlContainer.Controls.Clear();
+                pnlContainer.Controls.Add(uct_ManageAppliactionType);
+                uct_ManageAppliactionType.CloseUserControl += uct_ManageAppliactionType_ClearUserControl;
+
+
+            }
+
+        }
+
+
+
+        private void uct_ManageAppliactionType_ClearUserControl(object Sender,bool IsClear)
+        {
+            if(IsClear)
+            {
+                pnlContainer.Controls.Clear();
+            }
         }
     }
 }

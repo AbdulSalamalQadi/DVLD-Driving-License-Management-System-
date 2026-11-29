@@ -85,7 +85,7 @@
             // testsToolStripMenuItem
             // 
             this.testsToolStripMenuItem.Name = "testsToolStripMenuItem";
-            this.testsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
+            this.testsToolStripMenuItem.Size = new System.Drawing.Size(152, 34);
             this.testsToolStripMenuItem.Text = "Tests";
             // 
             // relaseLicenesToolStripMenuItem
