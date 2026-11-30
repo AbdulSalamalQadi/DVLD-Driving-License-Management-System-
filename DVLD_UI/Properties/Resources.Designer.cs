@@ -653,6 +653,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_stack_of_coins_50 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-stack-of-coins-50", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_synchronize_50 {
             get {
                 object obj = ResourceManager.GetObject("icons8-synchronize-50", resourceCulture);
@@ -736,6 +746,16 @@ namespace DVLD_UI.Properties {
         internal static System.Drawing.Bitmap icons8_users_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-users-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_view_details_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-view-details-48", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

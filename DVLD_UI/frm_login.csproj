@@ -64,6 +64,12 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="clsGlobal.cs" />
+    <Compile Include="frm_UpdateApplicationType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_UpdateApplicationType.Designer.cs">
+      <DependentUpon>frm_UpdateApplicationType.cs</DependentUpon>
+    </Compile>
     <Compile Include="uct_ManageAppliactionType.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -157,6 +163,9 @@
     <Compile Include="Users\uct_ManageUsers.Designer.cs">
       <DependentUpon>uct_ManageUsers.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="frm_UpdateApplicationType.resx">
+      <DependentUpon>frm_UpdateApplicationType.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="uct_ManageAppliactionType.resx">
       <DependentUpon>uct_ManageAppliactionType.cs</DependentUpon>
     </EmbeddedResource>
@@ -441,6 +450,12 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Bacground Image_For_DVLD.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-view-details-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-stack-of-coins-50.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
