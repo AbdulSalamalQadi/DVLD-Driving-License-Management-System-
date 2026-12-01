@@ -70,11 +70,23 @@
     <Compile Include="frm_UpdateApplicationType.Designer.cs">
       <DependentUpon>frm_UpdateApplicationType.cs</DependentUpon>
     </Compile>
+    <Compile Include="frm_UpdateTestType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_UpdateTestType.Designer.cs">
+      <DependentUpon>frm_UpdateTestType.cs</DependentUpon>
+    </Compile>
     <Compile Include="uct_ManageAppliactionType.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="uct_ManageAppliactionType.Designer.cs">
       <DependentUpon>uct_ManageAppliactionType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uct_ManageTestType.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uct_ManageTestType.Designer.cs">
+      <DependentUpon>uct_ManageTestType.cs</DependentUpon>
     </Compile>
     <Compile Include="Users\frm_AddNewUpdateUser.cs">
       <SubType>Form</SubType>
@@ -166,8 +178,14 @@
     <EmbeddedResource Include="frm_UpdateApplicationType.resx">
       <DependentUpon>frm_UpdateApplicationType.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frm_UpdateTestType.resx">
+      <DependentUpon>frm_UpdateTestType.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="uct_ManageAppliactionType.resx">
       <DependentUpon>uct_ManageAppliactionType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uct_ManageTestType.resx">
+      <DependentUpon>uct_ManageTestType.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Users\frm_AddNewUpdateUser.resx">
       <DependentUpon>frm_AddNewUpdateUser.cs</DependentUpon>
