@@ -457,5 +457,20 @@
   <ItemGroup>
     <None Include="Resources\icons8-stack-of-coins-50.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-requirements-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-application-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-administrative-tools-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-service-48-2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-card-payment-481.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

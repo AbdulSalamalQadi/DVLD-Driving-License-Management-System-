@@ -33,17 +33,17 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.pnl_Container = new Guna.UI2.WinForms.Guna2Panel();
             this.pnl_dgv = new Guna.UI2.WinForms.Guna2Panel();
+            this.butClose = new Guna.UI2.WinForms.Guna2GradientButton();
             this.guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
             this.dgvApplicationtype = new Guna.UI2.WinForms.Guna2DataGridView();
+            this.ctxmstMangePApplicationType = new Guna.UI2.WinForms.Guna2ContextMenuStrip();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
+            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
             this.LbRowsCounts = new System.Windows.Forms.Label();
             this.lbRecordsCounts = new System.Windows.Forms.Label();
-            this.lbApplictionType = new System.Windows.Forms.Label();
-            this.butClose = new Guna.UI2.WinForms.Guna2GradientButton();
             this.imTitile = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.ctxmstMangePApplicationType = new Guna.UI2.WinForms.Guna2ContextMenuStrip();
-            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
-            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
+            this.lbApplictionType = new System.Windows.Forms.Label();
             this.pnl_Container.SuspendLayout();
             this.pnl_dgv.SuspendLayout();
             this.guna2Panel3.SuspendLayout();
@@ -77,6 +77,32 @@
             this.pnl_dgv.Name = "pnl_dgv";
             this.pnl_dgv.Size = new System.Drawing.Size(1566, 670);
             this.pnl_dgv.TabIndex = 34;
+            // 
+            // butClose
+            // 
+            this.butClose.AutoRoundedCorners = true;
+            this.butClose.BorderColor = System.Drawing.Color.Yellow;
+            this.butClose.BorderRadius = 18;
+            this.butClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.butClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butClose.DisabledState.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.butClose.FillColor2 = System.Drawing.Color.IndianRed;
+            this.butClose.FocusedColor = System.Drawing.Color.MidnightBlue;
+            this.butClose.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.butClose.ForeColor = System.Drawing.Color.White;
+            this.butClose.Image = global::DVLD_UI.Properties.Resources.icons8_cancel_100;
+            this.butClose.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.butClose.Location = new System.Drawing.Point(1372, 618);
+            this.butClose.Name = "butClose";
+            this.butClose.PressedColor = System.Drawing.Color.Yellow;
+            this.butClose.Size = new System.Drawing.Size(176, 39);
+            this.butClose.TabIndex = 64;
+            this.butClose.Text = "Close";
+            this.butClose.Click += new System.EventHandler(this.butClose_Click);
             // 
             // guna2Panel3
             // 
@@ -141,6 +167,43 @@
             this.dgvApplicationtype.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.SkyBlue;
             this.dgvApplicationtype.DoubleClick += new System.EventHandler(this.dgvApplicationtype_DoubleClick);
             // 
+            // ctxmstMangePApplicationType
+            // 
+            this.ctxmstMangePApplicationType.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.ctxmstMangePApplicationType.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.toolStripMenuItem1,
+            this.editToolStripMenuItem,
+            this.toolStripMenuItem2});
+            this.ctxmstMangePApplicationType.Name = "ctxmstMangePeople";
+            this.ctxmstMangePApplicationType.RenderStyle.ArrowColor = System.Drawing.Color.FromArgb(((int)(((byte)(151)))), ((int)(((byte)(143)))), ((int)(((byte)(255)))));
+            this.ctxmstMangePApplicationType.RenderStyle.BorderColor = System.Drawing.Color.Gainsboro;
+            this.ctxmstMangePApplicationType.RenderStyle.ColorTable = null;
+            this.ctxmstMangePApplicationType.RenderStyle.RoundedEdges = true;
+            this.ctxmstMangePApplicationType.RenderStyle.SelectionArrowColor = System.Drawing.Color.White;
+            this.ctxmstMangePApplicationType.RenderStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            this.ctxmstMangePApplicationType.RenderStyle.SelectionForeColor = System.Drawing.Color.White;
+            this.ctxmstMangePApplicationType.RenderStyle.SeparatorColor = System.Drawing.Color.Gainsboro;
+            this.ctxmstMangePApplicationType.RenderStyle.TextRenderingHint = System.Drawing.Text.TextRenderingHint.SystemDefault;
+            this.ctxmstMangePApplicationType.Size = new System.Drawing.Size(133, 48);
+            // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(129, 6);
+            // 
+            // editToolStripMenuItem
+            // 
+            this.editToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_synchronize_50;
+            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
+            this.editToolStripMenuItem.Size = new System.Drawing.Size(132, 32);
+            this.editToolStripMenuItem.Text = "  Edit";
+            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
+            // 
+            // toolStripMenuItem2
+            // 
+            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(129, 6);
+            // 
             // LbRowsCounts
             // 
             this.LbRowsCounts.AutoSize = true;
@@ -165,6 +228,20 @@
             this.lbRecordsCounts.TabIndex = 35;
             this.lbRecordsCounts.Text = "# Records  : ";
             // 
+            // imTitile
+            // 
+            this.imTitile.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.imTitile.HoverState.ImageSize = new System.Drawing.Size(64, 64);
+            this.imTitile.Image = global::DVLD_UI.Properties.Resources.icons8_requirements_48;
+            this.imTitile.ImageOffset = new System.Drawing.Point(0, 0);
+            this.imTitile.ImageRotate = 0F;
+            this.imTitile.ImageSize = new System.Drawing.Size(90, 90);
+            this.imTitile.Location = new System.Drawing.Point(719, 35);
+            this.imTitile.Name = "imTitile";
+            this.imTitile.PressedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.imTitile.Size = new System.Drawing.Size(125, 130);
+            this.imTitile.TabIndex = 33;
+            // 
             // lbApplictionType
             // 
             this.lbApplictionType.AutoSize = true;
@@ -172,88 +249,11 @@
             this.lbApplictionType.Font = new System.Drawing.Font("MV Boli", 25F, System.Drawing.FontStyle.Bold);
             this.lbApplictionType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.lbApplictionType.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.lbApplictionType.Location = new System.Drawing.Point(456, 165);
+            this.lbApplictionType.Location = new System.Drawing.Point(447, 165);
             this.lbApplictionType.Name = "lbApplictionType";
             this.lbApplictionType.Size = new System.Drawing.Size(658, 65);
             this.lbApplictionType.TabIndex = 7;
             this.lbApplictionType.Text = "Manage Application Types";
-            // 
-            // butClose
-            // 
-            this.butClose.AutoRoundedCorners = true;
-            this.butClose.BorderColor = System.Drawing.Color.Yellow;
-            this.butClose.BorderRadius = 18;
-            this.butClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.butClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butClose.DisabledState.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.butClose.FillColor2 = System.Drawing.Color.IndianRed;
-            this.butClose.FocusedColor = System.Drawing.Color.MidnightBlue;
-            this.butClose.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
-            this.butClose.ForeColor = System.Drawing.Color.White;
-            this.butClose.Image = global::DVLD_UI.Properties.Resources.icons8_cancel_100;
-            this.butClose.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butClose.Location = new System.Drawing.Point(1372, 618);
-            this.butClose.Name = "butClose";
-            this.butClose.PressedColor = System.Drawing.Color.Yellow;
-            this.butClose.Size = new System.Drawing.Size(176, 39);
-            this.butClose.TabIndex = 64;
-            this.butClose.Text = "Close";
-            this.butClose.Click += new System.EventHandler(this.butClose_Click);
-            // 
-            // imTitile
-            // 
-            this.imTitile.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.imTitile.HoverState.ImageSize = new System.Drawing.Size(64, 64);
-            this.imTitile.Image = global::DVLD_UI.Properties.Resources.icons8_users_48;
-            this.imTitile.ImageOffset = new System.Drawing.Point(0, 0);
-            this.imTitile.ImageRotate = 0F;
-            this.imTitile.ImageSize = new System.Drawing.Size(90, 90);
-            this.imTitile.Location = new System.Drawing.Point(647, 35);
-            this.imTitile.Name = "imTitile";
-            this.imTitile.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.imTitile.Size = new System.Drawing.Size(207, 130);
-            this.imTitile.TabIndex = 33;
-            // 
-            // ctxmstMangePApplicationType
-            // 
-            this.ctxmstMangePApplicationType.ImageScalingSize = new System.Drawing.Size(24, 24);
-            this.ctxmstMangePApplicationType.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.toolStripMenuItem1,
-            this.editToolStripMenuItem,
-            this.toolStripMenuItem2});
-            this.ctxmstMangePApplicationType.Name = "ctxmstMangePeople";
-            this.ctxmstMangePApplicationType.RenderStyle.ArrowColor = System.Drawing.Color.FromArgb(((int)(((byte)(151)))), ((int)(((byte)(143)))), ((int)(((byte)(255)))));
-            this.ctxmstMangePApplicationType.RenderStyle.BorderColor = System.Drawing.Color.Gainsboro;
-            this.ctxmstMangePApplicationType.RenderStyle.ColorTable = null;
-            this.ctxmstMangePApplicationType.RenderStyle.RoundedEdges = true;
-            this.ctxmstMangePApplicationType.RenderStyle.SelectionArrowColor = System.Drawing.Color.White;
-            this.ctxmstMangePApplicationType.RenderStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            this.ctxmstMangePApplicationType.RenderStyle.SelectionForeColor = System.Drawing.Color.White;
-            this.ctxmstMangePApplicationType.RenderStyle.SeparatorColor = System.Drawing.Color.Gainsboro;
-            this.ctxmstMangePApplicationType.RenderStyle.TextRenderingHint = System.Drawing.Text.TextRenderingHint.SystemDefault;
-            this.ctxmstMangePApplicationType.Size = new System.Drawing.Size(133, 48);
-            // 
-            // editToolStripMenuItem
-            // 
-            this.editToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_synchronize_50;
-            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
-            this.editToolStripMenuItem.Size = new System.Drawing.Size(132, 32);
-            this.editToolStripMenuItem.Text = "  Edit";
-            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
-            // 
-            // toolStripMenuItem1
-            // 
-            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(129, 6);
-            // 
-            // toolStripMenuItem2
-            // 
-            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(129, 6);
             // 
             // uct_ManageAppliactionType
             // 

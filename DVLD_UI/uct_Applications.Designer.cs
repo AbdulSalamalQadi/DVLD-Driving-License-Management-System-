@@ -30,13 +30,13 @@
         {
             this.guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.pnlContainer = new Guna.UI2.WinForms.Guna2Panel();
             this.localLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.testsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.relaseLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.detainLicensesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.manageApplicationTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.manageTestTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.pnlContainer = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2Panel3.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
@@ -74,13 +74,23 @@
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
+            // pnlContainer
+            // 
+            this.pnlContainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContainer.FillColor = System.Drawing.SystemColors.GradientInactiveCaption;
+            this.pnlContainer.Location = new System.Drawing.Point(0, 53);
+            this.pnlContainer.Name = "pnlContainer";
+            this.pnlContainer.Size = new System.Drawing.Size(1356, 684);
+            this.pnlContainer.TabIndex = 2;
+            // 
             // localLicenesToolStripMenuItem
             // 
             this.localLicenesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.testsToolStripMenuItem});
+            this.localLicenesToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_administrative_tools_48;
             this.localLicenesToolStripMenuItem.Name = "localLicenesToolStripMenuItem";
-            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(222, 29);
-            this.localLicenesToolStripMenuItem.Text = "Driving Licenses Services";
+            this.localLicenesToolStripMenuItem.Size = new System.Drawing.Size(251, 29);
+            this.localLicenesToolStripMenuItem.Text = " Driving Licenses Services";
             // 
             // testsToolStripMenuItem
             // 
@@ -90,37 +100,33 @@
             // 
             // relaseLicenesToolStripMenuItem
             // 
+            this.relaseLicenesToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_service_48_2;
             this.relaseLicenesToolStripMenuItem.Name = "relaseLicenesToolStripMenuItem";
-            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(195, 29);
-            this.relaseLicenesToolStripMenuItem.Text = "Manage Applications";
+            this.relaseLicenesToolStripMenuItem.Size = new System.Drawing.Size(224, 29);
+            this.relaseLicenesToolStripMenuItem.Text = " Manage Applications";
             this.relaseLicenesToolStripMenuItem.Click += new System.EventHandler(this.relaseLicenesToolStripMenuItem_Click);
             // 
             // detainLicensesToolStripMenuItem
             // 
+            this.detainLicensesToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_card_payment_481;
             this.detainLicensesToolStripMenuItem.Name = "detainLicensesToolStripMenuItem";
-            this.detainLicensesToolStripMenuItem.Size = new System.Drawing.Size(148, 29);
-            this.detainLicensesToolStripMenuItem.Text = "Detain Licenses";
+            this.detainLicensesToolStripMenuItem.Size = new System.Drawing.Size(177, 29);
+            this.detainLicensesToolStripMenuItem.Text = " Detain Licenses";
             // 
             // manageApplicationTypeToolStripMenuItem
             // 
+            this.manageApplicationTypeToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_requirements_48;
             this.manageApplicationTypeToolStripMenuItem.Name = "manageApplicationTypeToolStripMenuItem";
-            this.manageApplicationTypeToolStripMenuItem.Size = new System.Drawing.Size(229, 29);
-            this.manageApplicationTypeToolStripMenuItem.Text = "Manage Application Type";
+            this.manageApplicationTypeToolStripMenuItem.Size = new System.Drawing.Size(258, 29);
+            this.manageApplicationTypeToolStripMenuItem.Text = " Manage Application Type";
             this.manageApplicationTypeToolStripMenuItem.Click += new System.EventHandler(this.manageApplicationTypeToolStripMenuItem_Click);
             // 
             // manageTestTypeToolStripMenuItem
             // 
+            this.manageTestTypeToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_application_48;
             this.manageTestTypeToolStripMenuItem.Name = "manageTestTypeToolStripMenuItem";
-            this.manageTestTypeToolStripMenuItem.Size = new System.Drawing.Size(169, 29);
-            this.manageTestTypeToolStripMenuItem.Text = "Manage Test Type";
-            // 
-            // pnlContainer
-            // 
-            this.pnlContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlContainer.Location = new System.Drawing.Point(0, 53);
-            this.pnlContainer.Name = "pnlContainer";
-            this.pnlContainer.Size = new System.Drawing.Size(1356, 684);
-            this.pnlContainer.TabIndex = 2;
+            this.manageTestTypeToolStripMenuItem.Size = new System.Drawing.Size(198, 29);
+            this.manageTestTypeToolStripMenuItem.Text = " Manage Test Type";
             // 
             // uct_Applications
             // 

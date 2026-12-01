@@ -72,21 +72,25 @@ namespace DVLD_UI
             CloseUserControl?.Invoke(this, true);
         }
 
-        private void editToolStripMenuItem_Click(object sender, EventArgs e)
+        private void _ShowUpdateApplicationTypeForm()
         {
+
             frm_UpdateApplicationType frm_UpdateApplicationType = new
                 frm_UpdateApplicationType
                 (Convert.ToInt32(dgvApplicationtype.CurrentRow.Cells["ApplicationTypeID"].Value));
+            frm_UpdateApplicationType.RefershData += _LoadAppliactionTypeData;
             frm_UpdateApplicationType.ShowDialog();
+        }
+
+        private void editToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            _ShowUpdateApplicationTypeForm();
         }
 
         private void dgvApplicationtype_DoubleClick(object sender, EventArgs e)
         {
-            frm_UpdateApplicationType frm_UpdateApplicationType = new
-                   frm_UpdateApplicationType
-                   (Convert.ToInt32(dgvApplicationtype.CurrentRow.Cells["ApplicationTypeID"].Value));
-            frm_UpdateApplicationType.ShowDialog();
 
+            _ShowUpdateApplicationTypeForm();
         }
     }
 }

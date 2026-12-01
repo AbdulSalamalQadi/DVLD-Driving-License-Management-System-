@@ -213,6 +213,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_administrative_tools_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-administrative-tools-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_administrator_male_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-administrator-male-48", resourceCulture);
@@ -236,6 +246,16 @@ namespace DVLD_UI.Properties {
         internal static System.Drawing.Bitmap icons8_administrator_male_501 {
             get {
                 object obj = ResourceManager.GetObject("icons8-administrator-male-501", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_application_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-application-48", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -306,6 +326,16 @@ namespace DVLD_UI.Properties {
         internal static System.Drawing.Bitmap icons8_card_payment_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-card-payment-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_card_payment_481 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-card-payment-481", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -563,6 +593,16 @@ namespace DVLD_UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_requirements_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-requirements-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_resume_website_50 {
             get {
                 object obj = ResourceManager.GetObject("icons8-resume-website-50", resourceCulture);
@@ -626,6 +666,16 @@ namespace DVLD_UI.Properties {
         internal static System.Drawing.Bitmap icons8_security_user_male_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-security-user-male-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_service_48_2 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-service-48-2", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
