@@ -490,5 +490,11 @@
   <ItemGroup>
     <None Include="Resources\icons8-card-payment-481.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-application-48-2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-inscription-48.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

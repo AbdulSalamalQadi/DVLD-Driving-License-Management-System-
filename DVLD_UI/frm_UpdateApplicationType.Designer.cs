@@ -43,9 +43,9 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.guna2ImageButton7 = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.butSave = new Guna.UI2.WinForms.Guna2GradientButton();
             this.butClose = new Guna.UI2.WinForms.Guna2GradientButton();
-            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.guna2Panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
@@ -127,7 +127,7 @@
             this.lb_ID.BackColor = System.Drawing.Color.Transparent;
             this.lb_ID.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.lb_ID.ForeColor = System.Drawing.Color.Red;
-            this.lb_ID.Location = new System.Drawing.Point(283, 62);
+            this.lb_ID.Location = new System.Drawing.Point(294, 62);
             this.lb_ID.Name = "lb_ID";
             this.lb_ID.Size = new System.Drawing.Size(56, 26);
             this.lb_ID.TabIndex = 65;
@@ -139,7 +139,7 @@
             this.LbID.BackColor = System.Drawing.Color.Transparent;
             this.LbID.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.LbID.ForeColor = System.Drawing.Color.DarkBlue;
-            this.LbID.Location = new System.Drawing.Point(169, 62);
+            this.LbID.Location = new System.Drawing.Point(166, 62);
             this.LbID.Name = "LbID";
             this.LbID.Size = new System.Drawing.Size(53, 26);
             this.LbID.TabIndex = 64;
@@ -159,7 +159,7 @@
             this.txtbApplicationFees.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtbApplicationFees.ForeColor = System.Drawing.Color.Black;
             this.txtbApplicationFees.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
-            this.txtbApplicationFees.Location = new System.Drawing.Point(284, 198);
+            this.txtbApplicationFees.Location = new System.Drawing.Point(294, 198);
             this.txtbApplicationFees.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtbApplicationFees.Name = "txtbApplicationFees";
             this.txtbApplicationFees.PlaceholderForeColor = System.Drawing.Color.DimGray;
@@ -184,7 +184,7 @@
             this.txtbApplicationTitle.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtbApplicationTitle.ForeColor = System.Drawing.Color.Black;
             this.txtbApplicationTitle.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
-            this.txtbApplicationTitle.Location = new System.Drawing.Point(284, 123);
+            this.txtbApplicationTitle.Location = new System.Drawing.Point(294, 133);
             this.txtbApplicationTitle.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtbApplicationTitle.Name = "txtbApplicationTitle";
             this.txtbApplicationTitle.PlaceholderForeColor = System.Drawing.Color.DimGray;
@@ -202,10 +202,10 @@
             this.guna2ImageButton2.ImageOffset = new System.Drawing.Point(0, 0);
             this.guna2ImageButton2.ImageRotate = 0F;
             this.guna2ImageButton2.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton2.Location = new System.Drawing.Point(228, 198);
+            this.guna2ImageButton2.Location = new System.Drawing.Point(233, 198);
             this.guna2ImageButton2.Name = "guna2ImageButton2";
             this.guna2ImageButton2.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton2.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton2.Size = new System.Drawing.Size(46, 32);
             this.guna2ImageButton2.TabIndex = 63;
             // 
             // guna2ImageButton1
@@ -216,10 +216,10 @@
             this.guna2ImageButton1.ImageOffset = new System.Drawing.Point(0, 0);
             this.guna2ImageButton1.ImageRotate = 0F;
             this.guna2ImageButton1.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton1.Location = new System.Drawing.Point(228, 118);
+            this.guna2ImageButton1.Location = new System.Drawing.Point(233, 132);
             this.guna2ImageButton1.Name = "guna2ImageButton1";
             this.guna2ImageButton1.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton1.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton1.Size = new System.Drawing.Size(46, 32);
             this.guna2ImageButton1.TabIndex = 62;
             // 
             // label4
@@ -228,7 +228,7 @@
             this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.label4.ForeColor = System.Drawing.Color.DarkBlue;
-            this.label4.Location = new System.Drawing.Point(23, 198);
+            this.label4.Location = new System.Drawing.Point(20, 198);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(199, 26);
             this.label4.TabIndex = 61;
@@ -240,7 +240,7 @@
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.DarkBlue;
-            this.label3.Location = new System.Drawing.Point(17, 130);
+            this.label3.Location = new System.Drawing.Point(14, 130);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(205, 26);
             this.label3.TabIndex = 60;
@@ -254,11 +254,15 @@
             this.guna2ImageButton7.ImageOffset = new System.Drawing.Point(0, 0);
             this.guna2ImageButton7.ImageRotate = 0F;
             this.guna2ImageButton7.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton7.Location = new System.Drawing.Point(225, 50);
+            this.guna2ImageButton7.Location = new System.Drawing.Point(233, 58);
             this.guna2ImageButton7.Name = "guna2ImageButton7";
             this.guna2ImageButton7.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton7.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton7.Size = new System.Drawing.Size(46, 32);
             this.guna2ImageButton7.TabIndex = 57;
+            // 
+            // errorProvider1
+            // 
+            this.errorProvider1.ContainerControl = this;
             // 
             // butSave
             // 
@@ -313,10 +317,6 @@
             this.butClose.TabIndex = 63;
             this.butClose.Text = "Close";
             this.butClose.Click += new System.EventHandler(this.butClose_Click);
-            // 
-            // errorProvider1
-            // 
-            this.errorProvider1.ContainerControl = this;
             // 
             // frm_UpdateApplicationType
             // 

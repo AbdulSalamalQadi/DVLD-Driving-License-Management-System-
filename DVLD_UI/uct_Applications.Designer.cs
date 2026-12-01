@@ -60,7 +60,6 @@
             // 
             // menuStrip1
             // 
-            this.menuStrip1.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.localLicenesToolStripMenuItem,
@@ -117,16 +116,17 @@
             // 
             this.manageApplicationTypeToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_requirements_48;
             this.manageApplicationTypeToolStripMenuItem.Name = "manageApplicationTypeToolStripMenuItem";
-            this.manageApplicationTypeToolStripMenuItem.Size = new System.Drawing.Size(258, 29);
-            this.manageApplicationTypeToolStripMenuItem.Text = " Manage Application Type";
+            this.manageApplicationTypeToolStripMenuItem.Size = new System.Drawing.Size(266, 29);
+            this.manageApplicationTypeToolStripMenuItem.Text = " Manage Application Types";
             this.manageApplicationTypeToolStripMenuItem.Click += new System.EventHandler(this.manageApplicationTypeToolStripMenuItem_Click);
             // 
             // manageTestTypeToolStripMenuItem
             // 
             this.manageTestTypeToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_application_48;
             this.manageTestTypeToolStripMenuItem.Name = "manageTestTypeToolStripMenuItem";
-            this.manageTestTypeToolStripMenuItem.Size = new System.Drawing.Size(198, 29);
-            this.manageTestTypeToolStripMenuItem.Text = " Manage Test Type";
+            this.manageTestTypeToolStripMenuItem.Size = new System.Drawing.Size(206, 29);
+            this.manageTestTypeToolStripMenuItem.Text = " Manage Test Types";
+            this.manageTestTypeToolStripMenuItem.Click += new System.EventHandler(this.manageTestTypeToolStripMenuItem_Click);
             // 
             // uct_Applications
             // 

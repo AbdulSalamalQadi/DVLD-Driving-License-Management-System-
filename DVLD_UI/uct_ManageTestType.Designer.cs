@@ -28,24 +28,24 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dgvTestType = new Guna.UI2.WinForms.Guna2DataGridView();
-            this.ctxmstMangePApplicationType = new Guna.UI2.WinForms.Guna2ContextMenuStrip();
+            this.ctxmstManageTestType = new Guna.UI2.WinForms.Guna2ContextMenuStrip();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
-            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
             this.pnl_Container = new Guna.UI2.WinForms.Guna2Panel();
             this.pnl_dgv = new Guna.UI2.WinForms.Guna2Panel();
-            this.butClose = new Guna.UI2.WinForms.Guna2GradientButton();
             this.guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
             this.LbRowsCounts = new System.Windows.Forms.Label();
             this.lbRecordsCounts = new System.Windows.Forms.Label();
-            this.imTitile = new Guna.UI2.WinForms.Guna2ImageButton();
             this.lbManageTestType = new System.Windows.Forms.Label();
+            this.butClose = new Guna.UI2.WinForms.Guna2GradientButton();
+            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.imTitile = new Guna.UI2.WinForms.Guna2ImageButton();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTestType)).BeginInit();
-            this.ctxmstMangePApplicationType.SuspendLayout();
+            this.ctxmstManageTestType.SuspendLayout();
             this.pnl_Container.SuspendLayout();
             this.pnl_dgv.SuspendLayout();
             this.guna2Panel3.SuspendLayout();
@@ -55,29 +55,29 @@
             // 
             this.dgvTestType.AllowUserToAddRows = false;
             this.dgvTestType.AllowUserToResizeColumns = false;
-            dataGridViewCellStyle4.BackColor = System.Drawing.Color.White;
-            this.dgvTestType.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            this.dgvTestType.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvTestType.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
             this.dgvTestType.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.Single;
             this.dgvTestType.ClipboardCopyMode = System.Windows.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
-            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle5.Font = new System.Drawing.Font("Tahoma", 8F);
-            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvTestType.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Tahoma", 8F);
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvTestType.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dgvTestType.ColumnHeadersHeight = 30;
-            this.dgvTestType.ContextMenuStrip = this.ctxmstMangePApplicationType;
-            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle6.Font = new System.Drawing.Font("Tahoma", 8F);
-            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.SkyBlue;
-            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvTestType.DefaultCellStyle = dataGridViewCellStyle6;
+            this.dgvTestType.ContextMenuStrip = this.ctxmstManageTestType;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Tahoma", 8F);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.SkyBlue;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvTestType.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvTestType.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvTestType.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.dgvTestType.Location = new System.Drawing.Point(20, 20);
@@ -99,37 +99,31 @@
             this.dgvTestType.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Tahoma", 8F);
             this.dgvTestType.ThemeStyle.RowsStyle.Height = 29;
             this.dgvTestType.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.SkyBlue;
+            this.dgvTestType.DoubleClick += new System.EventHandler(this.dgvTestType_DoubleClick);
             // 
-            // ctxmstMangePApplicationType
+            // ctxmstManageTestType
             // 
-            this.ctxmstMangePApplicationType.ImageScalingSize = new System.Drawing.Size(24, 24);
-            this.ctxmstMangePApplicationType.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ctxmstManageTestType.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.ctxmstManageTestType.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.toolStripMenuItem1,
             this.editToolStripMenuItem,
             this.toolStripMenuItem2});
-            this.ctxmstMangePApplicationType.Name = "ctxmstMangePeople";
-            this.ctxmstMangePApplicationType.RenderStyle.ArrowColor = System.Drawing.Color.FromArgb(((int)(((byte)(151)))), ((int)(((byte)(143)))), ((int)(((byte)(255)))));
-            this.ctxmstMangePApplicationType.RenderStyle.BorderColor = System.Drawing.Color.Gainsboro;
-            this.ctxmstMangePApplicationType.RenderStyle.ColorTable = null;
-            this.ctxmstMangePApplicationType.RenderStyle.RoundedEdges = true;
-            this.ctxmstMangePApplicationType.RenderStyle.SelectionArrowColor = System.Drawing.Color.White;
-            this.ctxmstMangePApplicationType.RenderStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            this.ctxmstMangePApplicationType.RenderStyle.SelectionForeColor = System.Drawing.Color.White;
-            this.ctxmstMangePApplicationType.RenderStyle.SeparatorColor = System.Drawing.Color.Gainsboro;
-            this.ctxmstMangePApplicationType.RenderStyle.TextRenderingHint = System.Drawing.Text.TextRenderingHint.SystemDefault;
-            this.ctxmstMangePApplicationType.Size = new System.Drawing.Size(133, 48);
+            this.ctxmstManageTestType.Name = "ctxmstMangePeople";
+            this.ctxmstManageTestType.RenderStyle.ArrowColor = System.Drawing.Color.FromArgb(((int)(((byte)(151)))), ((int)(((byte)(143)))), ((int)(((byte)(255)))));
+            this.ctxmstManageTestType.RenderStyle.BorderColor = System.Drawing.Color.Gainsboro;
+            this.ctxmstManageTestType.RenderStyle.ColorTable = null;
+            this.ctxmstManageTestType.RenderStyle.RoundedEdges = true;
+            this.ctxmstManageTestType.RenderStyle.SelectionArrowColor = System.Drawing.Color.White;
+            this.ctxmstManageTestType.RenderStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            this.ctxmstManageTestType.RenderStyle.SelectionForeColor = System.Drawing.Color.White;
+            this.ctxmstManageTestType.RenderStyle.SeparatorColor = System.Drawing.Color.Gainsboro;
+            this.ctxmstManageTestType.RenderStyle.TextRenderingHint = System.Drawing.Text.TextRenderingHint.SystemDefault;
+            this.ctxmstManageTestType.Size = new System.Drawing.Size(133, 48);
             // 
             // toolStripMenuItem1
             // 
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
             this.toolStripMenuItem1.Size = new System.Drawing.Size(129, 6);
-            // 
-            // editToolStripMenuItem
-            // 
-            this.editToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_synchronize_50;
-            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
-            this.editToolStripMenuItem.Size = new System.Drawing.Size(132, 32);
-            this.editToolStripMenuItem.Text = "  Edit";
             // 
             // toolStripMenuItem2
             // 
@@ -162,31 +156,6 @@
             this.pnl_dgv.Name = "pnl_dgv";
             this.pnl_dgv.Size = new System.Drawing.Size(1566, 670);
             this.pnl_dgv.TabIndex = 34;
-            // 
-            // butClose
-            // 
-            this.butClose.AutoRoundedCorners = true;
-            this.butClose.BorderColor = System.Drawing.Color.Yellow;
-            this.butClose.BorderRadius = 18;
-            this.butClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.butClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butClose.DisabledState.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.butClose.FillColor2 = System.Drawing.Color.IndianRed;
-            this.butClose.FocusedColor = System.Drawing.Color.MidnightBlue;
-            this.butClose.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
-            this.butClose.ForeColor = System.Drawing.Color.White;
-            this.butClose.Image = global::DVLD_UI.Properties.Resources.icons8_cancel_100;
-            this.butClose.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butClose.Location = new System.Drawing.Point(1372, 618);
-            this.butClose.Name = "butClose";
-            this.butClose.PressedColor = System.Drawing.Color.Yellow;
-            this.butClose.Size = new System.Drawing.Size(176, 39);
-            this.butClose.TabIndex = 64;
-            this.butClose.Text = "Close";
             // 
             // guna2Panel3
             // 
@@ -225,6 +194,53 @@
             this.lbRecordsCounts.TabIndex = 35;
             this.lbRecordsCounts.Text = "# Records  : ";
             // 
+            // lbManageTestType
+            // 
+            this.lbManageTestType.AutoSize = true;
+            this.lbManageTestType.BackColor = System.Drawing.Color.Transparent;
+            this.lbManageTestType.Font = new System.Drawing.Font("MV Boli", 25F, System.Drawing.FontStyle.Bold);
+            this.lbManageTestType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.lbManageTestType.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.lbManageTestType.Location = new System.Drawing.Point(550, 165);
+            this.lbManageTestType.Name = "lbManageTestType";
+            this.lbManageTestType.Size = new System.Drawing.Size(500, 65);
+            this.lbManageTestType.TabIndex = 7;
+            this.lbManageTestType.Text = "Manage Test Types";
+            // 
+            // butClose
+            // 
+            this.butClose.AutoRoundedCorners = true;
+            this.butClose.BorderColor = System.Drawing.Color.Yellow;
+            this.butClose.BorderRadius = 18;
+            this.butClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.butClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butClose.DisabledState.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.butClose.FillColor2 = System.Drawing.Color.IndianRed;
+            this.butClose.FocusedColor = System.Drawing.Color.MidnightBlue;
+            this.butClose.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.butClose.ForeColor = System.Drawing.Color.White;
+            this.butClose.Image = global::DVLD_UI.Properties.Resources.icons8_cancel_100;
+            this.butClose.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.butClose.Location = new System.Drawing.Point(1372, 618);
+            this.butClose.Name = "butClose";
+            this.butClose.PressedColor = System.Drawing.Color.Yellow;
+            this.butClose.Size = new System.Drawing.Size(176, 39);
+            this.butClose.TabIndex = 64;
+            this.butClose.Text = "Close";
+            this.butClose.Click += new System.EventHandler(this.butClose_Click);
+            // 
+            // editToolStripMenuItem
+            // 
+            this.editToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_synchronize_50;
+            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
+            this.editToolStripMenuItem.Size = new System.Drawing.Size(132, 32);
+            this.editToolStripMenuItem.Text = "  Edit";
+            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
+            // 
             // imTitile
             // 
             this.imTitile.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
@@ -239,19 +255,6 @@
             this.imTitile.Size = new System.Drawing.Size(125, 130);
             this.imTitile.TabIndex = 33;
             // 
-            // lbManageTestType
-            // 
-            this.lbManageTestType.AutoSize = true;
-            this.lbManageTestType.BackColor = System.Drawing.Color.Transparent;
-            this.lbManageTestType.Font = new System.Drawing.Font("MV Boli", 25F, System.Drawing.FontStyle.Bold);
-            this.lbManageTestType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.lbManageTestType.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.lbManageTestType.Location = new System.Drawing.Point(550, 165);
-            this.lbManageTestType.Name = "lbManageTestType";
-            this.lbManageTestType.Size = new System.Drawing.Size(500, 65);
-            this.lbManageTestType.TabIndex = 7;
-            this.lbManageTestType.Text = "Manage Test Types";
-            // 
             // uct_ManageTestType
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 19F);
@@ -259,8 +262,9 @@
             this.Controls.Add(this.pnl_Container);
             this.Name = "uct_ManageTestType";
             this.Size = new System.Drawing.Size(1606, 973);
+            this.Load += new System.EventHandler(this.uct_ManageTestType_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvTestType)).EndInit();
-            this.ctxmstMangePApplicationType.ResumeLayout(false);
+            this.ctxmstManageTestType.ResumeLayout(false);
             this.pnl_Container.ResumeLayout(false);
             this.pnl_Container.PerformLayout();
             this.pnl_dgv.ResumeLayout(false);
@@ -273,7 +277,7 @@
         #endregion
 
         private Guna.UI2.WinForms.Guna2DataGridView dgvTestType;
-        private Guna.UI2.WinForms.Guna2ContextMenuStrip ctxmstMangePApplicationType;
+        private Guna.UI2.WinForms.Guna2ContextMenuStrip ctxmstManageTestType;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem editToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;

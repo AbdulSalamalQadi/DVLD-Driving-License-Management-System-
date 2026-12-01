@@ -32,10 +32,13 @@
             this.brdrlsfrm = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2ImageButton3 = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.lbTestDescription = new System.Windows.Forms.Label();
+            this.txtTestDescription = new Guna.UI2.WinForms.Guna2TextBox();
             this.lb_ID = new System.Windows.Forms.Label();
             this.LbID = new System.Windows.Forms.Label();
-            this.txtbApplicationFees = new Guna.UI2.WinForms.Guna2TextBox();
-            this.txtbApplicationTitle = new Guna.UI2.WinForms.Guna2TextBox();
+            this.txtTestFees = new Guna.UI2.WinForms.Guna2TextBox();
+            this.txtbTestTitle = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2ImageButton2 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
             this.lbTestFees = new System.Windows.Forms.Label();
@@ -46,9 +49,6 @@
             this.ctrbx_Close = new Guna.UI2.WinForms.Guna2ControlBox();
             this.butSave = new Guna.UI2.WinForms.Guna2GradientButton();
             this.butClose = new Guna.UI2.WinForms.Guna2GradientButton();
-            this.txbAddress = new Guna.UI2.WinForms.Guna2TextBox();
-            this.guna2ImageButton3 = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.lbTestDescription = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.guna2Panel1.SuspendLayout();
             this.SuspendLayout();
@@ -72,11 +72,11 @@
             this.guna2Panel1.BorderRadius = 30;
             this.guna2Panel1.Controls.Add(this.guna2ImageButton3);
             this.guna2Panel1.Controls.Add(this.lbTestDescription);
-            this.guna2Panel1.Controls.Add(this.txbAddress);
+            this.guna2Panel1.Controls.Add(this.txtTestDescription);
             this.guna2Panel1.Controls.Add(this.lb_ID);
             this.guna2Panel1.Controls.Add(this.LbID);
-            this.guna2Panel1.Controls.Add(this.txtbApplicationFees);
-            this.guna2Panel1.Controls.Add(this.txtbApplicationTitle);
+            this.guna2Panel1.Controls.Add(this.txtTestFees);
+            this.guna2Panel1.Controls.Add(this.txtbTestTitle);
             this.guna2Panel1.Controls.Add(this.guna2ImageButton2);
             this.guna2Panel1.Controls.Add(this.guna2ImageButton1);
             this.guna2Panel1.Controls.Add(this.lbTestFees);
@@ -92,13 +92,66 @@
             this.guna2Panel1.TabIndex = 52;
             this.guna2Panel1.UseTransparentBackground = true;
             // 
+            // guna2ImageButton3
+            // 
+            this.guna2ImageButton3.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.guna2ImageButton3.HoverState.ImageSize = new System.Drawing.Size(0, 0);
+            this.guna2ImageButton3.Image = global::DVLD_UI.Properties.Resources.icons8_inscription_48;
+            this.guna2ImageButton3.ImageOffset = new System.Drawing.Point(0, 0);
+            this.guna2ImageButton3.ImageRotate = 0F;
+            this.guna2ImageButton3.ImageSize = new System.Drawing.Size(28, 28);
+            this.guna2ImageButton3.Location = new System.Drawing.Point(237, 212);
+            this.guna2ImageButton3.Name = "guna2ImageButton3";
+            this.guna2ImageButton3.PressedState.ImageSize = new System.Drawing.Size(0, 0);
+            this.guna2ImageButton3.Size = new System.Drawing.Size(40, 34);
+            this.guna2ImageButton3.TabIndex = 68;
+            // 
+            // lbTestDescription
+            // 
+            this.lbTestDescription.AutoSize = true;
+            this.lbTestDescription.BackColor = System.Drawing.Color.Transparent;
+            this.lbTestDescription.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
+            this.lbTestDescription.ForeColor = System.Drawing.Color.DarkBlue;
+            this.lbTestDescription.Location = new System.Drawing.Point(12, 212);
+            this.lbTestDescription.Name = "lbTestDescription";
+            this.lbTestDescription.Size = new System.Drawing.Size(214, 26);
+            this.lbTestDescription.TabIndex = 67;
+            this.lbTestDescription.Text = "Test  Description :";
+            // 
+            // txtTestDescription
+            // 
+            this.txtTestDescription.AutoScroll = true;
+            this.txtTestDescription.BorderColor = System.Drawing.Color.Blue;
+            this.txtTestDescription.BorderRadius = 10;
+            this.txtTestDescription.Cursor = System.Windows.Forms.Cursors.Arrow;
+            this.txtTestDescription.DefaultText = "";
+            this.txtTestDescription.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txtTestDescription.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txtTestDescription.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtTestDescription.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtTestDescription.FocusedState.BorderColor = System.Drawing.Color.Crimson;
+            this.txtTestDescription.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtTestDescription.ForeColor = System.Drawing.Color.Black;
+            this.txtTestDescription.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
+            this.txtTestDescription.Location = new System.Drawing.Point(290, 154);
+            this.txtTestDescription.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.txtTestDescription.Multiline = true;
+            this.txtTestDescription.Name = "txtTestDescription";
+            this.txtTestDescription.PlaceholderForeColor = System.Drawing.Color.DimGray;
+            this.txtTestDescription.PlaceholderText = "";
+            this.txtTestDescription.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtTestDescription.SelectedText = "";
+            this.txtTestDescription.Size = new System.Drawing.Size(417, 106);
+            this.txtTestDescription.TabIndex = 66;
+            this.txtTestDescription.Validating += new System.ComponentModel.CancelEventHandler(this.txtTestDescription_Validating);
+            // 
             // lb_ID
             // 
             this.lb_ID.AutoSize = true;
             this.lb_ID.BackColor = System.Drawing.Color.Transparent;
             this.lb_ID.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.lb_ID.ForeColor = System.Drawing.Color.Red;
-            this.lb_ID.Location = new System.Drawing.Point(281, 34);
+            this.lb_ID.Location = new System.Drawing.Point(290, 34);
             this.lb_ID.Name = "lb_ID";
             this.lb_ID.Size = new System.Drawing.Size(56, 26);
             this.lb_ID.TabIndex = 65;
@@ -110,84 +163,86 @@
             this.LbID.BackColor = System.Drawing.Color.Transparent;
             this.LbID.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.LbID.ForeColor = System.Drawing.Color.DarkBlue;
-            this.LbID.Location = new System.Drawing.Point(178, 43);
+            this.LbID.Location = new System.Drawing.Point(173, 43);
             this.LbID.Name = "LbID";
             this.LbID.Size = new System.Drawing.Size(53, 26);
             this.LbID.TabIndex = 64;
             this.LbID.Text = "ID :";
             // 
-            // txtbApplicationFees
+            // txtTestFees
             // 
-            this.txtbApplicationFees.AutoRoundedCorners = true;
-            this.txtbApplicationFees.BorderColor = System.Drawing.Color.Blue;
-            this.txtbApplicationFees.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.txtbApplicationFees.DefaultText = "";
-            this.txtbApplicationFees.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.txtbApplicationFees.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.txtbApplicationFees.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txtbApplicationFees.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txtbApplicationFees.FocusedState.BorderColor = System.Drawing.Color.Crimson;
-            this.txtbApplicationFees.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.txtbApplicationFees.ForeColor = System.Drawing.Color.Black;
-            this.txtbApplicationFees.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
-            this.txtbApplicationFees.Location = new System.Drawing.Point(281, 274);
-            this.txtbApplicationFees.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.txtbApplicationFees.Name = "txtbApplicationFees";
-            this.txtbApplicationFees.PlaceholderForeColor = System.Drawing.Color.DimGray;
-            this.txtbApplicationFees.PlaceholderText = "";
-            this.txtbApplicationFees.SelectedText = "";
-            this.txtbApplicationFees.Size = new System.Drawing.Size(423, 33);
-            this.txtbApplicationFees.TabIndex = 59;
+            this.txtTestFees.AutoRoundedCorners = true;
+            this.txtTestFees.BorderColor = System.Drawing.Color.Blue;
+            this.txtTestFees.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtTestFees.DefaultText = "";
+            this.txtTestFees.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txtTestFees.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txtTestFees.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtTestFees.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtTestFees.FocusedState.BorderColor = System.Drawing.Color.Crimson;
+            this.txtTestFees.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtTestFees.ForeColor = System.Drawing.Color.Black;
+            this.txtTestFees.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
+            this.txtTestFees.Location = new System.Drawing.Point(290, 274);
+            this.txtTestFees.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.txtTestFees.Name = "txtTestFees";
+            this.txtTestFees.PlaceholderForeColor = System.Drawing.Color.DimGray;
+            this.txtTestFees.PlaceholderText = "";
+            this.txtTestFees.SelectedText = "";
+            this.txtTestFees.Size = new System.Drawing.Size(423, 33);
+            this.txtTestFees.TabIndex = 59;
+            this.txtTestFees.Validating += new System.ComponentModel.CancelEventHandler(this.txtTestFees_Validating);
             // 
-            // txtbApplicationTitle
+            // txtbTestTitle
             // 
-            this.txtbApplicationTitle.AutoRoundedCorners = true;
-            this.txtbApplicationTitle.BorderColor = System.Drawing.Color.Blue;
-            this.txtbApplicationTitle.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.txtbApplicationTitle.DefaultText = "";
-            this.txtbApplicationTitle.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.txtbApplicationTitle.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.txtbApplicationTitle.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txtbApplicationTitle.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txtbApplicationTitle.FocusedState.BorderColor = System.Drawing.Color.Crimson;
-            this.txtbApplicationTitle.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.txtbApplicationTitle.ForeColor = System.Drawing.Color.Black;
-            this.txtbApplicationTitle.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
-            this.txtbApplicationTitle.Location = new System.Drawing.Point(281, 109);
-            this.txtbApplicationTitle.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.txtbApplicationTitle.Name = "txtbApplicationTitle";
-            this.txtbApplicationTitle.PlaceholderForeColor = System.Drawing.Color.DimGray;
-            this.txtbApplicationTitle.PlaceholderText = "";
-            this.txtbApplicationTitle.SelectedText = "";
-            this.txtbApplicationTitle.Size = new System.Drawing.Size(417, 33);
-            this.txtbApplicationTitle.TabIndex = 58;
+            this.txtbTestTitle.AutoRoundedCorners = true;
+            this.txtbTestTitle.BorderColor = System.Drawing.Color.Blue;
+            this.txtbTestTitle.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtbTestTitle.DefaultText = "";
+            this.txtbTestTitle.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txtbTestTitle.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txtbTestTitle.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtbTestTitle.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtbTestTitle.FocusedState.BorderColor = System.Drawing.Color.Crimson;
+            this.txtbTestTitle.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtbTestTitle.ForeColor = System.Drawing.Color.Black;
+            this.txtbTestTitle.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
+            this.txtbTestTitle.Location = new System.Drawing.Point(290, 109);
+            this.txtbTestTitle.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.txtbTestTitle.Name = "txtbTestTitle";
+            this.txtbTestTitle.PlaceholderForeColor = System.Drawing.Color.DimGray;
+            this.txtbTestTitle.PlaceholderText = "";
+            this.txtbTestTitle.SelectedText = "";
+            this.txtbTestTitle.Size = new System.Drawing.Size(417, 33);
+            this.txtbTestTitle.TabIndex = 58;
+            this.txtbTestTitle.Validating += new System.ComponentModel.CancelEventHandler(this.txtbTestTitle_Validating);
             // 
             // guna2ImageButton2
             // 
             this.guna2ImageButton2.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton2.HoverState.ImageSize = new System.Drawing.Size(40, 40);
+            this.guna2ImageButton2.HoverState.ImageSize = new System.Drawing.Size(30, 30);
             this.guna2ImageButton2.Image = global::DVLD_UI.Properties.Resources.icons8_stack_of_coins_50;
             this.guna2ImageButton2.ImageOffset = new System.Drawing.Point(0, 0);
             this.guna2ImageButton2.ImageRotate = 0F;
             this.guna2ImageButton2.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton2.Location = new System.Drawing.Point(228, 275);
+            this.guna2ImageButton2.Location = new System.Drawing.Point(237, 274);
             this.guna2ImageButton2.Name = "guna2ImageButton2";
-            this.guna2ImageButton2.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton2.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton2.PressedState.ImageSize = new System.Drawing.Size(30, 30);
+            this.guna2ImageButton2.Size = new System.Drawing.Size(40, 39);
             this.guna2ImageButton2.TabIndex = 63;
             // 
             // guna2ImageButton1
             // 
             this.guna2ImageButton1.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton1.HoverState.ImageSize = new System.Drawing.Size(40, 40);
-            this.guna2ImageButton1.Image = global::DVLD_UI.Properties.Resources.icons8_view_details_48;
+            this.guna2ImageButton1.HoverState.ImageSize = new System.Drawing.Size(0, 0);
+            this.guna2ImageButton1.Image = global::DVLD_UI.Properties.Resources.icons8_application_48_2;
             this.guna2ImageButton1.ImageOffset = new System.Drawing.Point(0, 0);
             this.guna2ImageButton1.ImageRotate = 0F;
             this.guna2ImageButton1.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton1.Location = new System.Drawing.Point(228, 108);
+            this.guna2ImageButton1.Location = new System.Drawing.Point(237, 109);
             this.guna2ImageButton1.Name = "guna2ImageButton1";
-            this.guna2ImageButton1.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton1.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton1.PressedState.ImageSize = new System.Drawing.Size(0, 0);
+            this.guna2ImageButton1.Size = new System.Drawing.Size(40, 37);
             this.guna2ImageButton1.TabIndex = 62;
             // 
             // lbTestFees
@@ -196,7 +251,7 @@
             this.lbTestFees.BackColor = System.Drawing.Color.Transparent;
             this.lbTestFees.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.lbTestFees.ForeColor = System.Drawing.Color.DarkBlue;
-            this.lbTestFees.Location = new System.Drawing.Point(89, 275);
+            this.lbTestFees.Location = new System.Drawing.Point(84, 275);
             this.lbTestFees.Name = "lbTestFees";
             this.lbTestFees.Size = new System.Drawing.Size(142, 26);
             this.lbTestFees.TabIndex = 61;
@@ -208,7 +263,7 @@
             this.lbTestTitle.BackColor = System.Drawing.Color.Transparent;
             this.lbTestTitle.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
             this.lbTestTitle.ForeColor = System.Drawing.Color.DarkBlue;
-            this.lbTestTitle.Location = new System.Drawing.Point(94, 116);
+            this.lbTestTitle.Location = new System.Drawing.Point(89, 116);
             this.lbTestTitle.Name = "lbTestTitle";
             this.lbTestTitle.Size = new System.Drawing.Size(137, 26);
             this.lbTestTitle.TabIndex = 60;
@@ -222,10 +277,10 @@
             this.guna2ImageButton7.ImageOffset = new System.Drawing.Point(0, 0);
             this.guna2ImageButton7.ImageRotate = 0F;
             this.guna2ImageButton7.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton7.Location = new System.Drawing.Point(228, 31);
+            this.guna2ImageButton7.Location = new System.Drawing.Point(237, 34);
             this.guna2ImageButton7.Name = "guna2ImageButton7";
             this.guna2ImageButton7.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton7.Size = new System.Drawing.Size(49, 38);
+            this.guna2ImageButton7.Size = new System.Drawing.Size(40, 35);
             this.guna2ImageButton7.TabIndex = 57;
             // 
             // lbUpdateTestType
@@ -292,6 +347,7 @@
             this.butSave.Size = new System.Drawing.Size(139, 39);
             this.butSave.TabIndex = 66;
             this.butSave.Text = "Save";
+            this.butSave.Click += new System.EventHandler(this.butSave_Click);
             // 
             // butClose
             // 
@@ -318,61 +374,13 @@
             this.butClose.Size = new System.Drawing.Size(139, 39);
             this.butClose.TabIndex = 65;
             this.butClose.Text = "Close";
-            // 
-            // txbAddress
-            // 
-            this.txbAddress.BorderColor = System.Drawing.Color.Blue;
-            this.txbAddress.BorderRadius = 10;
-            this.txbAddress.Cursor = System.Windows.Forms.Cursors.Arrow;
-            this.txbAddress.DefaultText = "";
-            this.txbAddress.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.txbAddress.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.txbAddress.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txbAddress.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txbAddress.FocusedState.BorderColor = System.Drawing.Color.Crimson;
-            this.txbAddress.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.txbAddress.ForeColor = System.Drawing.Color.Black;
-            this.txbAddress.HoverState.BorderColor = System.Drawing.Color.LawnGreen;
-            this.txbAddress.Location = new System.Drawing.Point(281, 168);
-            this.txbAddress.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.txbAddress.Multiline = true;
-            this.txbAddress.Name = "txbAddress";
-            this.txbAddress.PlaceholderForeColor = System.Drawing.Color.DimGray;
-            this.txbAddress.PlaceholderText = "";
-            this.txbAddress.SelectedText = "";
-            this.txbAddress.Size = new System.Drawing.Size(417, 90);
-            this.txbAddress.TabIndex = 66;
-            // 
-            // guna2ImageButton3
-            // 
-            this.guna2ImageButton3.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton3.HoverState.ImageSize = new System.Drawing.Size(40, 40);
-            this.guna2ImageButton3.Image = global::DVLD_UI.Properties.Resources.icons8_view_details_48;
-            this.guna2ImageButton3.ImageOffset = new System.Drawing.Point(0, 0);
-            this.guna2ImageButton3.ImageRotate = 0F;
-            this.guna2ImageButton3.ImageSize = new System.Drawing.Size(30, 30);
-            this.guna2ImageButton3.Location = new System.Drawing.Point(228, 208);
-            this.guna2ImageButton3.Name = "guna2ImageButton3";
-            this.guna2ImageButton3.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.guna2ImageButton3.Size = new System.Drawing.Size(49, 38);
-            this.guna2ImageButton3.TabIndex = 68;
-            // 
-            // lbTestDescription
-            // 
-            this.lbTestDescription.AutoSize = true;
-            this.lbTestDescription.BackColor = System.Drawing.Color.Transparent;
-            this.lbTestDescription.Font = new System.Drawing.Font("MV Boli", 10F, System.Drawing.FontStyle.Bold);
-            this.lbTestDescription.ForeColor = System.Drawing.Color.DarkBlue;
-            this.lbTestDescription.Location = new System.Drawing.Point(17, 212);
-            this.lbTestDescription.Name = "lbTestDescription";
-            this.lbTestDescription.Size = new System.Drawing.Size(214, 26);
-            this.lbTestDescription.TabIndex = 67;
-            this.lbTestDescription.Text = "Test  Description :";
+            this.butClose.Click += new System.EventHandler(this.butClose_Click);
             // 
             // frm_UpdateTestType
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.ClientSize = new System.Drawing.Size(770, 585);
             this.Controls.Add(this.butSave);
             this.Controls.Add(this.butClose);
@@ -382,7 +390,9 @@
             this.Controls.Add(this.lbUpdateTestType);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frm_UpdateTestType";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frm_UpdateTestType";
+            this.Load += new System.EventHandler(this.frm_UpdateTestType_Load);
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.guna2Panel1.ResumeLayout(false);
             this.guna2Panel1.PerformLayout();
@@ -398,8 +408,8 @@
         private Guna.UI2.WinForms.Guna2Panel guna2Panel1;
         private System.Windows.Forms.Label lb_ID;
         private System.Windows.Forms.Label LbID;
-        private Guna.UI2.WinForms.Guna2TextBox txtbApplicationFees;
-        private Guna.UI2.WinForms.Guna2TextBox txtbApplicationTitle;
+        private Guna.UI2.WinForms.Guna2TextBox txtTestFees;
+        private Guna.UI2.WinForms.Guna2TextBox txtbTestTitle;
         private Guna.UI2.WinForms.Guna2ImageButton guna2ImageButton2;
         private Guna.UI2.WinForms.Guna2ImageButton guna2ImageButton1;
         private System.Windows.Forms.Label lbTestFees;
@@ -412,6 +422,6 @@
         private Guna.UI2.WinForms.Guna2GradientButton butClose;
         private Guna.UI2.WinForms.Guna2ImageButton guna2ImageButton3;
         private System.Windows.Forms.Label lbTestDescription;
-        private Guna.UI2.WinForms.Guna2TextBox txbAddress;
+        private Guna.UI2.WinForms.Guna2TextBox txtTestDescription;
     }
 }

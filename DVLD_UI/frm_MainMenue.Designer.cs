@@ -134,6 +134,7 @@
             this.guna2GradientCircleButton1.Size = new System.Drawing.Size(148, 148);
             this.guna2GradientCircleButton1.TabIndex = 0;
             this.guna2GradientCircleButton1.UseTransparentBackground = true;
+            this.guna2GradientCircleButton1.Visible = false;
             // 
             // pnlAccountSetitng
             // 

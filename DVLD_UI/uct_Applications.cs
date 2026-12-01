@@ -13,6 +13,7 @@ namespace DVLD_UI
     public partial class uct_Applications : UserControl
     {
         uct_ManageAppliactionType uct_ManageAppliactionType;
+        uct_ManageTestType uct_ManageTestType;
         public uct_Applications()
         {
             InitializeComponent();
@@ -43,10 +44,32 @@ namespace DVLD_UI
 
         private void uct_ManageAppliactionType_ClearUserControl(object Sender,bool IsClear)
         {
-            if(IsClear)
+            ClearContainer(IsClear);
+        }
+
+
+        private void ClearContainer(bool IsClear)
+        {
+            if (IsClear)
             {
                 pnlContainer.Controls.Clear();
             }
+        }
+        private void manageTestTypeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (!pnlContainer.Controls.Contains(uct_ManageTestType) || pnlContainer.Controls.Count == 0)
+            {
+                uct_ManageTestType = new uct_ManageTestType();
+                uct_ManageTestType.Dock = DockStyle.Fill;
+                pnlContainer.Controls.Clear();
+                pnlContainer.Controls.Add(uct_ManageTestType);
+                uct_ManageTestType.CloseUserControl += Uct_ManageTestType_CloseUserControl;
+            }
+        }
+
+        private void Uct_ManageTestType_CloseUserControl(object arg1, bool IsClear)
+        {
+            ClearContainer(IsClear);
         }
     }
 }
