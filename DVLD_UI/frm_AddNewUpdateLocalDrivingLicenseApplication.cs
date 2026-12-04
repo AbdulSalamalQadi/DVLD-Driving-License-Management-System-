@@ -17,5 +17,10 @@ namespace DVLD_UI
         {
             InitializeComponent();
         }
+
+        private void frm_AddNewUpdateLocalDrivingLicenseApplication_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

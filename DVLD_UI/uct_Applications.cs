@@ -14,6 +14,7 @@ namespace DVLD_UI
     {
         uct_ManageAppliactionType uct_ManageAppliactionType;
         uct_ManageTestType uct_ManageTestType;
+        uct_LocalDrivingLicenseApplications uct_LocalDrivingLicenseApplications;
         public uct_Applications()
         {
             InitializeComponent();
@@ -70,6 +71,18 @@ namespace DVLD_UI
         private void Uct_ManageTestType_CloseUserControl(object arg1, bool IsClear)
         {
             ClearContainer(IsClear);
+        }
+
+        private void localDrivingLicenseApplicationsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (!pnlContainer.Controls.Contains(uct_LocalDrivingLicenseApplications) || pnlContainer.Controls.Count == 0)
+            {
+                uct_LocalDrivingLicenseApplications = new uct_LocalDrivingLicenseApplications();
+                uct_LocalDrivingLicenseApplications.Dock = DockStyle.Fill;
+                pnlContainer.Controls.Clear();
+                pnlContainer.Controls.Add(uct_LocalDrivingLicenseApplications);
+                uct_LocalDrivingLicenseApplications.CloseUserControl += Uct_ManageTestType_CloseUserControl;
+            }
         }
     }
 }

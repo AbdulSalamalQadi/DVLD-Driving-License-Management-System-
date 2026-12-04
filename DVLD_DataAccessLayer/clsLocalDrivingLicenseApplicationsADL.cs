@@ -134,4 +134,41 @@ using DVLD_DataAccessLayer;
 
         return (rowsAffected > 0);
     }
+
+
+
+    public static DataTable GetAllLocalDrivingLiceseApplications()
+    {
+        DataTable dt = new DataTable();
+
+        SqlConnection connection = new SqlConnection(clsDataAccessSetting.ConnectionString);
+
+        string Query = @"select *from MyLocalDrivingLicenseApplications_View";
+        SqlCommand cmd = new SqlCommand(Query, connection);
+
+        try
+        {
+            connection.Open();
+
+            SqlDataReader reader = cmd.ExecuteReader();
+
+            if (reader.HasRows)
+            {
+                dt.Load(reader);
+            }
+
+            reader.Close();
+        }
+        catch (Exception)
+        {
+
+        }
+        finally
+        {
+            connection.Close();
+        }
+
+        return dt;
+    }
+
 }

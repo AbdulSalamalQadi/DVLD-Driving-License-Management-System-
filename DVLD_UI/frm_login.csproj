@@ -514,5 +514,41 @@
   <ItemGroup>
     <None Include="Resources\icons8-inscription-48.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-address-48-21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-license-50-6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-identity-theft-50-2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-driver-license-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-identity-theft-50-3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-license-50-5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-sync-settings-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-money-48-3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-news-100-22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-clock-100-2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-license-50-4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-license-50-9.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
