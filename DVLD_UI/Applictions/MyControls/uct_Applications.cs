@@ -84,5 +84,12 @@ namespace DVLD_UI
                 uct_LocalDrivingLicenseApplications.CloseUserControl += Uct_ManageTestType_CloseUserControl;
             }
         }
+
+        private void localToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm_AddNewUpdateLocalDrivingLicenseApplication frm_AddNewUpdateLocalDrivingLicenseApplication
+                = new frm_AddNewUpdateLocalDrivingLicenseApplication();
+            frm_AddNewUpdateLocalDrivingLicenseApplication.ShowDialog();
+        }
     }
 }

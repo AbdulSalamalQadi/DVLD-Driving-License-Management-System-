@@ -5,6 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 using System.Data;
+using DVLD_BusinessLayer;
 
 public class clsApplications
 {
@@ -13,6 +14,9 @@ public class clsApplications
         AddNew = 1,
         Update = 2
     }
+
+    public enum enStatus
+    { NewApplication=1, CancelledApplication = 2, CompletedApplication =3}
     public int ApplicationID { get; set; }
     public int ApplicantPersonID { get; set; }
     public DateTime ApplicationDate { get; set; }
@@ -22,18 +26,48 @@ public class clsApplications
     public decimal PaidFees { get; set; }
     public int CreatedByUserID { get; set; }
     public Mode _Mode { get; set; }
+    public clsApplicationTypes ApplicationTypes { get; }
+    public clsUsers ApplicantedUser { get; }
+    public clsPeople ApplicantedPerson { get;  }
 
+    public enStatus enApplicationstatus;
+
+    public string Status
+    {
+       get {
+            string s = "";
+            switch (enApplicationstatus)
+            {
+                case enStatus.NewApplication:
+                    s = "New";
+                    break;
+                case enStatus.CompletedApplication:
+                    s = "Completed";
+                    break;
+                case enStatus.CancelledApplication:
+                    s = "Cancelled";
+                    break;
+                default:
+                    s = "";
+                    break;
+            }
+
+            return s;
+
+        }
+    }
 
     public clsApplications()
     {
         this.ApplicationID = -1;
         this.ApplicantPersonID = -1;
-        this.ApplicationDate = DateTime.MinValue;
+        this.ApplicationDate = DateTime.Now;
         this.ApplicationTypeID = -1;
         this.ApplicationStatus = -1;
-        this.LastStatusDate = DateTime.MinValue;
+        this.LastStatusDate = DateTime.Now;
         this.PaidFees = 0.00m;
         this.CreatedByUserID = -1;
+        enApplicationstatus = enStatus.NewApplication;
         this._Mode = Mode.AddNew;
     }
     private bool _AddNewApplication()
@@ -60,8 +94,11 @@ public class clsApplications
         this.LastStatusDate = LastStatusDate;
         this.PaidFees = PaidFees;
         this.CreatedByUserID = CreatedByUserID;
-
+        ApplicationTypes=clsApplicationTypes.FindByID(this.ApplicationTypeID);
+        ApplicantedUser=clsUsers.Find(CreatedByUserID);
+        ApplicantedPerson=clsPeople.Find(ApplicantPersonID);
         this._Mode = Mode.Update;
+        enApplicationstatus = (enStatus)this.ApplicationStatus;
     }
 
 

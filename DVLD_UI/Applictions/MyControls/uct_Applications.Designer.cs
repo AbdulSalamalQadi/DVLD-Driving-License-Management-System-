@@ -41,12 +41,12 @@
             this.relToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.retakeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.relaseLicenesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.localDrivingLicenseApplicationsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.internationalToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.detainLicensesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.manageApplicationTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.manageTestTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pnlContainer = new Guna.UI2.WinForms.Guna2Panel();
-            this.localDrivingLicenseApplicationsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.internationalToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.guna2Panel3.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
@@ -116,6 +116,7 @@
             this.localToolStripMenuItem.Name = "localToolStripMenuItem";
             this.localToolStripMenuItem.Size = new System.Drawing.Size(274, 34);
             this.localToolStripMenuItem.Text = "Local License";
+            this.localToolStripMenuItem.Click += new System.EventHandler(this.localToolStripMenuItem_Click);
             // 
             // internaToolStripMenuItem
             // 
@@ -173,6 +174,24 @@
             this.relaseLicenesToolStripMenuItem.Text = " Manage Applications  ";
             this.relaseLicenesToolStripMenuItem.Click += new System.EventHandler(this.relaseLicenesToolStripMenuItem_Click);
             // 
+            // localDrivingLicenseApplicationsToolStripMenuItem
+            // 
+            this.localDrivingLicenseApplicationsToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_address_48_2;
+            this.localDrivingLicenseApplicationsToolStripMenuItem.Name = "localDrivingLicenseApplicationsToolStripMenuItem";
+            this.localDrivingLicenseApplicationsToolStripMenuItem.RightToLeft = System.Windows.Forms.RightToLeft.No;
+            this.localDrivingLicenseApplicationsToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.S)));
+            this.localDrivingLicenseApplicationsToolStripMenuItem.Size = new System.Drawing.Size(485, 34);
+            this.localDrivingLicenseApplicationsToolStripMenuItem.Text = "Local Driving license Applications";
+            this.localDrivingLicenseApplicationsToolStripMenuItem.Click += new System.EventHandler(this.localDrivingLicenseApplicationsToolStripMenuItem_Click);
+            // 
+            // internationalToolStripMenuItem
+            // 
+            this.internationalToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_worldwide_location_48;
+            this.internationalToolStripMenuItem.Name = "internationalToolStripMenuItem";
+            this.internationalToolStripMenuItem.Size = new System.Drawing.Size(485, 34);
+            this.internationalToolStripMenuItem.Text = "International License Applications";
+            // 
             // detainLicensesToolStripMenuItem
             // 
             this.detainLicensesToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_card_payment_481;
@@ -204,24 +223,6 @@
             this.pnlContainer.Name = "pnlContainer";
             this.pnlContainer.Size = new System.Drawing.Size(1356, 684);
             this.pnlContainer.TabIndex = 2;
-            // 
-            // localDrivingLicenseApplicationsToolStripMenuItem
-            // 
-            this.localDrivingLicenseApplicationsToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_address_48_2;
-            this.localDrivingLicenseApplicationsToolStripMenuItem.Name = "localDrivingLicenseApplicationsToolStripMenuItem";
-            this.localDrivingLicenseApplicationsToolStripMenuItem.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.localDrivingLicenseApplicationsToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
-            | System.Windows.Forms.Keys.S)));
-            this.localDrivingLicenseApplicationsToolStripMenuItem.Size = new System.Drawing.Size(485, 34);
-            this.localDrivingLicenseApplicationsToolStripMenuItem.Text = "Local Driving license Applications";
-            this.localDrivingLicenseApplicationsToolStripMenuItem.Click += new System.EventHandler(this.localDrivingLicenseApplicationsToolStripMenuItem_Click);
-            // 
-            // internationalToolStripMenuItem
-            // 
-            this.internationalToolStripMenuItem.Image = global::DVLD_UI.Properties.Resources.icons8_worldwide_location_48;
-            this.internationalToolStripMenuItem.Name = "internationalToolStripMenuItem";
-            this.internationalToolStripMenuItem.Size = new System.Drawing.Size(485, 34);
-            this.internationalToolStripMenuItem.Text = "International License Applications";
             // 
             // uct_Applications
             // 

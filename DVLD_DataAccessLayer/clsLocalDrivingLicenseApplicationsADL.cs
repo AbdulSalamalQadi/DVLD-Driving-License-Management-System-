@@ -41,6 +41,7 @@ using DVLD_DataAccessLayer;
 
                    
                     IsFound = true;
+                
                 }
             }
         }
@@ -69,7 +70,7 @@ using DVLD_DataAccessLayer;
            (ApplicationID
            ,LicenseClassID)
      VALUES
-           (@ApplicationID)
+           (@ApplicationID
            ,@LicenseClassID)
                    select SCOPE_IDENTITY() ";
         SqlCommand cmd = new SqlCommand(Quer, connection);
@@ -171,4 +172,126 @@ using DVLD_DataAccessLayer;
         return dt;
     }
 
+
+    public static bool IsPersonHasTheSameAppF(int ApplicationTypeID, int PersonID,int LicenseClassID)
+    {
+        bool _Find = false;
+
+        SqlConnection connection = new SqlConnection(clsDataAccessSetting.ConnectionString);
+
+        string Query = @"SELECT found=1
+FROM        Applications 
+              INNER JOIN
+             ApplicationTypes
+             ON Applications.ApplicationTypeID = ApplicationTypes.ApplicationTypeID 
+                INNER JOIN
+             LocalDrivingLicenseApplications 
+             ON Applications.ApplicationID = LocalDrivingLicenseApplications.ApplicationID
+                  INNER JOIN
+             LicenseClasses
+             ON LocalDrivingLicenseApplications.LicenseClassID = LicenseClasses.LicenseClassID 
+                  INNER JOIN
+             People
+             ON Applications.ApplicantPersonID = People.PersonID
+
+              where People.PersonID=@PersonID and ApplicationTypes.ApplicationTypeID=@ApplicationTypeID
+             and LicenseClasses.LicenseClassID=@LicenseClassID and Applications.ApplicationStatus in (1,3)";
+
+        SqlCommand cmd = new SqlCommand(Query, connection);
+        cmd.Parameters.AddWithValue("@PersonID", PersonID);
+         cmd.Parameters.AddWithValue("@ApplicationTypeID", ApplicationTypeID);
+         cmd.Parameters.AddWithValue("@LicenseClassID", LicenseClassID);
+
+
+        try
+        {
+            connection.Open();
+
+            SqlDataReader reader = cmd.ExecuteReader();
+
+            _Find = reader.HasRows;
+            reader.Close();
+
+        }
+        catch (Exception)
+        {
+
+        }
+        finally
+        {
+            connection.Close();
+        }
+
+
+        return _Find;
+    }
+
+
+    public static bool IsLocalDrivingLiceseApplicationsExists(int ID)
+    {
+        bool _Find = false;
+
+        SqlConnection connection = new SqlConnection(clsDataAccessSetting.ConnectionString);
+
+        string Query = @"
+          select *from LocalDrivingLicenseApplications
+         where LocalDrivingLicenseApplicationID=@ID";
+
+        SqlCommand cmd = new SqlCommand(Query, connection);
+        cmd.Parameters.AddWithValue("@ID", ID);
+
+        try
+        {
+            connection.Open();
+
+            SqlDataReader reader = cmd.ExecuteReader();
+
+            _Find = reader.HasRows;
+            reader.Close();
+
+        }
+        catch (Exception)
+        {
+
+        }
+        finally
+        {
+            connection.Close();
+        }
+
+
+        return _Find;
+    }
+
+
+
+
+    public static bool DeleteLocalDrivingLicenseApplications(int ID)
+    {
+        int rowsAffected = -1;
+        SqlConnection connection = new SqlConnection(clsDataAccessSetting.ConnectionString);
+
+        string Query = @"Delete from LocalDrivingLicenseApplications 
+                          Where LocalDrivingLicenseApplicationID=@ID";
+        SqlCommand cmd = new SqlCommand(Query, connection);
+        cmd.Parameters.AddWithValue("@ID", ID);
+
+        try
+        {
+            connection.Open();
+
+            rowsAffected = cmd.ExecuteNonQuery();
+
+
+        }
+        catch (Exception)
+        {
+
+        }
+        finally
+        {
+            connection.Close();
+        }
+        return (rowsAffected > 0);
+    }
 }

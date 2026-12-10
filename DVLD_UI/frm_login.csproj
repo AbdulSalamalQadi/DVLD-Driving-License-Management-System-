@@ -64,40 +64,40 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="clsGlobal.cs" />
-    <Compile Include="frm_AddNewUpdateLocalDrivingLicenseApplication.cs">
+    <Compile Include="Applictions\Local Driving License\frm_AddNewUpdateLocalDrivingLicenseApplication.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_AddNewUpdateLocalDrivingLicenseApplication.Designer.cs">
+    <Compile Include="Applictions\Local Driving License\frm_AddNewUpdateLocalDrivingLicenseApplication.Designer.cs">
       <DependentUpon>frm_AddNewUpdateLocalDrivingLicenseApplication.cs</DependentUpon>
     </Compile>
-    <Compile Include="frm_UpdateApplicationType.cs">
+    <Compile Include="Applictions\Application Types\frm_UpdateApplicationType.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_UpdateApplicationType.Designer.cs">
+    <Compile Include="Applictions\Application Types\frm_UpdateApplicationType.Designer.cs">
       <DependentUpon>frm_UpdateApplicationType.cs</DependentUpon>
     </Compile>
-    <Compile Include="frm_UpdateTestType.cs">
+    <Compile Include="Tests\frm_UpdateTestType.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_UpdateTestType.Designer.cs">
+    <Compile Include="Tests\frm_UpdateTestType.Designer.cs">
       <DependentUpon>frm_UpdateTestType.cs</DependentUpon>
     </Compile>
-    <Compile Include="uct_LocalDrivingLicenseApplications.cs">
+    <Compile Include="Applictions\Local Driving License\MyControls\uct_LocalDrivingLicenseApplications.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="uct_LocalDrivingLicenseApplications.Designer.cs">
+    <Compile Include="Applictions\Local Driving License\MyControls\uct_LocalDrivingLicenseApplications.Designer.cs">
       <DependentUpon>uct_LocalDrivingLicenseApplications.cs</DependentUpon>
     </Compile>
-    <Compile Include="uct_ManageAppliactionType.cs">
+    <Compile Include="Applictions\MyControls\uct_ManageAppliactionType.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="uct_ManageAppliactionType.Designer.cs">
+    <Compile Include="Applictions\MyControls\uct_ManageAppliactionType.Designer.cs">
       <DependentUpon>uct_ManageAppliactionType.cs</DependentUpon>
     </Compile>
-    <Compile Include="uct_ManageTestType.cs">
+    <Compile Include="Tests\MyControls\uct_ManageTestType.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="uct_ManageTestType.Designer.cs">
+    <Compile Include="Tests\MyControls\uct_ManageTestType.Designer.cs">
       <DependentUpon>uct_ManageTestType.cs</DependentUpon>
     </Compile>
     <Compile Include="Users\frm_AddNewUpdateUser.cs">
@@ -163,10 +163,10 @@
       <DependentUpon>Uct_PersonInfo.cs</DependentUpon>
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="uct_Applications.cs">
+    <Compile Include="Applictions\MyControls\uct_Applications.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="uct_Applications.Designer.cs">
+    <Compile Include="Applictions\MyControls\uct_Applications.Designer.cs">
       <DependentUpon>uct_Applications.cs</DependentUpon>
     </Compile>
     <Compile Include="People\uct_ManagePeople.cs">
@@ -187,22 +187,22 @@
     <Compile Include="Users\uct_ManageUsers.Designer.cs">
       <DependentUpon>uct_ManageUsers.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="frm_AddNewUpdateLocalDrivingLicenseApplication.resx">
+    <EmbeddedResource Include="Applictions\Local Driving License\frm_AddNewUpdateLocalDrivingLicenseApplication.resx">
       <DependentUpon>frm_AddNewUpdateLocalDrivingLicenseApplication.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frm_UpdateApplicationType.resx">
+    <EmbeddedResource Include="Applictions\Application Types\frm_UpdateApplicationType.resx">
       <DependentUpon>frm_UpdateApplicationType.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frm_UpdateTestType.resx">
+    <EmbeddedResource Include="Tests\frm_UpdateTestType.resx">
       <DependentUpon>frm_UpdateTestType.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="uct_LocalDrivingLicenseApplications.resx">
+    <EmbeddedResource Include="Applictions\Local Driving License\MyControls\uct_LocalDrivingLicenseApplications.resx">
       <DependentUpon>uct_LocalDrivingLicenseApplications.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="uct_ManageAppliactionType.resx">
+    <EmbeddedResource Include="Applictions\MyControls\uct_ManageAppliactionType.resx">
       <DependentUpon>uct_ManageAppliactionType.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="uct_ManageTestType.resx">
+    <EmbeddedResource Include="Tests\MyControls\uct_ManageTestType.resx">
       <DependentUpon>uct_ManageTestType.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Users\frm_AddNewUpdateUser.resx">
@@ -245,7 +245,7 @@
     <EmbeddedResource Include="People\MyControls\Uct_PersonInfo.resx">
       <DependentUpon>Uct_PersonInfo.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="uct_Applications.resx">
+    <EmbeddedResource Include="Applictions\MyControls\uct_Applications.resx">
       <DependentUpon>uct_Applications.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="People\uct_ManagePeople.resx">
@@ -550,5 +550,30 @@
   <ItemGroup>
     <None Include="Resources\icons8-license-50-9.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-application-481.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-identity-theft-50-21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-driver-license-501.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-license-50-3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-fail-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-delete-48-2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-application-48-21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Application 64.png" />
+  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

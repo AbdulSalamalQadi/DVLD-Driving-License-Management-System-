@@ -19,7 +19,7 @@ namespace DVLD_UI
         DataTable _dtLocalDrivingLicenseApplications_ForView =_dtLocalDrivingLicenseApplications.DefaultView.Table;
 
        public event Action<object, bool> CloseUserControl;
-
+        public Action RefershData;
 
         private void _DesginDataGridVievColumns()
         {
@@ -226,5 +226,129 @@ namespace DVLD_UI
         {
             _FilterLocalDrivingLicenseApplicationsByStatus();
         }
+
+
+        int _GetCurrentLocalDLAppliction()
+        {
+            return (int)dgvLocalDrivingLicenseApplicationts.CurrentRow.Cells["LocalDrivingLicenseApplicationID"].Value; ;
+        }
+        private void editToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int LDLAppID = _GetCurrentLocalDLAppliction();
+
+            clsLocalDrivingLicenseApplications LDLApp= clsLocalDrivingLicenseApplications.Find(LDLAppID);
+            if (LDLApp == null)
+            {
+                MessageBox.Show($"Can`t Find this Applicaion", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            if(LDLApp.enApplicationstatus== clsApplications.enStatus.CompletedApplication)
+            {
+                MessageBox.Show($"Can`t cancel this Applicaion becuse it Completed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            this.RefershData += _LoadLDLApplications;
+
+            if (DialogResult.Yes==MessageBox.Show($"Are you soure for cancel   this Applicaion", "Cancel", MessageBoxButtons.YesNo, MessageBoxIcon.Question))
+            {
+                LDLApp.ApplicationStatus = (short)clsApplications.enStatus.CancelledApplication;
+                LDLApp.LastStatusDate = DateTime.Now;
+                if (LDLApp.Save())
+                {
+                    this.RefershData?.Invoke();
+                }
+                else
+                {
+                    MessageBox.Show($"Appications not save  Successfuily  ", " Successfuily", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+
+
+        }
+
+        private void ImgBtnAddNewLDLAppliction_Click(object sender, EventArgs e)
+        {
+                frm_AddNewUpdateLocalDrivingLicenseApplication frm_AddNewUpdateLocalDrivingLicenseApplication = new frm_AddNewUpdateLocalDrivingLicenseApplication();
+            this.RefershData += _LoadLDLApplications;
+            frm_AddNewUpdateLocalDrivingLicenseApplication.ShowDialog();
+          
+        }
+
+        private void deleteToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int ID = _GetCurrentLocalDLAppliction();
+            if(clsLocalDrivingLicenseApplications.DeleteLocalDrivingLicenseApplications(ID))
+            {
+                this.RefershData += _LoadLDLApplications;
+            }
+            this.RefershData?.Invoke();
+        }
+
+   
+
+
+        void _EnableSechdulTest()
+        {
+           
+                int PassedTest= (int)dgvLocalDrivingLicenseApplicationts.CurrentRow.Cells["PassTestsCount"].Value; 
+            if(PassedTest==0)
+            {
+                tlstpItVisiontest.Enabled = true;
+                sechduleWrittingTestToolStripMenuItem.Enabled = false;
+                sechduleStreetTestToolStripMenuItem.Enabled = false;
+            }
+            else if(PassedTest==1)
+            {
+
+                tlstpItVisiontest.Enabled = false;
+                sechduleWrittingTestToolStripMenuItem.Enabled = true;
+                sechduleStreetTestToolStripMenuItem.Enabled = false;
+            }
+            else if(PassedTest==2)
+            {
+                tlstpItVisiontest.Enabled = false;
+                sechduleWrittingTestToolStripMenuItem.Enabled = false;
+                sechduleStreetTestToolStripMenuItem.Enabled = true;
+            }else
+            {
+                SechduleTestsToolStripMenuItem.Enabled = false;
+            }
+           
+        }
+
+        private void ctxmstManageLocalDrinvingLicenseApplications_Opening(object sender, CancelEventArgs e)
+        {
+            int ID = _GetCurrentLocalDLAppliction();
+
+
+            switch (clsLocalDrivingLicenseApplications.Find(ID).enApplicationstatus)
+            {
+                case clsLocalDrivingLicenseApplications.enStatus.NewApplication:
+                    IssueDrivingLicenseFTToolStripMenuItem.Enabled = false;
+                    showLicenseToolStripMenuItem.Enabled = false;
+
+                    cancelApplicationToolStripMenuItem.Enabled = true;
+                    SechduleTestsToolStripMenuItem.Enabled = true;
+                    deleteApplicationToolStripMenuItem.Enabled = true;
+                    _EnableSechdulTest();
+                    break;
+                case clsLocalDrivingLicenseApplications.enStatus.CancelledApplication:
+
+                    break;
+                case clsLocalDrivingLicenseApplications.enStatus.CompletedApplication:
+                  
+                    cancelApplicationToolStripMenuItem.Enabled = false;
+                    SechduleTestsToolStripMenuItem.Enabled = false;
+                    deleteApplicationToolStripMenuItem.Enabled = false;
+                    IssueDrivingLicenseFTToolStripMenuItem.Enabled = false;
+                    showLicenseToolStripMenuItem.Enabled = true;
+                    break;
+                default:
+                    break;
+            }
+        }
+        
+
     }
 }
